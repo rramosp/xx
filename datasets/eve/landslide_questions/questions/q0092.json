@@ -1,0 +1,10 @@
+{
+    "question": "By delineating the burned areas resulting from the August 2007 wildfires in Western Greece, mapping terrain steepness, and correlating these susceptible zones with historical daily precipitation time-series and observed landslide occurrences in the subsequent years, what is the critical cumulative rainfall duration (in days) that maximizes the probability of rainfall-induced shallow landslide activation in these post-fire landscapes?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Western Greece, August 2007 and subsequent wet seasons\nDatasets hint: Optical multispectral imagery (to calculate pre- and post-fire indices like Normalized Burn Ratio for delineating fire perimeters), a Digital Elevation Model (DEM) to derive slope steepness, and daily gridded precipitation datasets to calculate multi-day cumulative rainfall sums.\nVerification: The findings of the paper verify that the annual exceedance probability for rainfall-induced shallow landslides in these specific burned areas is highest when the cumulative rainfall duration ranges from 6 to 9 days.\nCitation: Spyridon Lainas, Nikolaos Depountis, Nikolaos Sabatakakis (2021). Preliminary Forecasting of Rainfall-Induced Shallow Landslides in the Wildfire Burned Areas of Western Greece. https://doi.org/10.3390/land10080877",
+    "source_paper": {
+        "title": "Preliminary Forecasting of Rainfall-Induced Shallow Landslides in the Wildfire Burned Areas of Western Greece",
+        "authors": "Spyridon Lainas, Nikolaos Depountis, Nikolaos Sabatakakis",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/land10080877"
+    }
+}

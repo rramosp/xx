@@ -1,0 +1,10 @@
+{
+    "question": "By applying Persistent Scatterer Interferometry (PSI) to multi-temporal Synthetic Aperture Radar (SAR) imagery to derive line-of-sight surface deformation velocities, and subsequently performing spatial intersection between these ground displacement zones, regional transportation vectors, and historical landslide databases, how many previously undocumented slow-moving landslides can be identified as actively affecting the mountainous road network in the Chania regional unit, Crete, Greece, during the 2015–2022 operational timeframe?",
+    "remarks": "Topic: landslide impact\nRegion: Chania regional unit, island of Crete, Greece (2015–2022)\nDatasets hint: Multi-temporal C-band Synthetic Aperture Radar (SAR) imagery to calculate surface deformation rates via interferometry, a Digital Elevation Model (DEM) for topographic phase removal and slope analysis, regional road network vector geometries, and a pre-existing local landslide inventory (vector polygons) to isolate newly identified events.\nVerification: The provided excerpt validates this analysis by detailing the application of a parallelized PSI (P-PSI) processing chain over the Chania regional unit. The authors explicitly state that this methodology successfully identified and monitored exactly 235 new slow-moving landslides that impacted the local road networks and were not previously documented in the pre-existing landslide inventory.\nCitation: Constantinos Nefros, Stavroula Alatza, Constantinos Loupasakis, Charalampos Kontoes (2023). Persistent Scatterer Interferometry (PSI) Technique for the Identification and Monitoring of Critical Landslide Areas in a Regional and Mountainous Road Network. https://doi.org/10.3390/rs15061550",
+    "source_paper": {
+        "title": "Persistent Scatterer Interferometry (PSI) Technique for the Identification and Monitoring of Critical Landslide Areas in a Regional and Mountainous Road Network",
+        "authors": "Constantinos Nefros, Stavroula Alatza, Constantinos Loupasakis, Charalampos Kontoes",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs15061550"
+    }
+}

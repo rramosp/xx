@@ -1,0 +1,10 @@
+{
+    "question": "Using a high-resolution Digital Elevation Model (DEM) combined with 2023 optical satellite imagery, first extract the water mask and channel boundaries of the Buzau River in the Vrancea seismic region of the Romanian Carpathians. Next, delineate the morphological boundaries and flow path of the major deep-seated landslide intersecting this river section. Based on these spatial intersections, what is the maximum estimated runout length of the landslide and what is the linear extent of the lateral occlusion it has caused on the river channel?",
+    "remarks": "Topic: landslide impact\nRegion: Buzau River valley, Vrancea seismic region, Romanian Carpathians, Europe (2023)\nDatasets hint: A Digital Elevation Model (DEM) to derive slope, aspect, and delineate the deep-seated landslide's morphological boundaries; multispectral optical imagery to map the river network, extract the water mask, and identify channel constrictions; and land cover datasets to identify and mask the dense coniferous and broadleaved forest coverage.\nVerification: The findings in the paper verify the answers to these geometric calculations, explicitly documenting the case study as a \"2.5 km long deep-seated landslide, that caused a 500 m lateral occlusion of Buzau River.\"\nCitation: Mihai Micu, Mirela Vasile, Florin Miron, Alexandru Onaca, Flavius Sîrbu,  (2023). Deciphering Complex Morphology and Structural Connectivity of High-Magnitude Deep-Seated Landslides via Airborne Laser Scanning: A Case Study in the Vrancea Seismic Region, Romanian Carpathians. https://doi.org/10.3390/rs15225286",
+    "source_paper": {
+        "title": "Deciphering Complex Morphology and Structural Connectivity of High-Magnitude Deep-Seated Landslides via Airborne Laser Scanning: A Case Study in the Vrancea Seismic Region, Romanian Carpathians",
+        "authors": "Mihai Micu, Mirela Vasile, Florin Miron, Alexandru Onaca, Flavius Sîrbu, ",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs15225286"
+    }
+}

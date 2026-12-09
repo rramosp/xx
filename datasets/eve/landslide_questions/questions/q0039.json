@@ -1,0 +1,10 @@
+{
+    "question": "By deriving surface deformation timeseries from synthetic aperture radar data, calculating topographic parameters from a digital elevation model, and correlating these with daily precipitation records for the period of 2018–2021, how do the kinematic displacement rates vary spatially across the Urbas landslide in northwest Slovenia, and does the entire landslide mass exhibit a uniform acceleration in response to the same heavy rainfall events?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Urbas landslide, northwest Slovenia, spanning the 2018–2021 period\nDatasets hint: This analysis requires time-series Synthetic Aperture Radar (SAR) imagery to calculate surface displacements via interferometry (InSAR), a high-resolution Digital Elevation Model (DEM) to derive slope and geomorphological boundaries, and gridded meteorological/precipitation datasets to identify heavy rainfall triggering events.\nVerification: The paper verifies that the landslide mass does NOT exhibit a uniform acceleration. The authors' findings explicitly conclude that the dynamics of the Urbas landslide differ along the landslide area due to local geological and hydrogeological conditions, and consequently, different parts of the landslide respond differently to the exact same external triggers (such as precipitation).\nCitation: Tina Peternel, Mitja Janža, Ela Šegina, Nejc Bezak, Matej Maček (2022). Recognition of Landslide Triggering Mechanisms and Dynamics Using GNSS, UAV Photogrammetry and In Situ Monitoring Data. https://doi.org/10.3390/rs14143277",
+    "source_paper": {
+        "title": "Recognition of Landslide Triggering Mechanisms and Dynamics Using GNSS, UAV Photogrammetry and In Situ Monitoring Data",
+        "authors": "Tina Peternel, Mitja Janža, Ela Šegina, Nejc Bezak, Matej Maček",
+        "year": 2022,
+        "url": "https://doi.org/10.3390/rs14143277"
+    }
+}

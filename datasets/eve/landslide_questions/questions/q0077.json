@@ -1,0 +1,10 @@
+{
+    "question": "By integrating time-series interferometric surface deformation rates with topographic data and local infrastructure networks, what was the spatial extent and mean annual displacement rate of the active deep-seated landslide in Alcoy, Spain between 2015 and 2019, and which specific bridge infrastructure providing access to the local industrial area intersects this identified zone of critical deformation?",
+    "remarks": "Topic: landslide impact\nRegion: Alcoy, Spain (2015-2019)\nDatasets hint: Time-series Synthetic Aperture Radar (SAR) imagery for Differential SAR Interferometry (DInSAR) to derive ground displacement rates, a high-resolution Digital Elevation Model (DEM) for topographic and slope context, and geospatial vector datasets mapping land cover, industrial zones, and road/bridge networks for spatial intersection.\nVerification: The provided excerpt verifies that DInSAR analysis successfully determined the boundaries and kinematics of a deep-seated landslide in Alcoy (spelled \"Alocy\" in the excerpt), Spain. It further confirms that this specific deformation zone intersects with critical infrastructure, causing severe structural damage that rendered a bridge unusable and cut off access to a major industrial area.\nCitation: José Luis Pastor, Roberto Tomás, Luca Lettieri, Adrián Riquelme, Miguel Cano, Donato Infante, Massimo Ramondini, Diego Di Martire (2019). Multi-Source Data Integration to Investigate a Deep-Seated Landslide Affecting a Bridge. https://doi.org/10.3390/rs11161878",
+    "source_paper": {
+        "title": "Multi-Source Data Integration to Investigate a Deep-Seated Landslide Affecting a Bridge",
+        "authors": "José Luis Pastor, Roberto Tomás, Luca Lettieri, Adrián Riquelme, Miguel Cano, Donato Infante, Massimo Ramondini, Diego Di Martire",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/rs11161878"
+    }
+}

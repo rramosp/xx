@@ -1,0 +1,10 @@
+{
+    "question": "When integrating multi-temporal SAR interferometry to map mean annual ground displacement in the Crati Valley (Southern Italy) between 2004 and 2010, and intersecting these displacement rates with a topographic slope model to isolate distinct geomorphological zones, what two primary phenomena account for the deformations observed on the steep hillslopes versus the flat quaternary deposits of the valley floor?",
+    "remarks": "Topic: landslide management\nRegion: Crati Valley, Southern Italy, 2004-2010\nDatasets hint: Multi-temporal Synthetic Aperture Radar (SAR) imagery for performing time-series interferometry (e.g., SBAS) to extract ground displacement rates, combined with a Digital Elevation Model (DEM) to calculate slope gradients and delineate steep hillslopes from flat valley floors.\nVerification: The paper confirms that the multi-temporal InSAR analysis of the Crati Valley between 2004 and 2010 reveals two dominant sources of ground deformation depending on the topography: gravitational mass movements (landslides) occurring on the hillslopes, and ground subsidence due to compaction in the quaternary deposits filling the valley floor.\nCitation: Giuseppe Cianflone, Cristiano Tolomei, Carlo Brunori, Stephen Monna, Rocco Dominici (2018). Landslides and Subsidence Assessment in the Crati Valley (Southern Italy) Using InSAR Data. https://doi.org/10.3390/geosciences8020067",
+    "source_paper": {
+        "title": "Landslides and Subsidence Assessment in the Crati Valley (Southern Italy) Using InSAR Data",
+        "authors": "Giuseppe Cianflone, Cristiano Tolomei, Carlo Brunori, Stephen Monna, Rocco Dominici",
+        "year": 2018,
+        "url": "https://doi.org/10.3390/geosciences8020067"
+    }
+}

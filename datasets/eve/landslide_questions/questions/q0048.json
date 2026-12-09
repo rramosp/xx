@@ -1,0 +1,10 @@
+{
+    "question": "By analyzing time-series satellite interferometry alongside high-resolution topography and urban land classifications, what is the total area of residential infrastructure in the Ivancich zone of Assisi, Italy, that exhibited active slow-moving surface displacements between 2009 and 2012, and how do the derived downslope deformation velocities correlate with the local topographic slope of these built-up zones?",
+    "remarks": "Topic: landslide impact\nRegion: Ivancich area, Assisi, Central Italy (2009-2012)\nDatasets hint: Answering this requires combining multi-temporal Synthetic Aperture Radar (SAR) imagery to derive surface displacement rates via interferometric processing (e.g., SBAS), a high-resolution Digital Elevation Model (DEM) to compute terrain slope and project Line-of-Sight (LOS) deformation into downslope vectors, and land cover or building footprint datasets to isolate and extract the affected residential infrastructure.\nVerification: The paper excerpt confirms the validity and context of this question by stating that the Ivancich area outside the historical center of Assisi (Central Italy) experienced a slow-moving landslide phenomenon affecting a residential area between 2009 and 2012. It verifies that dense spatial surface displacement of this kinematical activity can be successfully mapped using multi-temporal SAR imagery integrated with localized geomorphological data.\nCitation: Vincenzo De Novellis, Raffaele Castaldo, Piernicola Lollino, Michele Manunta, Pietro Tizzani (2016). Advanced Three-Dimensional Finite Element Modeling of a Slow Landslide through the Exploitation of DInSAR Measurements and in Situ Surveys. https://doi.org/10.3390/rs8080670",
+    "source_paper": {
+        "title": "Advanced Three-Dimensional Finite Element Modeling of a Slow Landslide through the Exploitation of DInSAR Measurements and in Situ Surveys",
+        "authors": "Vincenzo De Novellis, Raffaele Castaldo, Piernicola Lollino, Michele Manunta, Pietro Tizzani",
+        "year": 2016,
+        "url": "https://doi.org/10.3390/rs8080670"
+    }
+}

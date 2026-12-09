@@ -1,0 +1,10 @@
+{
+    "question": "By applying digital image correlation to a time-series of high-revisit multispectral optical satellite imagery, and utilizing a digital elevation model to calculate terrain slope and delineate the active landslide body, what were the estimated peak (moderately rapid) and background (slow) monthly surface displacement rates of the Ca' Lita earthslide-earthflow in the northern Apennines, Italy, between February 2016 and July 2019?",
+    "remarks": "Topic: landslide management\nRegion: Ca' Lita earthslide-earthflow, northern Apennines, Italy; February 2016 to July 2019\nDatasets hint: High-revisit multispectral optical imagery (specifically near-infrared or red bands at around 10 m spatial resolution) to perform cross-correlation and calculate displacement vector fields over time, along with a Digital Elevation Model (DEM) to derive slope gradients and isolate the landslide's spatial extent.\nVerification: The paper's findings verify that between February 2016 and July 2019, the Ca' Lita landslide experienced phases of moderately rapid velocity of approximately 10 m/month, which were interspersed with prolonged periods of slow background movements of approximately 10 cm/month.\nCitation: Marco Mulas, Giuseppe Ciccarese, Giovanni Truffelli, Alessandro Corsini (2020). Integration of Digital Image Correlation of Sentinel-2 Data and Continuous GNSS for Long-Term Slope Movements Monitoring in Moderately Rapid Landslides. https://doi.org/10.3390/rs12162605",
+    "source_paper": {
+        "title": "Integration of Digital Image Correlation of Sentinel-2 Data and Continuous GNSS for Long-Term Slope Movements Monitoring in Moderately Rapid Landslides",
+        "authors": "Marco Mulas, Giuseppe Ciccarese, Giovanni Truffelli, Alessandro Corsini",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/rs12162605"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "By comparing pre- and post-event satellite imagery from June 2018 and August 2018, what is the spatial extent of the morphological changes—specifically the area of the displaced landslide mass and the surface area of the newly formed landslide-dammed lake—in the Hítardalur valley, West Iceland, following the July 7, 2018 event?",
+    "remarks": "Topic: landslide impact\nRegion: Hítardalur valley, West Iceland, June to August 2018\nDatasets hint: Medium- to high-resolution optical imagery (to compute water indices like NDWI for mapping the newly formed lake and vegetation indices like NDVI to identify the landslide scar/deposits) and Synthetic Aperture Radar (SAR) imagery (using pre- and post-event backscatter intensity differences to delineate morphology changes and smooth water surfaces). A Digital Elevation Model (DEM) could also assist in analyzing the valley slope and river course.\nVerification: The paper confirms that on July 7, 2018, a large landslide occurred on the eastern slope of Fagraskógarfjall Mountain in Hítardalur valley. The findings verify that this event caused significant morphological impacts, specifically damming the river, altering its course, and leading to the formation of a landslide-dammed lake, all of which are detectable and quantifiable using a combination of SAR and optical remote sensing data.\nCitation: Z. Dabiri, D. Hölbling, L. Abad, D. Tiede (2019). ASSESSMENT OF LANDSLIDE-INDUCED MORPHOLOGY CHANGES USING AN OBJECT-BASED IMAGE ANALYSIS APPROACH: A CASE STUDY OF HÍTARDALUR, ICELAND. https://doi.org/10.5194/isprs-archives-xlii-3-w8-109-2019",
+    "source_paper": {
+        "title": "ASSESSMENT OF LANDSLIDE-INDUCED MORPHOLOGY CHANGES USING AN OBJECT-BASED IMAGE ANALYSIS APPROACH: A CASE STUDY OF HÍTARDALUR, ICELAND",
+        "authors": "Z. Dabiri, D. Hölbling, L. Abad, D. Tiede",
+        "year": 2019,
+        "url": "https://doi.org/10.5194/isprs-archives-xlii-3-w8-109-2019"
+    }
+}

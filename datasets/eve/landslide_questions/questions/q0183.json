@@ -1,0 +1,10 @@
+{
+    "question": "By calculating the topographic elevation difference between pre- and post-event high-resolution digital elevation models (DEMs) and combining the results with very-high-resolution optical imagery to delineate the scarp extent and extract longitudinal profiles, what was the pre-failure height of the affected Danube river bank near Dunasezeckso, Hungary, in early 2008, and what kinematic classification is given to this mass movement based on its morphological changes?",
+    "remarks": "Topic: landslide impact\nRegion: Dunasezeckso, Hungary, early 2008 (January to March)\nDatasets hint: High-resolution Digital Elevation Models (DEMs) for computing topographic differencing and extracting longitudinal profiles, alongside very-high-resolution optical imagery or orthophotos to map the spatial extent of the main scarp and displaced mass.\nVerification: The paper's abstract verifies that the landslide occurred on a 50 m high bank of the Danube river and states that the general view of the mass movement's morphology justifies its classification as a rotational slide.\nCitation: M. Karbon, E. Brückl, E. Hegedüs, A. Preh (2011). Kinematics of a mass movement constrained by sparse and inhomogeneous data. https://doi.org/10.5194/nhess-11-1609-2011",
+    "source_paper": {
+        "title": "Kinematics of a mass movement constrained by sparse and inhomogeneous data",
+        "authors": "M. Karbon, E. Brückl, E. Hegedüs, A. Preh",
+        "year": 2011,
+        "url": "https://doi.org/10.5194/nhess-11-1609-2011"
+    }
+}

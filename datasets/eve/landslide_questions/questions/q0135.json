@@ -1,0 +1,10 @@
+{
+    "question": "Following the 2016-2017 seismic sequence in the Central Apennines, Italy, what proportion of historically mapped landslides exhibited active ground deformation extending beyond their established boundaries, requiring spatial integration of regional landslide inventories with interferometric persistent scatterer displacement maps?",
+    "remarks": "Topic: landslide management\nRegion: Central Apennines, Italy (2016-2017 and immediate post-seismic period)\nDatasets hint: Time-series Synthetic Aperture Radar (SAR) imagery to derive ground displacement via Persistent Scatterer Interferometry (PS-InSAR), historical landslide inventory polygons (e.g., Hydrogeological Asset Plans) to define baseline boundaries, and infrastructure/land use vector data to assess potential socio-economic exposure.\nVerification: The study verifies this by demonstrating through multi-sensor PS-InSAR analysis that 30% of the analyzed landslides in the region exhibited displacement beyond their mapped perimeters, indicating potential expansion or historical underestimation of their spatial extent following the seismic events.\nCitation: Marta Zocchi, Claudia Masciulli, Giandomenico Mastrantoni, Francesco Troiani, Paolo Mazzanti, Gabriele Scarascia Mugnozza (2025). Automatic landslide prioritization at regional scale through PS-InSAR cluster analysis and socio-economic impacts. https://doi.org/10.1016/j.rsase.2024.101414",
+    "source_paper": {
+        "title": "Automatic landslide prioritization at regional scale through PS-InSAR cluster analysis and socio-economic impacts",
+        "authors": "Marta Zocchi, Claudia Masciulli, Giandomenico Mastrantoni, Francesco Troiani, Paolo Mazzanti, Gabriele Scarascia Mugnozza",
+        "year": 2025,
+        "url": "https://doi.org/10.1016/j.rsase.2024.101414"
+    }
+}

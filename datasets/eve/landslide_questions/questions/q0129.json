@@ -1,0 +1,10 @@
+{
+    "question": "What is the temporal correlation between cumulative heavy precipitation anomalies and the magnitude of surface geomorphological changes (specifically horizontal surface displacements and vertical elevation differences) at the active mudflow in La Guardia (Jaén, Southern Spain) between 2012 and 2014?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: La Guardia, Jaén (Southern Spain), 2012 to 2014\nDatasets hint: Time-series precipitation datasets (e.g., satellite-derived rainfall estimates or gridded weather data) to calculate cumulative rainfall and identify peak rainfall events; multi-temporal high-resolution optical imagery or aerial orthophotos for horizontal feature tracking; and multi-temporal high-resolution Digital Surface Models (DSMs) or LiDAR point clouds to compute differential elevation models.\nVerification: The paper verifies that differential models and orthophoto comparisons generated between 2012 and 2014 over this site yield measurable horizontal displacements of several meters and vertical displacements of several centimeters. Furthermore, the authors explicitly state that an analysis comparing these displacements to rainfall data revealed a \"significant temporal correlation between the two variables.\"\nCitation: T. Fernández, J. L. Pérez, F. J. Cardenal, A. López, J. M. Gómez, C. Colomo, J. Delgado, M. Sánchez (2015). USE OF A LIGHT UAV AND PHOTOGRAMMETRIC TECHNIQUES TO STUDY THE EVOLUTION OF A LANDSLIDE IN JAÉN (SOUTHERN SPAIN). https://doi.org/10.5194/isprsarchives-xl-3-w3-241-2015",
+    "source_paper": {
+        "title": "USE OF A LIGHT UAV AND PHOTOGRAMMETRIC TECHNIQUES TO STUDY THE EVOLUTION OF A LANDSLIDE IN JAÉN (SOUTHERN SPAIN)",
+        "authors": "T. Fernández, J. L. Pérez, F. J. Cardenal, A. López, J. M. Gómez, C. Colomo, J. Delgado, M. Sánchez",
+        "year": 2015,
+        "url": "https://doi.org/10.5194/isprsarchives-xl-3-w3-241-2015"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "By identifying the spatial extent of the rockfall event that occurred below the Ste-Germaine farm in Bar-Sur-Aube, France, in March 2014 using pre- and post-event satellite imagery, and spatially intersecting the delineated runout zone with local infrastructure layers, how many buildings and what specific type of road were directly threatened by the mass movement?",
+    "remarks": "Topic: landslide impact\nRegion: Bar-Sur-Aube, Aube Department, France (March 2014)\nDatasets hint: High-resolution optical or SAR imagery (from before and after March 2014 to perform change detection and map the landslide extent), a Digital Elevation Model (DEM) for assessing the slope and runout trajectory, and vector geographic datasets representing local infrastructure (building footprints and road networks).\nVerification: The paper's findings state that the notable March 2014 landslide below the Ste-Germaine farm in Bar-Sur-Aube resulted in a fall of rocks that directly threatened exactly two buildings and a communal road.\nCitation: Abdessamad Jari, Achraf Khaddari, Soufiane Hajaj, El Mostafa Bachaoui, Sabine Mohammedi, Amine Jellouli, Hassan Mosaid, Abderrazak El Harti, Ahmed Barakat (2023). Landslide Susceptibility Mapping Using Multi-Criteria Decision-Making (MCDM), Statistical, and Machine Learning Models in the Aube Department, France. https://doi.org/10.3390/earth4030037",
+    "source_paper": {
+        "title": "Landslide Susceptibility Mapping Using Multi-Criteria Decision-Making (MCDM), Statistical, and Machine Learning Models in the Aube Department, France",
+        "authors": "Abdessamad Jari, Achraf Khaddari, Soufiane Hajaj, El Mostafa Bachaoui, Sabine Mohammedi, Amine Jellouli, Hassan Mosaid, Abderrazak El Harti, Ahmed Barakat",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/earth4030037"
+    }
+}

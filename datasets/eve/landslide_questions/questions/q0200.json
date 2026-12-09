@@ -1,0 +1,10 @@
+{
+    "question": "When mapping shallow landslide susceptibility in the 70 km² Santa Marta de Penaguião council (Northern Portugal) for the baseline period up to 2012, which three Earth observation-derived predisposing factors provide the most conditionally independent and optimal predictive capacity, and what sequence of raster calculations (combining elevation data and optical imagery) is required to compute their spatial distributions?",
+    "remarks": "Topic: landslide management\nRegion: Santa Marta de Penaguião council, Northern Portugal (pre-2012)\nDatasets hint: A Digital Elevation Model (DEM) is needed to compute topographic derivatives, specifically slope angle and flow accumulation algorithms. Multispectral optical imagery is required for spectral classification to generate land use/land cover maps.\nVerification: The paper explicitly states that after evaluating 120 predictions, the best-performing and most conditionally independent model for shallow landslide susceptibility in this region requires exactly three predisposing factors: slope angle, inverse wetness index (which requires flow accumulation and slope), and land use.\nCitation: S. Pereira, J. L. Zêzere, C. Bateira (2012). Technical Note: Assessing predictive capacity and conditional independence of landslide predisposing factors for shallow landslide susceptibility models. https://doi.org/10.5194/nhess-12-979-2012",
+    "source_paper": {
+        "title": "Technical Note: Assessing predictive capacity and conditional independence of landslide predisposing factors for shallow landslide susceptibility models",
+        "authors": "S. Pereira, J. L. Zêzere, C. Bateira",
+        "year": 2012,
+        "url": "https://doi.org/10.5194/nhess-12-979-2012"
+    }
+}

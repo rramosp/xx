@@ -1,0 +1,10 @@
+{
+    "question": "How do seasonal precipitation patterns and intensive rainfall events correlate with the magnitude and timing of surface displacement at the Hollin Hill landslide in North Yorkshire, UK, between December 2014 and May 2016?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Hollin Hill, North Yorkshire, United Kingdom; December 2014 to May 2016\nDatasets hint: This analysis requires multi-temporal Synthetic Aperture Radar (SAR) imagery to generate a surface deformation time-series via InSAR processing, a Digital Elevation Model (DEM) for topographic phase removal and terrain parameter extraction, and high-resolution gridded precipitation data to extract rainfall time-series and identify heavy precipitation anomalies.\nVerification: The text confirms that the Hollin Hill landslide exhibits complex kinematics characterized by seasonal surface variations and episodic failures that are predominantly triggered by intensive rainfall and increased pore-water pressures.\nCitation: Maria V. Peppa, Jon P. Mills, Phil Moore, Pauline E. Miller, Jonathan E. Chambers (2017). Brief communication: Landslide motion from cross correlation of UAV-derived morphological attributes. https://doi.org/10.5194/nhess-17-2143-2017",
+    "source_paper": {
+        "title": "Brief communication: Landslide motion from cross correlation of UAV-derived morphological attributes",
+        "authors": "Maria V. Peppa, Jon P. Mills, Phil Moore, Pauline E. Miller, Jonathan E. Chambers",
+        "year": 2017,
+        "url": "https://doi.org/10.5194/nhess-17-2143-2017"
+    }
+}

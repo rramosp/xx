@@ -1,0 +1,10 @@
+{
+    "question": "How did the intense rainfall event of 2011 affect the spatial distribution of shallow landslides and mud-debris flows in the Cinque Terre region of Liguria, Italy, and what proportion of the identified failure initiation points were located on anthropogenically modified slopes, such as man-made terraces, versus natural terrain?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall\nRegion: Cinque Terre, Liguria, Italy (2011)\nDatasets hint: Answering this requires combining precipitation datasets to isolate the specific timeframe and intensity of the 2011 heavy rainfall event; high-resolution pre- and post-event optical imagery to map landslide scars and debris tracks (e.g., by calculating changes in vegetation indices); a high-resolution Digital Elevation Model (DEM) to compute slope steepness and identify terraced geomorphology; and land cover maps to mask and classify anthropogenic agricultural terraces versus natural vegetative land cover for spatial intersection.\nVerification: The excerpt verifies that in 2011, heavy rainfall in the Cinque Terre landscape triggered hundreds of small mud-debris flows with devastating combined effects. Furthermore, the paper explicitly identifies ancient man-made terraces, which are widespread on these slopes, as a primary source for shallow landslides in this specific Mediterranean geomorphological context.\nCitation: Guido Paliaga, Steven N. Ward, Fabio Luino, Francesco Faccini, Laura Turconi (2024). What If an Intense Rain Event Should Trigger Diffuse Shallow Landslides in a Small Mediterranean Catchment? Numerical Modeling Through Remote Sensing Techniques. https://doi.org/10.3390/rs16244658",
+    "source_paper": {
+        "title": "What If an Intense Rain Event Should Trigger Diffuse Shallow Landslides in a Small Mediterranean Catchment? Numerical Modeling Through Remote Sensing Techniques",
+        "authors": "Guido Paliaga, Steven N. Ward, Fabio Luino, Francesco Faccini, Laura Turconi",
+        "year": 2024,
+        "url": "https://doi.org/10.3390/rs16244658"
+    }
+}

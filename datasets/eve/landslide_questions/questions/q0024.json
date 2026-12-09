@@ -1,0 +1,10 @@
+{
+    "question": "Using multi-temporal Synthetic Aperture Radar (SAR) imagery acquired between 2015 and 2020 to calculate average line-of-sight displacement rates, what is the spatial extent of the slow-moving landslide anomaly in Pariana (Massa, Italy), and what is the total area of building footprints and length of the provincial road network situated within this actively deforming unstable zone?",
+    "remarks": "Topic: landslide impact\nRegion: Pariana, Massa, Tuscany, Italy (2015-2020)\nDatasets hint: Multi-temporal Synthetic Aperture Radar (SAR) imagery for interferometric (MT-InSAR) displacement analysis, a Digital Elevation Model (DEM) for topographic phase removal during InSAR processing, and vector datasets or high-resolution optical imagery containing building footprints and road network infrastructure.\nVerification: The paper verifies that satellite MT-InSAR effectively identifies the spatial distribution and long-term temporal evolution of the slow-moving landslide surface movements in Pariana. Furthermore, the study's findings confirm that the active landslide extent intersects a significant portion of the built-up area, specifically causing structural damage to numerous buildings (including a school) and the provincial road crossing the area, making these elements quantifiable via spatial overlay.\nCitation: Andrea Ciampalini, Paolo Farina, Luca Lombardi, Massimiliano Nocentini, Veronica Taurino, Roberto Guidi, Fernando della Pina, Davide Tavarini (2021). Integration of Satellite InSAR with a Wireless Network of Geotechnical Sensors for Slope Monitoring in Urban Areas: The Pariana Landslide Case (Massa, Italy). https://doi.org/10.3390/rs13132534",
+    "source_paper": {
+        "title": "Integration of Satellite InSAR with a Wireless Network of Geotechnical Sensors for Slope Monitoring in Urban Areas: The Pariana Landslide Case (Massa, Italy)",
+        "authors": "Andrea Ciampalini, Paolo Farina, Luca Lombardi, Massimiliano Nocentini, Veronica Taurino, Roberto Guidi, Fernando della Pina, Davide Tavarini",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/rs13132534"
+    }
+}

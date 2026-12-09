@@ -1,0 +1,10 @@
+{
+    "question": "By integrating digital elevation data to compute terrain slope and aspect, multispectral satellite imagery to classify land cover types, and historical precipitation data to identify areas exposed to intense rainfall events between 2000 and 2020, what is the spatial distribution of high landslide susceptibility zones within the Attica Region, Greece?",
+    "remarks": "Topic: landslide management\nRegion: Attica Region, Greece (2000 - 2020)\nDatasets hint: A Digital Elevation Model (DEM) is required to derive intermediate topographic variables like slope and aspect. Multispectral optical imagery is needed to perform land cover classification, and gridded geospatial precipitation data is necessary to calculate historical rainfall intensity. These intermediate spatial layers must be weighted and combined to generate a final susceptibility index map.\nVerification: The spatial distribution of the high susceptibility zones derived from the Earth observation analysis can be directly verified against the findings of Tavoularis et al. (2021). The authors developed and validated the first regional-scale (1:100,000) landslide susceptibility map for the entire Attica region using historical slope failure data from 1961 to 2020 and an interaction matrix of controlling factors, providing a definitive baseline of expected landslide susceptibility levels in the area.\nCitation: Nikolaos Tavoularis, George Papathanassiou, Athanassios Ganas, Panagiotis Argyrakis (2021). Development of the Landslide Susceptibility Map of Attica Region, Greece, Based on the Method of Rock Engineering System. https://doi.org/10.3390/land10020148",
+    "source_paper": {
+        "title": "Development of the Landslide Susceptibility Map of Attica Region, Greece, Based on the Method of Rock Engineering System",
+        "authors": "Nikolaos Tavoularis, George Papathanassiou, Athanassios Ganas, Panagiotis Argyrakis",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/land10020148"
+    }
+}

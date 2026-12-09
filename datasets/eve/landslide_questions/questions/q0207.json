@@ -1,0 +1,10 @@
+{
+    "question": "By integrating a digital elevation model to isolate steep terrain with high-temporal-resolution precipitation records, what is the spatial distribution of the ratio between summer and autumn heavy rainfall events in the Trentino-Alto Adige region from 2000 to 2009, and does this spatial distribution exhibit a distinct north-south divide in seasonal dominance?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall\nRegion: Trentino-Alto Adige region (eastern Italian Alps), 2000-2009\nDatasets hint: High-temporal-resolution precipitation data (hourly or daily to identify heavy rainfall events), a Digital Elevation Model (DEM) to compute slope and restrict the analysis to steep topography susceptible to debris flows, and geospatial administrative boundary data for the Trentino-Alto Adige region.\nVerification: The paper verifies this by demonstrating that 92% of the debris-flow-triggering rainfall events occur in the summer and fall seasons. Furthermore, the authors explicitly identify a \"strong north-south separation of summer-fall dominance\" regarding the seasonality of these events across the region.\nCitation: E. I. Nikolopoulos, M. Borga, F. Marra, S. Crema, L. Marchi (2015). Debris flows in the eastern Italian Alps: seasonality and atmospheric circulation patterns. https://doi.org/10.5194/nhess-15-647-2015",
+    "source_paper": {
+        "title": "Debris flows in the eastern Italian Alps: seasonality and atmospheric circulation patterns",
+        "authors": "E. I. Nikolopoulos, M. Borga, F. Marra, S. Crema, L. Marchi",
+        "year": 2015,
+        "url": "https://doi.org/10.5194/nhess-15-647-2015"
+    }
+}

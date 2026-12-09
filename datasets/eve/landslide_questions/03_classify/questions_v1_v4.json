@@ -1,0 +1,1778 @@
+[
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining distinct analytical dimensions by combining 2D multi-temporal shoreline change detection from optical imagery with 3D elevation differencing from DEMs, demanding specialist geomorphological knowledge and complex, methodology-dependent processing steps.",
+    "id": "q0010"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question requires retrieving specific methodological parameters (temporal window and velocity threshold) established in a published study, making it a lookup task, though empirically verifying these optimal values from raw SAR data would demand highly specialised InSAR processing and anomaly detection expertise.",
+    "id": "q0003"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining multi-sensor datasets (DEMs, Sentinel-1 DInSAR, and very-high-resolution optical imagery) to evaluate topographic metrics, ground displacement, and building damage, necessitating specialist knowledge in radar interferometry and landslide geomorphology.",
+    "id": "q0005"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The refined question requires no geospatial processing, relying entirely on extracting metadata (DEM resolution) and exact inventory counts directly from published landslide datasets and literature.",
+    "id": "q0009"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining temporal analysis of ground deformation (InSAR) with time-series precipitation data to evaluate meteorological thresholds, demanding specialist knowledge in geohazards and careful multi-step data integration.",
+    "id": "q0001"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question asks for specific dates, dimensions, and volumes established in existing literature regarding a specific landslide event, classifying it as a lookup, although verifying these figures independently would require complex InSAR processing and high-resolution DEM differencing.",
+    "id": "q0008"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow combining time-series SAR interferometry with spatial topographic analysis to identify geomorphological correlations, requiring advanced specialist knowledge in tectonic geomorphology and yielding results that are highly sensitive to the chosen methodology.",
+    "id": "q0007"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Although multiple datasets are integrated for spatial masking, the core objective is detecting a temporal anomaly in InSAR coherence, which requires specialised SAR processing and yields results highly sensitive to the qualitative thresholds used for topography and vegetation.",
+    "id": "q0002"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow chains temporal elevation change detection (DoD) with multi-sensor spatial masking and geomorphometric extraction, requiring specialized geological hazard expertise and access to non-standard, high-resolution topographic datasets.",
+    "id": "q0006"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining complex temporal SAR interferometry (PSI) processing with spatial correlation using a DEM and cross-dataset validation against an official landslide inventory, heavily relying on specialist InSAR expertise and methodology-dependent parameters.",
+    "id": "q0011"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow chains temporal change detection (pre- and post-event dNDVI) with spatial analysis (proximity to road networks), requiring specialist knowledge in natural hazard mapping to filter false positives, making the exact landslide count highly sensitive to threshold and methodology choices.",
+    "id": "q0013"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This workflow chains multi-source data integration by combining high-resolution spatial morphometrics (derived from local DEMs) and change detection (runout mapping) with meteorological records, requiring specialist geomorphological knowledge and access to likely proprietary or local high-res topographical data.",
+    "id": "q0014"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow intricately combines DEM spatial metrics, temporal precipitation data, and complex optical offset tracking to characterize landslide kinematics and assess InSAR limitations, requiring specialized geohazard expertise and yielding highly methodology-dependent results.",
+    "id": "q0004"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow chains multi-temporal InSAR processing to derive deformation rates with spatial vector intersection operations, requiring specialist radar interferometry knowledge and relying on complex algorithmic choices that heavily influence the final cluster count.",
+    "id": "q0018"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining together topographic change detection (DEM differencing for volume), spatial mapping (debris flow extent), and cross-sensor time-series correlation (meteorological drivers), necessitating specialized geomorphological expertise and non-standard high-resolution elevation data.",
+    "id": "q0017"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow integrating catchment morphometry, meteorological data, and high-resolution spatial change detection (erosion and deposition depths) that requires local, non-standard datasets (e.g., LiDAR or UAV surveys) and specialist geomorphological knowledge.",
+    "id": "q0016"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires combining spatial terrain analysis, temporal change detection (land cover and InSAR subsidence), and climate data extraction to holistically assess landslide susceptibility, demanding specialised geomorphological and geodetic expertise and highly methodology-dependent processing.",
+    "id": "q0012"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires an integrated workflow combining temporal breakpoint detection on InSAR deformation time series with multi-source correlation against precipitation data, demanding specialized domain knowledge in geohazards and highly methodology-dependent processing.",
+    "id": "q0015"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "Deriving and spatially characterising landslide extents and displacement rates from a DInSAR time-series requires complex, specialised radar interferometry processing, and the exact values depend on methodological choices such as coherence thresholds and phase unwrapping algorithms.",
+    "id": "q0019"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This complex analysis chains together multi-source time-series processing (precipitation, DEMs, landslide inventories) with meteorological pattern classification, requiring specialized geomorphological and climatological expertise and making exact reproduction highly methodology-dependent.",
+    "id": "q0023"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires synthesizing multi-temporal high-resolution terrain differencing to measure landslide displacement with meteorological data to identify instability drivers, demanding specialized geomorphological expertise and complex processing of non-standard datasets.",
+    "id": "q0022"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core workflow focuses on spatial relationships between mapped landslides and terrain features (slope, land cover, roads), which requires specialized geomorphological knowledge to accurately map slope failures from optical imagery.",
+    "id": "q0027"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a highly complex integration of historical landslide inventories with multi-source spatial predictors to perform susceptibility modelling, a methodology-dependent task requiring specific regional data and specialist geohazard expertise.",
+    "id": "q0020"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This workflow chains multi-temporal InSAR processing with spatial topographic intersections to derive geomorphological phenomena, requiring specialised geodetic and geological knowledge to generate highly algorithm-sensitive displacement parameters.",
+    "id": "q0025"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining multi-source inputs (topographic, optical, meteorological) into a complex, domain-specific spatial modelling workflow to evaluate landslide susceptibility and NBS suitability, yielding results that are highly sensitive to methodological choices.",
+    "id": "q0021"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow involves comparing DEMs from two time periods to quantify landslide elevation and volume changes, requiring geomorphological expertise and access to historical regional topographic data that is difficult to process and independently verify without exact zone boundaries.",
+    "id": "q0028"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question revolves around extracting a precise deformation time series to track subsidence rates over time before and after an earthquake, requiring highly specialised InSAR processing that is methodology-dependent and difficult to reproduce.",
+    "id": "q0029"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining complex InSAR time-series deformation processing with DEM-based spatial projection to derive along-slope velocities, necessitating specialist radar interferometry knowledge and multi-step computational pipelines.",
+    "id": "q0026"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires complex InSAR time-series analysis to extract a temporal deformation trend, which demands highly specialised radar expertise and is difficult to perfectly reproduce due to sensitivity to processing parameters and reference point selection.",
+    "id": "q0031"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This question requires combining temporal displacement derivation via complex Digital Image Correlation (DIC) algorithms with spatial vegetation mapping to evaluate method performance, necessitating specialized knowledge in landslide kinematics and photogrammetry.",
+    "id": "q0032"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands chaining advanced InSAR time-series processing with meteorological data analysis to assess landslide drivers, which requires specialist geohazard knowledge and makes the exact peak deformation velocities highly sensitive to the processing pipeline.",
+    "id": "q0034"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The refined question requires retrieving specific factual values—such as max elevation, total area, and exact rainfall accumulations at specific stations—which is fundamentally a lookup from existing datasets or literature rather than complex geospatial processing.",
+    "id": "q0030"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question demands a complex integration of spatial data (DEM, soil maps), temporal meteorological data (rainfall events), and landslide occurrences to derive empirical geomorphological thresholds, requiring specialized domain expertise and custom methodologies.",
+    "id": "q0033"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "medium",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question relies on extracting specific topographic statistics and satellite metadata (such as the exact timeframe and line-of-sight angle used in a prior analysis) directly from published literature regarding the Mortisa landslide.",
+    "id": "q0035"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex integration of temporal surface displacement analysis (e.g., InSAR), spatial watershed delineation, and hydro-meteorological time-series modeling to establish a predictive hydro-kinematic relationship, requiring specialized geotechnical expertise and highly methodology-dependent modeling.",
+    "id": "q0038"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires a composite workflow that integrates multi-temporal change detection, spatial dimension measurement, and topographic masking to assess both the spatial extent and temporal persistence of a landslide.",
+    "id": "q0036"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires an integrated workflow combining multi-sensor InSAR time-series processing, spatial decomposition of ascending and descending orbits into 2D velocity vectors, and temporal correlation with meteorological events, demanding specialized radar interferometry expertise.",
+    "id": "q0037"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "Deriving line-of-sight ground displacement velocities via multi-temporal InSAR requires highly specialised processing of time-series radar data, and the resulting values are sensitive to algorithmic choices such as phase unwrapping and atmospheric correction.",
+    "id": "q0040"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "Assessing the multi-faceted impacts of a landslide requires integrating temporal DEM differencing (for volumes and topographic changes) with spatial GIS overlays involving land cover and infrastructure datasets.",
+    "id": "q0042"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core analytical workflow requires computing volumetric change (erosion and accumulation) by differencing multi-temporal high-resolution topography over a one-year period, which relies on specialised, typically non-public local datasets and domain-specific geomorphological methods.",
+    "id": "q0039"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining together meteorological data, topographic analysis, and complex surface displacement mapping (likely via SAR offset tracking or high-resolution optical correlation) to determine the multi-factor drivers of a landslide, demanding specialised geohazard expertise.",
+    "id": "q0046"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining fundamentally different analyses, including 3D volumetric change detection (DoD) from high-resolution DEMs, extraction of meteorological triggers, and spatiotemporal tracking of infrastructure impacts, demanding specialized geohazard expertise and proprietary high-resolution elevation data.",
+    "id": "q0044"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "While the question requests basic extractions for elevation and rainfall, the core analytical workflow is a temporal analysis tracking the evolution of ground deformation rates over time across different InSAR missions, requiring specialized processing and yielding highly methodology-dependent results.",
+    "id": "q0024"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question primarily requires extracting specific sensor specifications, geomorphological measurements, and methodological thresholds directly from published literature rather than performing geospatial computations.",
+    "id": "q0041"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining together topographic, meteorological, and land cover analyses with a specific regional landslide inventory to quantify hazard triggers, demanding specialized geomorphological knowledge and localized data.",
+    "id": "q0045"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Deriving characteristic ground deformation velocities requires complex InSAR time-series processing to track displacement over time, demanding specialist expertise in radar interferometry and resulting in highly methodology-dependent values.",
+    "id": "q0043"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This workflow requires chaining together complex multi-temporal DInSAR processing, topographic analysis from a DEM, and spatial correlation between deformation and altitude/slope, demanding specialist interferometry skills and yielding highly methodology-dependent results.",
+    "id": "q0048"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining spatial terrain analysis, temporal change detection of burn severity, and correlation with rainfall and landslide events, demanding specialised geomorphological knowledge and highly methodology-dependent modelling.",
+    "id": "q0047"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question necessitates a complex integration of temporal time-series correlation (SAR interferometry vs. meteorological data) and spatial assessment against independent geomorphological hazard maps, requiring specialist geotechnical and advanced SAR processing expertise.",
+    "id": "q0051"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow fundamentally compares medium-resolution (EU-DEM, OSM) and high-resolution datasets to quantify discrepancies and assess geometric detail loss, requiring specialized geomorphological hazard expertise and making exact reproduction highly dependent on proprietary data and precise, unpublished study area boundaries.",
+    "id": "q0050"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This complex workflow requires integrating meteorological time series, multi-temporal optical imagery for change detection, DEM analysis for topography, and vector intersection, necessitating geomorphological expertise.",
+    "id": "q0056"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This question requires an integrated analysis chaining temporal topographic change detection (DEMs of Difference), multispectral vegetation masking, and cross-dataset correlation with meteorological records, demanding specialized geomorphological expertise and complex, parameter-sensitive processing that is difficult to reproduce using standard public archives.",
+    "id": "q0052"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This workflow requires chaining complex temporal InSAR processing and 2D/slope decomposition with spatial intersection of external infrastructure datasets, demanding specialized geodetic expertise and producing results that are highly sensitive to processing parameters.",
+    "id": "q0053"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question chains together temporal change detection (pre- and post-storm NDVI) with spatial pattern analysis and multi-source data fusion (terrain morphology, meteorological wind models, and optical imagery), requiring specialized geomorphological and meteorological expertise.",
+    "id": "q0061"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "medium",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The workflow relies on standard GIS area and percentage calculations from specific categorical maps for a single timeframe, though it requires accessing regional Italian open datasets rather than standard global archives.",
+    "id": "q0049"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining temporal land-cover change detection (1936 vs 2018) with a spatial intersection analysis against a hydrogeological risk map, necessitating specialized non-standard historical datasets and domain expertise.",
+    "id": "q0062"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This analysis requires chaining fundamentally different and complex workflows, including InSAR time-series processing for pre-event rates, image offset tracking for co-event displacements, and DEM integration for 3D kinematics, demanding advanced geodetic expertise.",
+    "id": "q0054"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining temporal change detection across optical and SAR sensors with spatial aggregation and topographical data to perform a complex, domain-specific landslide susceptibility assessment, making it highly dependent on methodology.",
+    "id": "q0060"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Although combining multiple SAR viewing geometries is required, the core analytical aim is to derive long-term temporal displacement trends (subsidence rates), necessitating complex InSAR time-series processing where maximum values are highly sensitive to specific algorithm parameters and scatterer selection.",
+    "id": "q0055"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining spatial overlays, multi-source data integration (DEM, multispectral, meteorological, and vector networks), and temporal precipitation data to characterize landslide susceptibility, necessitating specialized geohazard knowledge and proprietary or specific regional landslide inventory data.",
+    "id": "q0059"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands chaining multi-temporal SAR interferometry (PSI) processing with spatial GIS intersections and cross-dataset historical validations, requiring specialist InSAR knowledge and subjective parameter choices that heavily influence the final count.",
+    "id": "q0064"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "Identifying the critical season for landslide preconditioning requires chaining spatial masking (slope isolation via DEM) with multi-sensor temporal tracking (precipitation, ET, LAI) and specialized hydrological modeling.",
+    "id": "q0058"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The core analysis requires characterizing the spatial distribution and relationships of landslides against topographic and geological variables, which demands specialized geomorphological expertise and involves complex, highly methodology-dependent steps to identify landslides and compute correlations.",
+    "id": "q0057"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This question requires combining topographic, meteorological, and complex geodetic (InSAR) datasets to evaluate landslide kinematics, necessitating advanced multi-step processing and specialist geohazard expertise.",
+    "id": "q0065"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining topographic spatial analysis (DEM derivatives) with climate projection datasets to run a specialized landslide susceptibility model, followed by a temporal comparison to evaluate future risk.",
+    "id": "q0067"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This workflow inherently requires integrating spatial topography data with multi-source temporal timeseries (precipitation, soil moisture) and complex geotechnical modelling to determine landslide triggering thresholds, demanding highly specialized domain knowledge and making independent reproduction highly sensitive to methodological choices.",
+    "id": "q0063"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core analytical objective is to characterise the spatial extent, elevation range, and spatial distribution of displacement for a specific landslide event, which requires specialised sub-pixel image correlation techniques applied to multi-sensor data.",
+    "id": "q0070"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining complex temporal PS-InSAR processing, spatial delineation of geomorphological units, and correlation with meteorological data, necessitating specialist expertise and highly specialised algorithms.",
+    "id": "q0069"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires correlating InSAR-derived surface displacement time series with hydro-meteorological datasets to quantify temporal delay-response mechanisms, representing a complex multi-domain integration.",
+    "id": "q0066"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question demands a complex integration of spatio-temporal InSAR time-series analysis (PSI) and meteorological data (precipitation) to identify physical drivers of landslide kinematics, requiring highly specialized radar interferometry expertise.",
+    "id": "q0072"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This workflow genuinely chains together multi-track InSAR spatial processing to extract 2D landslide kinematics and cross-correlates these temporal displacement signals with precipitation datasets to identify temporal lags, requiring highly specialised geohazard expertise.",
+    "id": "q0074"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "Deriving the landslide volume and subsequent slope deformation requires complex temporal comparisons of high-resolution pre- and post-event DEMs along with specialized InSAR time-series processing, which is highly challenging to reproduce using standard public satellite archives.",
+    "id": "q0068"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This workflow requires integrating multi-temporal optical imagery to map landslides, auxiliary meteorological/seismic records to attribute triggers, and a DEM to extract specific geomorphological metrics, demanding highly specialised domain knowledge and complex, methodology-dependent processing.",
+    "id": "q0075"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow centers on temporal change detection (DEM differencing and InSAR displacement tracking), requiring highly specialized expertise in landslide kinematics and proprietary high-resolution data, yielding results that are highly sensitive to processing parameters.",
+    "id": "q0073"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow combining temporal meteorological analysis (precipitation thresholds and totals) with spatial change detection (mapping new landslides), requiring specialist geomorphological knowledge and yielding highly methodology-dependent results.",
+    "id": "q0071"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The primary workflow requires characterising the spatial distribution of ground deformation across different geomorphological zones, though generating the inputs necessitates highly specialised InSAR processing of historical SAR archives.",
+    "id": "q0076"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands chaining complex Sentinel-1 DInSAR time-series processing with spatial infrastructure intersection and geomorphological interpretation, requiring specialist radar expertise to derive displacement velocities that are inherently highly sensitive to processing parameters.",
+    "id": "q0077"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a highly complex workflow combining time-series InSAR processing, DEM-based spatial terrain analysis, and multi-geometry (ascending/descending) radar integration, requiring specialized geodetic expertise to execute.",
+    "id": "q0079"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question explicitly chains multiple analytical dimensions—deriving spatial landslide extents via complex InSAR processing, optical footprint mapping, and temporal meteorological anomaly detection—requiring highly specialized domain expertise where results are very sensitive to methodology.",
+    "id": "q0083"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining together complex multi-temporal InSAR deformation processing with spatial topographic metrics derived from a DEM, which demands advanced geomorphological and interferometric expertise.",
+    "id": "q0082"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow combines complex temporal A-DInSAR processing with spatial terrain and land cover analysis to assess inventory coverage, requiring proprietary SAR data and specialist interferometry knowledge, with results highly dependent on the chosen processing algorithms and density thresholds.",
+    "id": "q0080"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining complex InSAR time series processing and optical image correlation with meteorological data analysis to establish temporal correlations and lag times, demanding highly specialised domain knowledge and complex multi-step methodologies.",
+    "id": "q0085"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining together multi-temporal high-resolution topographic differencing (DoD), meteorological time-series analysis, and spatial GIS routing, relying heavily on non-standard proprietary drone/LiDAR datasets and highly methodology-dependent thresholding techniques.",
+    "id": "q0078"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This question combines spatial morphometric characterisation, temporal change detection (DEM differencing), and multi-sensor data (Ground-Based InSAR), requiring specialised geomorphological expertise and access to highly specific, likely proprietary, high-resolution datasets.",
+    "id": "q0084"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This question combines multi-temporal topographic change detection (computing erosion and accumulation volumes via DEM differencing) with spatial geomorphometric analysis (classifying steep slope areas), requiring specialist knowledge of landslide dynamics and very high-resolution, likely non-public data (e.g., UAV or terrestrial LiDAR) to achieve the precise volumetric measurements.",
+    "id": "q0086"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question primarily focuses on spatial patterns by requiring a multi-criteria spatial evaluation of landslide susceptibility across a basin, which involves subjective methodological choices (weightings, parameterization) and requires specialist geomorphological expertise to construct and verify.",
+    "id": "q0087"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "Calculating landslide displacement rates requires specialized digital image correlation algorithms applied to a time-series of optical imagery, demanding significant geomorphological expertise and careful parameterization.",
+    "id": "q0089"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a multi-decadal temporal change analysis of landslide deformation using multi-mission InSAR, requiring highly specialised interferometric processing that is sensitive to reference point and parameter choices.",
+    "id": "q0091"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining complex Persistent Scatterer Interferometry (PSI) processing with optical image interpretation to map landslide extents and project deformation velocities, necessitating specialized InSAR expertise and proprietary or less-accessible historical SAR data.",
+    "id": "q0088"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Answering this from earth observation data requires a complex, multi-source workflow chaining together multispectral burn severity mapping, DEM-based geomorphometric analysis, meteorological data integration, and highly specialized post-fire debris flow volume estimations.",
+    "id": "q0090"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands the spatial characterisation of displacement rates and scatterer densities across different landslide zones, requiring complex multi-temporal InSAR processing and specialised radar expertise.",
+    "id": "q0081"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a highly complex workflow combining spatial burn area delineation, terrain analysis, and multi-source spatio-temporal correlation with precipitation and landslide inventories, requiring specialist geohazard expertise and non-standard landslide occurrence data.",
+    "id": "q0092"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires mapping the spatial morphology and geometric properties of a landslide and its spatial intersection with a river, which demands specialist geomorphological expertise and entails some methodological subjectivity in defining boundary limits.",
+    "id": "q0095"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This question requires an advanced integration of temporal change detection (vegetation indices), spatial terrain analysis (DEMs), and multi-source cross-dataset correlation (hydrometeorological time series) to derive complex landslide triggering thresholds, demanding deep geomorphological expertise and methodology-dependent modeling.",
+    "id": "q0096"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex, multi-sensor workflow integrating DInSAR processing, optical vegetation indices, and precipitation data to assess phase coherence and the accuracy of ground displacement estimations.",
+    "id": "q0094"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires a multi-criteria spatial analysis intersecting landslide inventories with topographic and anthropogenic factors to produce a susceptibility map, which relies heavily on specialized geomorphological modeling and proprietary local datasets like maps of dry-wall terraces.",
+    "id": "q0099"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires combining long-term temporal change detection of a small water body using historical imagery with meteorological time series (precipitation and drought indices) to establish causal geomorphological relationships.",
+    "id": "q0101"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining complex temporal InSAR processing with spatial topographic analysis to assess landslide kinematics, requiring specialist geohazard expertise and yielding results that are highly sensitive to processing parameters.",
+    "id": "q0093"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires synthesizing topographical DEM data, optical land cover classifications, geological vector maps, and high-resolution LiDAR DTMs to model landslide susceptibility and extract varied spatial metrics, demanding specialist geomorphological expertise and complex multi-source integration.",
+    "id": "q0098"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining together DEM spatial analysis, precipitation time-series extraction, and advanced InSAR displacement processing to correlate meteorological drivers with geomorphological responses, demanding highly specialised domain knowledge and yielding methodology-dependent results.",
+    "id": "q0102"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires combining spatial landslide inventory mapping, topographic slope analysis, and physical soil moisture modelling to assess hazard susceptibility, demanding specialised geomorphological expertise and complex, methodology-dependent workflows.",
+    "id": "q0103"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This question requires chaining spatial analysis (calculating landslide dimensions and volumes using DEMs) with temporal analysis (deriving displacement rates via InSAR or feature tracking), demanding specialized geophysical processing that is highly sensitive to methodological choices.",
+    "id": "q0097"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining temporal change detection for landslide identification with spatial and topographic analysis (slope gradients) and multi-dataset integration (precipitation anomalies), necessitating specialist geomorphological knowledge.",
+    "id": "q0104"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Deriving precise landslide displacement rates requires complex time-series InSAR processing, which demands specialist knowledge in radar interferometry, and the exact peak values are highly sensitive to processing parameters and unwrapping methodologies.",
+    "id": "q0100"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires integrating spatial terrain analysis using a DEM to define landslide-susceptible geomorphological zones with long-term time-series analysis of daily regional precipitation records to extract season-specific climatic trends, demanding specialist hydro-climatological expertise and specific regional datasets.",
+    "id": "q0108"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core workflow requires computing derived topographic metrics (slope and planar curvature) from a local high-resolution DEM to calculate the total area of specific susceptibility zones, demanding geomorphological expertise and careful parameter choices.",
+    "id": "q0106"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow demands integrating meteorological data, optical image correlation (DIC), DEM differencing, and InSAR to characterize landslide kinematics, requiring advanced multi-modal processing and specialized geohazard expertise.",
+    "id": "q0107"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question combines multi-temporal 3D topographic change detection with spatial kinematic rockfall modelling, requiring highly specialised geomorphological expertise and specific high-resolution local survey datasets.",
+    "id": "q0109"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow that integrates spatial catchment characterisation (area, terracing) with specialised physical debris-flow simulations, requiring advanced geomorphological modeling expertise.",
+    "id": "q0111"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The core analytical workflow demands spatial operations (slope derivation, buffering, and intersection with infrastructure networks) to identify threatened locations, but verifying a small 60 m³ rockfall event requires specialized geohazard expertise and extremely high-resolution or proprietary data.",
+    "id": "q0110"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core analytical workflow involves DEM differencing to extract temporal trends in surface elevation over specific time periods, which requires domain-specific glaciological knowledge and high-resolution topographic data that are challenging to reproduce.",
+    "id": "q0113"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question demands a multi-step, multi-dimensional workflow that chains temporal change detection (mapping the rockfall using pre- and post-event imagery) with spatial multi-source analysis (intersecting the mapped extent with infrastructure vector layers), requiring high-resolution commercial imagery and specialist geohazard expertise.",
+    "id": "q0112"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires an integrated analysis chaining spatial terrain modeling, temporal precipitation probability assessment, and cross-dataset validation of ground claims with aerial imagery, demanding specialized geomorphological expertise.",
+    "id": "q0114"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining spatial morphometric analysis on a DEM with temporal change detection (post-event optical image classification) to compute spatial overlaps, demanding advanced geomorphological expertise.",
+    "id": "q0105"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The workflow requires an integrated analysis that chains multi-sensor data fusion (optical NDVI masking), temporal change detection (InSAR coherence loss), and spatial intersection with vector road networks, demanding specialist SAR expertise to reliably identify the specific highway affected.",
+    "id": "q0118"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question requires extracting specific findings—such as exact landslide counts, total affected area, and predefined morphological classification thresholds—directly from a published geomorphological study rather than performing an independent geospatial computation.",
+    "id": "q0115"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core operation involves tracking and analyzing a deformation time series to determine a maximum rate of change and identify seasonal patterns, which requires specialized InSAR processing (PSI) that is difficult to reproduce without dedicated software and expertise.",
+    "id": "q0116"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining spatial topographic analysis with temporal multi-source hydro-meteorological data to derive complex physical landslide mechanisms, necessitating specialized geomorphological modeling that is highly interpretation-dependent.",
+    "id": "q0121"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The primary analytical workflow requires mapping and characterising the spatial distribution of combined hydrometeorological variables (rainfall and snowmelt) over specific topographic features (steep slopes) during discrete events, demanding specialised hydrological data and terrain analysis.",
+    "id": "q0119"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow centres on temporal topographic differencing to detect mass movements over time, requiring specialized coastal geomorphology expertise and high-resolution 3D datasets, yielding event counts and affected areas that are highly sensitive to methodological thresholds.",
+    "id": "q0128"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow inherently chains temporal change detection (pre- and post-event optical differencing) with spatial operations (river buffering) and multi-source data integration (DEMs, optical imagery, vector networks) to isolate geomorphological hazards.",
+    "id": "q0120"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining multi-year InSAR time-series processing, multi-track vector decomposition, and spatial correlation with building damage, demanding specialised geophysical expertise and yielding methodology-dependent, interpretative results.",
+    "id": "q0126"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This question requires integrating multi-temporal change detection (landslide mapping) with spatial multi-criteria intersections (topography, land cover) to back-calculate a geotechnical parameter (soil cohesion), which heavily depends on specific modeling choices and expert domain knowledge.",
+    "id": "q0125"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Deriving landslide displacement rates and snow-induced decorrelation periods requires complex time-series SAR interferometry, which demands specialist radar expertise and involves processing choices that significantly affect the final estimated velocities.",
+    "id": "q0122"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Creating a mass movement hazard model by combining terrain attributes, historical landslide inventories, and spatiotemporal triggers requires chaining multi-source spatial and temporal data into a complex statistical model, making verification difficult and highly dependent on domain-specific methodological choices.",
+    "id": "q0127"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "Although utilizing multiple datasets (SAR, DEM, infrastructure vectors), the core objective is to calculate surface subsidence rates over time; this requires specialist Persistent Scatterer Interferometry (PSI) software beyond standard platforms like GEE, and yields exact millimeter-level results that depend on methodological choices such as reference point selection and phase unwrapping algorithms.",
+    "id": "q0117"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question demands the extraction of specific geotechnical thresholds, phenological periods, and historical rainfall parameters from specialised literature on the Sarno landslides, rather than requiring direct geospatial computation.",
+    "id": "q0124"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow involves characterising the spatial extents and precipitation ranges of specific regions, requiring spatial analysis of specialised national lithological datasets and precipitation data.",
+    "id": "q0123"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires integrating temporal meteorological data with complex spatial 3D surface displacement measurements to establish a geomorphological correlation, demanding specialist knowledge and advanced processing beyond standard GEE capabilities.",
+    "id": "q0129"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core analytical workflow involves temporal change detection between pre- and post-event imagery to quantify morphological changes, requiring geomorphological expertise to accurately delineate landslide mass and riverbed features, with answers moderately dependent on classification methodology.",
+    "id": "q0134"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The refined question has transformed a complex spatial analysis into a series of requests for specific dates, study parameters, and reported damage statistics, requiring only factual extraction from literature or metadata.",
+    "id": "q0132"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This question explicitly chains distinct workflows—temporal SAR change detection (InSAR coherence and backscatter) and spatial terrain analysis (DEM flow paths)—requiring specialized radar and geohazard expertise, as well as complex SLC processing not easily reproducible in standard platforms like GEE.",
+    "id": "q0137"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a highly complex workflow that chains together multi-temporal InSAR processing, high-resolution DEM integration, and cross-dataset atmospheric delay modeling to compute landslide displacement and assess tracking accuracy.",
+    "id": "q0131"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This workflow chains temporal precipitation baseline and anomaly calculations with spatial terrain analysis (DEM slopes) and vector overlay (road networks) to model debris flow hazards, requiring specialized geomorphological expertise.",
+    "id": "q0139"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining spatial terrain analysis, cross-dataset integration (hydrological and geological layers), and complex statistical modelling to determine landslide susceptibility factors.",
+    "id": "q0130"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining geomorphometric derivation (landslide susceptibility modeling) with spatial overlays of multi-source data (EO-derived DEMs and demographic census tracts), demanding specialist geomorphological knowledge and specific historical datasets.",
+    "id": "q0136"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question primarily focuses on comparing InSAR-derived phase observations with multiple numerical weather models (ERA5, MERRA2), requiring specialised multi-step interferometric processing and atmospheric correction algorithms that are sensitive to methodological choices.",
+    "id": "q0138"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires spatial extraction and characterization of topographic and meteorological variables within specific local rockfall hazard zones, but producing the exact statistical values is highly methodology-dependent and relies on specialized, non-standard geomorphological boundary definitions.",
+    "id": "q0133"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "Identifying the inundated highway requires chaining temporal change detection for sediment mapping with spatial DEM watershed delineation and multi-source infrastructure overlay, alongside specialised geomorphological interpretation of a small-scale debris flow.",
+    "id": "q0146"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a highly complex workflow combining meteorological data, DEM derivatives, and optical change detection to extract highly specific geomorphological parameters of a debris flow, requiring specialist knowledge and resulting in methodology-dependent metrics.",
+    "id": "q0142"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This requires integrating multi-temporal optical imagery and DEMs to model complex spatiotemporal point patterns (path-dependency of landslides), demanding specialized geomorphological modeling and highly methodology-dependent parameters.",
+    "id": "q0143"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining complex multi-temporal radar interferometry (PS-InSAR) with spatial topological analysis across independent datasets to quantify geomorphological changes, heavily depending on specific methodological thresholds.",
+    "id": "q0135"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands spatial mapping and topographic characterisation of geomorphological features (debris flow scarps), requiring specialist interpretation of historical aerial imagery that is highly subjective and not readily available in standard public archives.",
+    "id": "q0140"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a highly complex synthesis of topographical catchment derivation, meteorological data extraction, land-cover classification, and geomorphological landslide mapping, making it a multi-source integrated analysis.",
+    "id": "q0141"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires integrating topography, meteorological data, and a specific post-event landslide inventory to extract localized metrics, requiring domain knowledge in geohydrological hazards and access to event-specific ground truth data.",
+    "id": "q0147"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core workflow focuses on comparing two spatial allocation methodologies (areal weighting versus dasymetric mapping) to evaluate the spatial distribution of population exposure to landslide hazards, requiring specialized geographic information and hazard assessment expertise.",
+    "id": "q0144"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires deriving slope distributions from a high-resolution regional DEM and performing spatial zonal analysis across specific geological units to statistically identify geomorphological thresholds, which demands specialist expertise and careful methodology.",
+    "id": "q0150"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Determining landslide susceptibility requires integrating meteorological, topographic, and land cover datasets into a specialist geotechnical or probabilistic model, making independent reproduction difficult and highly sensitive to methodological choices.",
+    "id": "q0145"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires spatial characterisation of morphometric parameters and precise geological outcrop delineations, necessitating high-resolution topography data and specialist geomorphological expertise to map mass movements.",
+    "id": "q0148"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "Calculating landslide volumes and specific runout distances requires complex spatial measurements and pre-/post-event DEM differencing, relying heavily on specialized geomorphological expertise and high-resolution, often proprietary, topographic data.",
+    "id": "q0149"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires generating a DEM of Difference across two time periods, necessitating specialized geomorphological expertise and access to high-resolution pre- and post-event elevation data, with results being moderately sensitive to co-registration and masking methods.",
+    "id": "q0156"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow integrating multi-sensor data (optical imagery and a DEM) with temporal displacement tracking and meteorological constraint assessments, requiring specialized sub-pixel cross-correlation algorithms, proprietary high-cadence data, and geomorphological expertise.",
+    "id": "q0153"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The core analysis requires quantifying temporal changes in landslide morphology between two dates, demanding specialized geomorphological expertise, historical data not standard in public archives, and methodology-dependent delineation techniques.",
+    "id": "q0157"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining meteorological event isolation, post-event landslide detection, and morphological spatial pattern analysis (MSPA) of land cover to assess complex spatio-temporal relationships.",
+    "id": "q0152"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question primarily involves retrieving specific, known geomorphological and seismic parameters of a documented historical rockfall event from published literature or disaster databases.",
+    "id": "q0155"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining multi-source spatial intersections (landslide inventories and DEM slopes) with complex temporal anomaly calculations (10-year soil moisture baselines), heavily depending on methodological choices and specialised geomorphological hazard expertise.",
+    "id": "q0154"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow involves extracting specific geometric and topographic metrics for a single geohazard feature, which is highly challenging and subjective to delineate strictly from optical imagery and elevation data without in-situ or interferometric measurements.",
+    "id": "q0158"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The refined question specifically asks for exact dataset parameters, methodological buffer distances, and study area statistics that must be retrieved directly from a published study rather than computed from scratch.",
+    "id": "q0163"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question requires retrieving specific reported metrics (volume, dimensions, infrastructure impact) for a highly localised rockfall event, which would be extremely difficult to verify using standard public satellite archives due to the requirement for high-resolution, pre- and post-event 3D data (e.g., LiDAR).",
+    "id": "q0164"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The workflow requires deriving a spatial mask from a DEM to aggregate precipitation over specific time windows, but accurately reproducing such extreme localized rainfall totals from coarse satellite datasets is notoriously difficult and heavily dependent on the chosen product and spatial downscaling methodology.",
+    "id": "q0160"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The core operation involves computing spatial relationships (buffer overlaps) between meteorological sites and landslide occurrences, which requires specific hazard inventories and specialist knowledge in geomorphology.",
+    "id": "q0159"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires comparing temporal changes in elevation (DEM differencing) across two specific historical landslide events, which demands specialised geomorphological expertise and access to likely proprietary or non-standard high-resolution historical DEMs.",
+    "id": "q0161"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The workflow involves delineating a watershed from a DEM and calculating basic topographic summary statistics, which requires multi-step GIS processing (identifying pour points, flow direction) and yields values that vary slightly depending on the DEM resolution used.",
+    "id": "q0170"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a highly complex workflow combining spatial analysis (recharge area mapping), temporal analysis (time series of displacement and precipitation), and cross-dataset correlation, requiring specialist expertise in both advanced SAR processing and hydrological modelling.",
+    "id": "q0165"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question explicitly describes a complex multi-source workflow that combines present-day DEMs, optical imagery, and historical topographic reconstructions to calculate 3D geomorphological metrics.",
+    "id": "q0151"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This workflow requires chaining spatial terrain characterisation (area, slope) with complex InSAR time-series processing and the integration of historical displacement records to construct a multi-era kinematic profile of a landslide.",
+    "id": "q0166"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This workflow requires integrating temporal change detection for landslide mapping with spatial analysis of rainfall patterns and lithology, demanding specialized geomorphological expertise and highly methodology-dependent processing.",
+    "id": "q0173"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Although the workflow integrates multiple datasets (precipitation, DEMs, optical imagery), the core operation is temporal change detection (DEM differencing) to quantify volume change, requiring specialised geomorphological knowledge and non-standard high-resolution elevation data that make exact reproduction difficult.",
+    "id": "q0167"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Deriving empirical rainfall-duration thresholds requires complex integration of temporal precipitation events, spatial landslide detection from multi-source imagery, and geospatial intersections with lithology, representing a highly methodology-dependent and specialist-level analytical chain.",
+    "id": "q0168"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining complex spatial terrain modeling, geological constraints, and validation against historical inventories to assess landslide susceptibility in sensitive clays, requiring highly specialized data and geotechnical expertise.",
+    "id": "q0176"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This question chains temporal land-cover change analysis, complex spatial intersections (slopes and road network buffering), and a cross-dataset comparison to assess landslide susceptibility, requiring specialised knowledge in geohazards and multi-step modeling with local datasets.",
+    "id": "q0162"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining multi-temporal optical change detection (dNDVI) with DEM-based topographic analysis to calculate geomorphological volumes, necessitating specialised geohazard expertise and high-resolution data that makes verification difficult.",
+    "id": "q0169"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow evaluating the spatial relationship between multiple geospatial predictor variables and historical landslide occurrences to determine factor importance, requiring specialist geomorphological modeling.",
+    "id": "q0175"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands the integration of multiple time-series satellite datasets (precipitation, snow cover, LST) and topography to drive a highly specialised geotechnical/hydrological model, making independent reproduction highly complex and sensitive to model parameterisation.",
+    "id": "q0172"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This question requires a highly complex workflow integrating spatial comparisons, advanced time-series analysis (detrending, periodicity, lag identification), and cross-dataset correlations (displacement vs. hydrometeorological proxies) within specialized landslide kinematics.",
+    "id": "q0174"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires characterising the spatial topography of a basin and mapping the spatial size distribution of landslides, which involves specialised geomorphological knowledge, proprietary high-resolution imagery, and highly methodology-dependent mapping techniques.",
+    "id": "q0171"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires a spatial intersection between a specific historical landslide inventory and a local lithological map, demanding specialised geological datasets that make independent replication highly sensitive to the source data used.",
+    "id": "q0178"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question involves extracting specific topographic and meteorological parameters from published literature, requiring specialist knowledge in geomorphology and atmospheric science, and independent verification would be difficult due to the highly specific methodological definitions involved.",
+    "id": "q0179"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core analytical workflow requires comparing pre- and post-event topographic data (DEM differencing) to quantify volumetric changes over time, demanding specialized geomorphological expertise and rare historical datasets.",
+    "id": "q0177"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This requires integrating multi-decadal temporal mapping of mass movements from historical aerial imagery with spatial terrain analysis using DEM derivatives (elevation, slope, aspect), demanding specialist geomorphological expertise and making reproduction difficult without the specific historical datasets.",
+    "id": "q0184"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining multi-source meteorological precipitation aggregation, spatial topographic measurements from DEMs, and temporal change detection of forest cover, necessitating specialist geomorphological expertise.",
+    "id": "q0182"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires computing spatial statistics and annual meteorological aggregations over a highly specific geological feature, which relies on proprietary boundary mapping (DSGSD) and local datasets, making independent reproduction difficult and highly sensitive to inputs.",
+    "id": "q0180"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining topographic deformation analysis from high-resolution optical imagery and DEMs with meteorological time series (LST, SWE) to deduce landslide triggers, necessitating specialized geomorphological knowledge and complex, multi-source integration.",
+    "id": "q0187"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow combining DInSAR displacement measurements with DEMs to infer subsurface geological parameters (volume, basal rupture rates) and kinematic behaviors, requiring specialized geomorphological modeling that is highly sensitive to methodological choices.",
+    "id": "q0186"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question necessitates chaining multi-temporal change detection, spatial correlation mapping, and cross-dataset integration (meteorological records, DEMs, and optical imagery), requiring highly specialised geomorphological interpretation of deep-seated mass movements.",
+    "id": "q0189"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow chaining temporal change detection (vegetation loss) with spatial topographic analysis (DEM-derived flow networks) to map specific geomorphological hazards, resulting in counts that are highly sensitive to methodological thresholds.",
+    "id": "q0190"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The original question requires chaining a temporal change detection workflow (mapping a landslide scar using pre- and post-event imagery) with a multi-source spatial overlay analysis (intersecting a topographic inundation zone with settlement data), necessitating specialized geohazard expertise and historical high-resolution data.",
+    "id": "q0181"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires synthesizing multi-temporal VHR optical and elevation datasets to extract precise 3D morphological parameters (profiles, extents, heights) and applying specialist geomorphological knowledge for kinematic classification, representing a highly integrated analytical workflow.",
+    "id": "q0183"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The refined question requires extracting specific temperature averages, methodological thresholds, and precipitation ranges directly from published literature or a specific dataset, rather than performing novel geospatial computations.",
+    "id": "q0185"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining meteorological time-series analysis (pressure tendencies) with spatial analysis (precipitation footprints) and correlating these variables across a historical database, demanding specialized atmospheric science knowledge and complex, threshold-dependent processing of reanalysis data.",
+    "id": "q0188"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires quantifying precise vertical surface changes over consecutive time periods, necessitating specialized, multi-temporal high-resolution topographic datasets (e.g., UAV or terrestrial laser scanning) and geomorphological expertise to process and interpret.",
+    "id": "q0195"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires integrating temporal change detection (burn severity from pre- and post-fire imagery) with spatial terrain analysis (DEM-derived slopes) and specific local cadastral/forestry datasets (designated protection forest), requiring specialist knowledge of mountain geomorphology and forestry.",
+    "id": "q0196"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This query requires chaining multi-source meteorological data, topographic metrics (DEMs), snow cover changes, and landslide inventory mapping to establish correlations, making it a highly complex integrated analysis that demands specialist geomorphological knowledge and is highly sensitive to the datasets used.",
+    "id": "q0192"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core analysis compares geomorphological change rates across specific spatial zones (glacier-proximal vs. distal), requiring specialized high-resolution terrain data (typically terrestrial LiDAR) and glacio-geomorphological expertise.",
+    "id": "q0193"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question and its sub-steps primarily demand retrieving specific event parameters (dates, detached volumes, drop heights) and methodological conclusions about hazard modeling from published literature, rather than performing new geospatial computations.",
+    "id": "q0191"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The core analytical workflow involves calculating the spatial relationship between landslide source areas and morphological discontinuities, though matching the exact 172 visually identified areas from literature makes independent reproduction difficult and requires specialist geomorphological expertise.",
+    "id": "q0194"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires combining high-temporal-resolution meteorological records with rockfall event detection to establish causal thresholds and nonlinear relationships, demanding advanced geomorphological expertise and complex, multi-source modeling.",
+    "id": "q0201"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining temporal analysis of precipitation baselines and anomalies with the spatial mapping of landslide extents and topography, demanding specialised geomorphological knowledge with results that are highly sensitive to methodological definitions.",
+    "id": "q0197"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This question requires chaining temporal change detection from historical high-resolution imagery to identify damaged road segments with spatial network analysis to compute a routing detour, demanding both disaster assessment and GIS graph topology expertise.",
+    "id": "q0203"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Estimating and correlating debris flow volumes and runout mobility requires chaining multi-temporal imagery delineation with DEM-based topographic extraction, demanding significant geomorphological expertise and complex methodologies that introduce substantial uncertainty.",
+    "id": "q0199"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining temporal change detection (DEM differencing), multi-sensor data fusion (elevation and multispectral imagery), and spatial intersection to isolate and quantify specific geomorphological features, requiring specialised landslide/geomorphology expertise and high-resolution DEMs.",
+    "id": "q0204"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Although the workflow involves spatial intersection and multi-domain data, the core objective is to calculate the temporal change between 2005 and 2009; however, reproducing the result is difficult and highly ambiguous due to the need for specialised hazard mapping and socio-economic valuation models.",
+    "id": "q0198"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question requires calculating spatial summary statistics, gradients, and land cover percentages across a specific geographic boundary, relying on standard GIS workflows but subject to variation based on the exact datasets used.",
+    "id": "q0200"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires specialist geomorphological expertise to delineate specific spatial features (abandoned channels and avulsion nodes) from high-resolution DEMs, yielding answers that are highly sensitive to the chosen definitions and mapping criteria.",
+    "id": "q0206"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core workflow involves a temporal comparison (DEM of Differences) to calculate volumetric change from a landslide, requiring specialized geomorphological expertise and restricted-access airborne LiDAR datasets, which limits independent reproducibility.",
+    "id": "q0205"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires integrating temporal change detection (delineating canopy loss using pre- and post-event imagery) with multi-source spatial analysis (extracting topographic metrics from a DEM), requiring geomorphological expertise and careful manual delineation.",
+    "id": "q0209"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core workflow focuses on mapping regional variability and spatial relationships (a north-south divide) in seasonal precipitation, though it requires complex integration of topographical, climatological, and geomorphological data.",
+    "id": "q0207"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Estimating historical landslide impacts on settlements over a 60-year period requires chaining together temporal, spatial, and cross-dataset analyses (precipitation, terrain, land cover, and socio-economic data), which heavily relies on specialist geohazard expertise and subjective methodological thresholds.",
+    "id": "q0202"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This analysis requires chaining complex InSAR displacement time-series generation with multi-source meteorological and topographic data to model geomorphological processes, demanding highly specialized geohazard expertise.",
+    "id": "q0208"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining multi-source temporal analysis (precipitation records) with complex spatial change detection (morphological delineation from DEMs and optical imagery) and spatial intersection (infrastructure), demanding specialized geomorphological expertise.",
+    "id": "q0211"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question demands chaining together temporal SAR displacement analysis (such as InSAR or pixel offset tracking), spatial topographic measurements from a DEM, and infrastructural damage assessment, requiring advanced and specialized radar processing skills.",
+    "id": "q0210"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This complex analysis integrates temporal precipitation patterns, spatial DEM derivatives, and in-situ landslide inventories to identify geomorphological triggers, requiring specialist knowledge and highly specific, multi-step processing.",
+    "id": "q0215"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This requires chaining spatial DEM differencing to extract rockfall geometry with multi-source temporal analysis of climate data, demanding specialist geohazard knowledge and complex, methodology-dependent workflows.",
+    "id": "q0214"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This workflow combines spatial terrain analysis using a DEM with temporal change detection from optical imagery to map landslides, which is a highly methodology-dependent task requiring specialist geomorphological expertise.",
+    "id": "q0216"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex chaining of temporal anomaly detection, spatial geomorphometric analysis, and multi-dataset intersection (climate, DEM, land cover) to assess hazard exposure, making it a highly subjective, multi-step integrated workflow requiring specialist risk assessment knowledge.",
+    "id": "q0212"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This question chains together temporal DEM differencing for small-scale volume estimation, spatial distance calculation, and cross-domain integration with seismological data, requiring specialised geohazard expertise and extremely high-resolution, likely proprietary, pre- and post-event topography data.",
+    "id": "q0219"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining topographical analysis from DEMs, retrieval of meteorological station data, and temporal change detection to map landslide scars, necessitating specialist knowledge in geomorphology and natural hazards.",
+    "id": "q0218"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining hydrological time-series aggregation with topographic spatial extraction and complex multi-temporal landslide mapping, demanding specialist geomorphological expertise and making replication difficult without the precise high-resolution datasets used in the original local study.",
+    "id": "q0213"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core analysis requires mapping and extracting spatial gradients and regional maximums/minimums for precipitation and elevation, combined with knowledge of operational landslide warning zones.",
+    "id": "q0220"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow chains temporal land cover change analysis with complex spatial modeling of landslide runout pathways derived from a DEM, requiring specialized geomorphological expertise and heavily methodology-dependent parameters.",
+    "id": "q0222"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires coupling geomorphological/land-cover spatial analysis (wildfire burn scar mapping within a specific catchment) with high-frequency meteorological data extraction (5-minute weather radar precipitation intensities), demanding specialised domain knowledge and access to non-standard, likely regional radar datasets.",
+    "id": "q0221"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The workflow requires characterising the spatial distribution of slopes and intersecting them with building footprints to assess exposure, but verifying exact historical building counts and slope percentages is highly methodology-dependent and typically requires proprietary high-resolution data.",
+    "id": "q0217"
+  }
+]

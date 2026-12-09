@@ -1,0 +1,10 @@
+{
+    "question": "Using a digital elevation model to isolate the eastern-facing slopes and catchments of the Peloritani mountain ridge in northeastern Sicily (Italy), compute the cumulative precipitation over this specific area for the 14-day period leading up to October 1, 2009, as well as the short-duration rainfall accumulation during the extreme 7-hour triggering event on October 1 itself. What are the approximate cumulative rainfall values for both the 14-day antecedent period and the extreme triggering event that caused the widespread shallow landslides?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Peloritani mountain ridge, northeastern Sicily, Italy; mid-September to October 1, 2009\nDatasets hint: A Digital Elevation Model (DEM) is required to compute slope aspect, isolate eastern-facing slopes, and delineate the relevant catchments. Additionally, high-temporal-resolution satellite-derived precipitation datasets are needed to compute both the 14-day antecedent cumulative rainfall and the hourly aggregations for the specific 7-hour event over the delineated topographic mask.\nVerification: The findings in the paper verify these metrics by explicitly stating that the widespread shallow landslides were triggered by an extreme event where 223 mm of rain fell in 7 hours on October 1, 2009. This occurred on terrain already saturated by approximately 400 mm of precipitation accumulated during the previous 14 weeks.\nCitation: G. De Guidi, S. Scudero (2013). Landslide susceptibility assessment in the Peloritani Mts. (Sicily, Italy) and clues for tectonic control of relief processes. https://doi.org/10.5194/nhess-13-949-2013",
+    "source_paper": {
+        "title": "Landslide susceptibility assessment in the Peloritani Mts. (Sicily, Italy) and clues for tectonic control of relief processes",
+        "authors": "G. De Guidi, S. Scudero",
+        "year": 2013,
+        "url": "https://doi.org/10.5194/nhess-13-949-2013"
+    }
+}

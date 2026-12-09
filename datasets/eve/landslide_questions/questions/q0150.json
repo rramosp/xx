@@ -1,0 +1,10 @@
+{
+    "question": "By extracting and analyzing slope angles from regional high-resolution digital elevation models of the Canton of Vaud, Switzerland (representative of the 2009 topography), and intersecting these metrics with digitized geological and topographic maps, how can the terrain's slope angle distribution be statistically decomposed to establish the critical slope threshold for identifying potential rockfall source areas, and which specific morphological units determine this threshold?",
+    "remarks": "Topic: landslide management\nRegion: Canton of Vaud, Switzerland, circa 2009\nDatasets hint: High-resolution digital elevation models (DEM) for deriving continuous slope angle grids, digitized topographic or geological maps to delineate mapped cliff outcrops, and high-resolution optical imagery (orthophotos) for validating identified rockfall source areas.\nVerification: The provided paper verifies that the regional slope angle distribution derived from a DEM can be decomposed into several Gaussian distributions representing distinct morphological units (rock cliffs, steep slopes, footslopes, plains). It establishes that the critical threshold for identifying a terrain as a potential rockfall source is defined exactly where the Gaussian distribution of the \"Rock cliffs\" unit becomes dominant over the \"Steep slopes\" unit, supplemented by mapped cliff outcrops whose slope angles lie above the mode of the \"Steep slopes\" distribution.\nCitation: A. Loye, M. Jaboyedoff, A. Pedrazzini (2009). Identification of potential rockfall source areas at a regional scale using a DEM-based geomorphometric analysis. https://doi.org/10.5194/nhess-9-1643-2009",
+    "source_paper": {
+        "title": "Identification of potential rockfall source areas at a regional scale using a DEM-based geomorphometric analysis",
+        "authors": "A. Loye, M. Jaboyedoff, A. Pedrazzini",
+        "year": 2009,
+        "url": "https://doi.org/10.5194/nhess-9-1643-2009"
+    }
+}

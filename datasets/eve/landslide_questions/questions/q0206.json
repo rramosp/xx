@@ -1,0 +1,10 @@
+{
+    "question": "By deriving terrain parameters (such as surface roughness, slope, and curvature) from a high-resolution Digital Elevation Model to delineate depositional lobes and levees, and intersecting these geomorphological features with long-term vegetation disturbance anomalies extracted from historical optical imagery spanning 1931 to 2008, how many abandoned channels and preferential breakout locations can be identified for debris-flow routing on the forested cone of the Manival torrent in the French Prealps?",
+    "remarks": "Topic: landslide impact\nRegion: Manival torrent, Massif de la Chartreuse, French Prealps; 1931-2008\nDatasets hint: A high-resolution Digital Elevation Model (DEM) is required to compute topographic indices and identify micro-relief features such as levees and lobes. Additionally, historical optical imagery and aerial photography spanning several decades are needed to calculate time-series vegetation indices and detect localized forest growth disturbances or stand anomalies over time.\nVerification: The findings in the paper verify the answer: utilizing a high-resolution DEM identified exactly five abandoned channels and related depositional forms in the proximal alluvial fan, while analyzing the spatial distribution of disturbed forest vegetation led to the determination of three preferential breakout locations for debris flows during the 1931-2008 period.\nCitation: J. Lopez Saez, C. Corona, M. Stoffel, A. Gotteland, F. Berger, F. Liébault (2011). Debris-flow activity in abandoned channels of the Manival torrent reconstructed with LiDAR and tree-ring data. https://doi.org/10.5194/nhess-11-1247-2011",
+    "source_paper": {
+        "title": "Debris-flow activity in abandoned channels of the Manival torrent reconstructed with LiDAR and tree-ring data",
+        "authors": "J. Lopez Saez, C. Corona, M. Stoffel, A. Gotteland, F. Berger, F. Liébault",
+        "year": 2011,
+        "url": "https://doi.org/10.5194/nhess-11-1247-2011"
+    }
+}

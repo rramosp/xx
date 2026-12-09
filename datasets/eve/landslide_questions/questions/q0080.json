@@ -1,0 +1,10 @@
+{
+    "question": "By integrating multi-temporal Synthetic Aperture Radar (SAR) imagery (acquired between 2010 and 2018) with a Digital Elevation Model (to compute slope angle, aspect, and radar line-of-sight visibility) and land cover data (to account for wooded areas), what proportion of known unstable mountain slopes in the Lombardy region of Italy yields sufficient interferometric point coverage to successfully identify landslide reactivations and update the active landslide inventory?",
+    "remarks": "Topic: landslide management\nRegion: Lombardy Region, Italy (2010-2018)\nDatasets hint: Multi-temporal SAR imagery (e.g., X-band or C-band) for interferometric processing and displacement extraction, a high-resolution Digital Elevation Model (DEM) to derive slope morphology and mask radar shadow/layover effects, and a detailed regional land cover dataset to distinguish densely vegetated areas from bare or urban surfaces.\nVerification: The paper's findings state that despite the challenges of retrieving radar targets in wooded and mountainous regions (which are heavily influenced by SAR acquisition geometry, slope, aspect, and land use), Advanced DInSAR analysis successfully detected new landslides or reactivations, updating the inventory for about 70% of the investigated unstable areas in Lombardy.\nCitation: Benedetta Antonielli, Paolo Mazzanti, Alfredo Rocca, Francesca Bozzano, Luca Dei Cas (2019). A-DInSAR Performance for Updating Landslide Inventory in Mountain Areas: An Example from Lombardy Region (Italy). https://doi.org/10.3390/geosciences9090364",
+    "source_paper": {
+        "title": "A-DInSAR Performance for Updating Landslide Inventory in Mountain Areas: An Example from Lombardy Region (Italy)",
+        "authors": "Benedetta Antonielli, Paolo Mazzanti, Alfredo Rocca, Francesca Bozzano, Luca Dei Cas",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/geosciences9090364"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "By integrating multitemporal digital elevation models (DEMs) to derive slope morphometry (slope, aspect, and flow accumulation) with optical satellite imagery to map the active bare-earth scarp and debris zones of the Poggio Baldi landslide (Central Italy) between 2016 and 2019, and by routing simulated rockfalls over this extracted terrain using a GIS-based kinematic runout model, what specific topographic feature is found to constrain the highest concentration of rockfall trajectory endpoints, and how does the horizontal travel distance differ on the lower portion of the slope?",
+    "remarks": "Topic: landslide management\nRegion: Poggio Baldi landslide, Central Italy, 2016-2019\nDatasets hint: High-resolution Digital Elevation Models (DEMs) to compute slope morphometry and simulate surface routing parameters, combined with multitemporal optical satellite imagery (e.g., to compute vegetation indices) for mapping the exposed scarp boundaries and bare debris tails.\nVerification: The paper's findings verify that when applying a physical-characteristic-based GIS rockfall trajectory model over the Poggio Baldi 3D slope models (2016-2019), the highest concentration of trajectory endpoints occurs at the very top of the debris tails, which is constrained by a narrow channel. Conversely, the model reveals that longer horizontal travel distances are allowed on the lower portion of the slope.\nCitation: Carlo Robiati, Giandomenico Mastrantoni, Mirko Francioni, Matthew Eyre, John Coggan, Paolo Mazzanti (2023). Contribution of High-Resolution Virtual Outcrop Models for the Definition of Rockfall Activity and Associated Hazard Modelling. https://doi.org/10.3390/land12010191",
+    "source_paper": {
+        "title": "Contribution of High-Resolution Virtual Outcrop Models for the Definition of Rockfall Activity and Associated Hazard Modelling",
+        "authors": "Carlo Robiati, Giandomenico Mastrantoni, Mirko Francioni, Matthew Eyre, John Coggan, Paolo Mazzanti",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/land12010191"
+    }
+}

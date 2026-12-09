@@ -1,0 +1,10 @@
+{
+    "question": "What was the impact of the 2003/2004 rockfall on the surface elevation changes of the Zwieselbrachferner glacier in the Stubai Alps, Austria, when comparing the ice thickness loss of the debris-covered section against the surrounding bare glacier ice between 2006 and 2022?",
+    "remarks": "Topic: landslide impact\nRegion: Zwieselbrachferner glacier, Stubai Alps, Austria; 2006 to 2022\nDatasets hint: High-resolution Digital Elevation Models (DEMs) from the start and end of the study period to calculate surface elevation differencing, along with high-resolution multispectral optical imagery to classify and delineate the rockfall-derived supraglacial debris layer from the surrounding bare glacier ice.\nVerification: The study demonstrates that the rockfall debris acted as an insulating layer; between 2006 and 2022, the mean ice thickness of the debris-covered area only slightly decreased, which strongly contrasts with the surrounding bare glacier that experienced significant decreases in thickness and length.\nCitation: Fabian Fleischer, Florian Haas, Moritz Altmann, Jakob Rom, Camillo Ressl, Michael Becht (2023). Glaciogenic Periglacial Landform in the Making—Geomorphological Evolution of a Rockfall on a Small Glacier in the Horlachtal, Stubai Alps, Austria. https://doi.org/10.3390/rs15061472",
+    "source_paper": {
+        "title": "Glaciogenic Periglacial Landform in the Making—Geomorphological Evolution of a Rockfall on a Small Glacier in the Horlachtal, Stubai Alps, Austria",
+        "authors": "Fabian Fleischer, Florian Haas, Moritz Altmann, Jakob Rom, Camillo Ressl, Michael Becht",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs15061472"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "During the 2007-2009 period at the Torgiovannetto rock slide in Central Italy, what is the quantitative improvement in the predictive correlation for rainfall-triggered landslide movement when integrating coarse-resolution satellite-derived soil water indices with precipitation data, compared to relying solely on precipitation or an Antecedent Precipitation Index (API)?",
+    "remarks": "Topic: landslide management\nRegion: Torgiovannetto landslide, Central Italy (2007-2009)\nDatasets hint: Answering this question requires time-series satellite precipitation estimates (to extract daily rainfall and calculate the intermediate Antecedent Precipitation Index), coarse-resolution active microwave scatterometer data (to calculate the intermediate Soil Water Index), and slope deformation data (e.g., from satellite InSAR or in-situ extensometer records) to serve as the dependent variable in a multiple linear regression analysis.\nVerification: The paper's findings verify the answer by demonstrating that the correlation coefficient (r) for predicting the opening of tension cracks (landslide movement) was 0.40 when only rainfall was used as a predictor. The correlation increased to r = 0.68 when incorporating the Antecedent Precipitation Index (API), and significantly improved to r = 0.85 when integrating the satellite-derived Soil Water Index (SWI).\nCitation: Luca Brocca, Francesco Ponziani, Tommaso Moramarco, Florisa Melone, Nicola Berni, Wolfgang Wagner (2012). Improving Landslide Forecasting Using ASCAT-Derived Soil Moisture Data: A Case Study of the Torgiovannetto Landslide in Central Italy. https://doi.org/10.3390/rs4051232",
+    "source_paper": {
+        "title": "Improving Landslide Forecasting Using ASCAT-Derived Soil Moisture Data: A Case Study of the Torgiovannetto Landslide in Central Italy",
+        "authors": "Luca Brocca, Francesco Ponziani, Tommaso Moramarco, Florisa Melone, Nicola Berni, Wolfgang Wagner",
+        "year": 2012,
+        "url": "https://doi.org/10.3390/rs4051232"
+    }
+}

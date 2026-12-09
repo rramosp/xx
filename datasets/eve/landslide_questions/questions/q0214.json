@@ -1,0 +1,10 @@
+{
+    "question": "By integrating pre- and post-event digital elevation models to delineate the failure zone of the June 26, 2008 rock avalanche at Polvartinden, northern Norway, what is the upper elevation limit of the detachment area, and how did the near-surface temperature trends in the year preceding the failure compare to historical climate averages for that specific elevation band?",
+    "remarks": "Topic: landslide-related climate events\nRegion: Polvartinden, northern Norway (historical period up to June 2008)\nDatasets hint: High-resolution pre- and post-event Digital Elevation Models (DEMs) to compute elevation differences and extract the maximum elevation of the failure zone, optical satellite imagery to visually delineate the rock avalanche boundaries, and historical climate reanalysis or satellite-derived land surface temperature data to calculate pre-event thermal anomalies over the extracted elevation band.\nVerification: The paper verifies that the upper limit of the failure zone is located at 600-650 m a.s.l., which corresponds to the current lower altitudinal limit of permafrost in the area. It also confirms that the period with the highest mean near-surface temperatures on record ended four months before the rock avalanche detached, demonstrating the extreme warm anomaly antecedent to the failure.\nCitation: Regula Frauenfelder, Ketil Isaksen, Matthew J. Lato, Jeannette Noetzli (2018). Ground thermal and geomechanical conditions in a permafrost-affected high-latitude rock avalanche site (Polvartinden, northern Norway). https://doi.org/10.5194/tc-12-1531-2018",
+    "source_paper": {
+        "title": "Ground thermal and geomechanical conditions in a permafrost-affected high-latitude rock avalanche site (Polvartinden, northern Norway)",
+        "authors": "Regula Frauenfelder, Ketil Isaksen, Matthew J. Lato, Jeannette Noetzli",
+        "year": 2018,
+        "url": "https://doi.org/10.5194/tc-12-1531-2018"
+    }
+}

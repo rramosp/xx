@@ -1,0 +1,10 @@
+{
+    "question": "How does the spatial distribution of surface displacement on the Rosone slope (Italian Western Alps) correlate with accumulated precipitation anomalies during the year 2000, and what was the magnitude of cumulative deformation observed in the active Bertodasco sector following these extreme rainfall events?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Rosone slope (Bertodasco sector), Italian Western Alps, Italy; Year 2000\nDatasets hint: Archival Synthetic Aperture Radar (SAR) imagery to generate interferometric (InSAR) time-series for measuring surface deformation, gridded meteorological/precipitation data to identify and calculate accumulated rainfall anomalies during the year 2000, and a Digital Elevation Model (DEM) to delineate the specific topographic boundaries of the active slope sector.\nVerification: The findings in the paper verify that analyzing this period will yield a displacement magnitude on the order of \"several centimeters.\" The excerpt explicitly notes that the landslide continuously moves but paroxysmal incidents are triggered by climate events, specifically stating that \"in 2000 important displacements were also recorded (several centimeters) after heavy rainfall events.\"\nCitation: G. Pisani, M. Castelli, C. Scavia (2010). Hydrogeological model and hydraulic behaviour of a large landslide in the Italian Western Alps. https://doi.org/10.5194/nhess-10-2391-2010",
+    "source_paper": {
+        "title": "Hydrogeological model and hydraulic behaviour of a large landslide in the Italian Western Alps",
+        "authors": "G. Pisani, M. Castelli, C. Scavia",
+        "year": 2010,
+        "url": "https://doi.org/10.5194/nhess-10-2391-2010"
+    }
+}

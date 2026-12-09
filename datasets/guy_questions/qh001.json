@@ -1,0 +1,53 @@
+{
+  "id": "qh001",
+  "difficulty": 3,
+  "original_question": "Can the newest NASA satellite SWOT, using advanced radar technology, replace traditional technologies to monitor tidal storm surge heights accurately along the Bristol Channel?",
+  "original_answer": "This is a bit of a difficult question, because in theory 'yes' but in practice the answer should be nuanced, as SWOT like any active radar (SAR) is off-nadir, side-looking and therefore errors on water heights are more influenced by other environmental and land related features such as topography/bathymetry, channel orientation, tidal morphology, etc. So, for now, SWOT is not replacing traditional gauges or airborne technologies yet.",
+  "source_paper": {
+    "title": "Evaluating SWOT in the Coastal Zone: Comparisons With Tide Gauge and Airborne LiDAR in the Bristol Channel and Severn Estuary, UK",
+    "authors": "Y. Rong, P. Bates, J. Neal, P. Bell, et al.",
+    "year": 2025,
+    "url": "https://doi.org/10.1029/2025GL116590"
+  },
+  "steps": [
+    {
+      "sub_question": "What is the approximate tidal range in meters of the Bristol Channel and Severn Estuary?",
+      "expected_answer": "14",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "The Bristol Channel and Severn Estuary in the UK's southwest forms a large macro-tidal estuary with the world's second-largest tidal range (~14 m)."
+    },
+    {
+      "sub_question": "What is the RMSE of SWOT Unsmoothed SSH water surface elevation measurements compared to tide gauges within a 3 km radius in the Bristol Channel?",
+      "expected_answer": "0.13",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "SWOT ocean products exhibit a standard deviation of difference (STD) of 13 cm within a 3 km radius of tide gauges. An RMSE of 0.13 m quantifies the average measurement uncertainty."
+    },
+    {
+      "sub_question": "What is the standard deviation of SWOT water surface elevation measurements compared to airborne LiDAR when spatially averaged over 1 km^2 areas in the Bristol Channel?",
+      "expected_answer": "0.09",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "9 cm over 1 km^2 areas. This meets the SWOT science requirement of 10 cm STD at 1 km^2 scale."
+    },
+    {
+      "sub_question": "What is the standard deviation of SWOT pixel-cloud (PIXC) measurements at the native pixel scale compared to airborne LiDAR in the Bristol Channel?",
+      "expected_answer": "0.37",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "SWOT's PIXC measurements have STD of 37 cm at the native pixel scale compared to LiDAR."
+    },
+    {
+      "sub_question": "What is the RMSE of SWOT-derived water surface elevation compared to offshore ADCP-mounted pressure sensors in the Bristol Channel?",
+      "expected_answer": "0.35",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "Offshore, ADCP sensors recorded water level with a higher RMSE of 0.35 m, attributable to floating mooring oscillations induced by local waves and currents."
+    }
+  ],
+  "final_qa": {
+    "question": "How accurately does SWOT measure water surface elevation compared to tide gauges and airborne LiDAR in the macro-tidal Bristol Channel (~14 m tidal range), and does its measurement uncertainty meet the mission's 10 cm science requirement at 1 km^2 scale?",
+    "answer": "SWOT demonstrates strong coastal water surface elevation monitoring capability in the Bristol Channel. Compared to tide gauges, SWOT achieves an RMSE of 0.13 m and R^2 of 0.99 across tidal ranges of 4-12 m. When spatially averaged over 1 km^2 areas, the STD compared to airborne LiDAR is 0.09 m, meeting the SWOT science requirement of 10 cm. However, at native pixel scale the STD is 0.37 m, and offshore comparisons with ADCP sensors show RMSE of 0.35 m. Systematic spatial errors up to +/-2 m at pixel scale, influenced by channel orientation, bathymetry, and tidal morphology, indicate that SWOT is not yet a replacement for traditional tide gauges or airborne technologies for fine-scale coastal monitoring, though it provides valuable large-scale 2D coverage inaccessible to traditional along-track altimetry."
+  }
+}

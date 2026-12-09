@@ -1,0 +1,10 @@
+{
+    "question": "Using a combination of a Digital Elevation Model (to identify susceptible slopes), gridded daily precipitation data, and satellite-derived root-zone soil moisture timeseries, assess the hydro-mechanical response of slopes in Oltrepò Pavese (Northern Italy) during periods of extreme rainfall from 2014 to 2017: what is the critical degree of soil saturation required to trigger shallow landslides, and at what depth does the sliding surface typically form?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Oltrepò Pavese, Northern Italy (2014-2017)\nDatasets hint: A high-resolution Digital Elevation Model (DEM) to calculate slope and isolate potentially unstable terrain, daily satellite precipitation grids to identify extreme rainfall events that serve as triggers, and satellite-derived root-zone soil moisture timeseries (or hydrologically modeled soil water index data) to track multi-annual cycles of water infiltration and saturation trends.\nVerification: According to the findings in the paper, landslide triggering in this representative slope is reached when the soil becomes completely saturated, and both field measurements and modeled trends correctly identified the depth of the sliding surface at 1.0 m below the ground surface.\nCitation: Massimiliano Bordoni, Roberto Valentino, Claudia Meisina, Marco Bittelli, Silvia Chersich (2018). A Simplified Approach to Assess the Soil Saturation Degree and Stability of a Representative Slope Affected by Shallow Landslides in Oltrepò Pavese (Italy). https://doi.org/10.3390/geosciences8120472",
+    "source_paper": {
+        "title": "A Simplified Approach to Assess the Soil Saturation Degree and Stability of a Representative Slope Affected by Shallow Landslides in Oltrepò Pavese (Italy)",
+        "authors": "Massimiliano Bordoni, Roberto Valentino, Claudia Meisina, Marco Bittelli, Silvia Chersich",
+        "year": 2018,
+        "url": "https://doi.org/10.3390/geosciences8120472"
+    }
+}

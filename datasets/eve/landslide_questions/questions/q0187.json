@@ -1,0 +1,10 @@
+{
+    "question": "By quantifying the positive land surface temperature anomalies and the rate of snow cover depletion during January 2011, and combining these climatic precursors with pre- and post-event elevation differencing and vegetation index changes, what was the primary climatic trigger and the resulting spatial extent of the topographic deformation at the Eisenberg landslide reactivation site in the Most Basin, Czech Republic?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Eisenberg, North Bohemia (Most Basin), Czech Republic, January 2011\nDatasets hint: Time-series of land surface temperature and snow cover or snow water equivalent datasets to compute the winter warming anomaly and rapid snowmelt rate; pre- and post-event high-resolution Digital Elevation Models (DEMs) to calculate volumetric and elevation changes; and high-resolution multispectral optical imagery to compute vegetation index differencing for delineating the disturbed area.\nVerification: The study verifies that the January 2011 catastrophic landslide reactivation at Eisenberg was triggered by a dramatic rise in the water table induced by rapid snowmelt during a period of winter warming. Detecting the anomalous temperature rise and snow depletion confirms the climatic trigger, while mapping the scarp and morphological changes aligns with the paper's geomorphological and spatial findings.\nCitation: J. Burda, F. Hartvich, J. Valenta, V. Smítka, J. Rybář (2013). Climate-induced landslide reactivation at the edge of the Most Basin (Czech Republic) – progress towards better landslide prediction. https://doi.org/10.5194/nhess-13-361-2013",
+    "source_paper": {
+        "title": "Climate-induced landslide reactivation at the edge of the Most Basin (Czech Republic) – progress towards better landslide prediction",
+        "authors": "J. Burda, F. Hartvich, J. Valenta, V. Smítka, J. Rybář",
+        "year": 2013,
+        "url": "https://doi.org/10.5194/nhess-13-361-2013"
+    }
+}

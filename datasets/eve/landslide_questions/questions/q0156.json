@@ -1,0 +1,10 @@
+{
+    "question": "By generating a DEM of Difference (DoD) from pre- and post-event digital elevation models and masking it with the landslide perimeter delineated from optical satellite imagery, what was the estimated volume of the displaced rock mass, the elevation range of the detachment source zone, and the maximum vertical travel distance of the December 2008 rock avalanche on Mont Crammont in the Mont Blanc massif area, Italy?",
+    "remarks": "Topic: landslide impact\nRegion: Mont Crammont, Mont Blanc massif area, Italy (December 2008)\nDatasets hint: High-resolution pre- and post-event Digital Elevation Models (DEMs) or Digital Terrain Models (DTMs) to compute volumetric changes and extract elevation values, along with optical satellite imagery to manually or automatically delineate the boundaries of the detachment zone and the total runout path.\nVerification: The paper verifies these metrics by stating the rock avalanche had an estimated volume of 0.5 Mm³, the detachment source was located between 2410 m and 2653 m a.s.l., and the rock mass reached a maximum vertical travel distance of 1560 m.\nCitation: P. Deline, W. Alberto, M. Broccolato, O. Hungr, J. Noetzli, L. Ravanel, A. Tamburini (2011). The December 2008 Crammont rock avalanche, Mont Blanc massif area, Italy. https://doi.org/10.5194/nhess-11-3307-2011",
+    "source_paper": {
+        "title": "The December 2008 Crammont rock avalanche, Mont Blanc massif area, Italy",
+        "authors": "P. Deline, W. Alberto, M. Broccolato, O. Hungr, J. Noetzli, L. Ravanel, A. Tamburini",
+        "year": 2011,
+        "url": "https://doi.org/10.5194/nhess-11-3307-2011"
+    }
+}

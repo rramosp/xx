@@ -1,0 +1,10 @@
+{
+    "question": "By generating a surface displacement time-series from Synthetic Aperture Radar (SAR) imagery, and combining it with daily precipitation data, snow cover maps, and a digital elevation model for the Hochvogel rock slope (Allgäu Alps, Germany/Austria border) spanning the 2018–2022 period, what are the observed differences in the temporal lag of slope acceleration when driven by spring snowmelt infiltration compared to snow-free summer rainfall events?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Hochvogel peak, Allgäu Alps (Germany/Austria border), 2018–2022\nDatasets hint: Solving this requires multi-temporal Synthetic Aperture Radar (SAR) imagery (Single Look Complex format) to derive surface displacement timeseries via interferometry, a Digital Elevation Model (DEM) for topographic phase removal and slope delineation, multispectral optical imagery to map fractional snow cover and identify the spring snowmelt phase, and gridded daily meteorological/precipitation data to identify summer rainfall events.\nVerification: The paper verifies that the temporal lag of displacement differs significantly depending on the seasonal hydrological driver. Specifically, during the snowmelt phase, displacements are controlled by meltwater infiltration with a time lag of 4 to 9 days, whereas during the snow-free summer, rainfall induces slope accelerations with a much shorter time lag of 1 to 16 hours.\nCitation: Johannes Leinauer, Michael Dietze, Sibylle Knapp, Riccardo Scandroglio, Maximilian Jokel, Michael Krautblatter (2024). How water, temperature, and seismicity  control the preconditioning of massive  rock slope failure (Hochvogel). https://doi.org/10.5194/esurf-12-1027-2024",
+    "source_paper": {
+        "title": "How water, temperature, and seismicity  control the preconditioning of massive  rock slope failure (Hochvogel)",
+        "authors": "Johannes Leinauer, Michael Dietze, Sibylle Knapp, Riccardo Scandroglio, Maximilian Jokel, Michael Krautblatter",
+        "year": 2024,
+        "url": "https://doi.org/10.5194/esurf-12-1027-2024"
+    }
+}

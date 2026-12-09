@@ -1,0 +1,10 @@
+{
+    "question": "How do seasonal precipitation peaks correlate with the acceleration of large-scale, slow-moving ground deformation in the mountainous settlements of Liguria, Italy, during the period from 2015 to 2022, and what is the total area of residential land cover exposed to persistent displacement?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Liguria, Italy (2015-2022)\nDatasets hint: This analysis requires Synthetic Aperture Radar (SAR) imagery to conduct Persistent Scatterer Interferometry (PSI) for measuring millimetric ground displacement time-series. It also requires daily or monthly gridded precipitation datasets to identify rainfall peaks, a Digital Elevation Model (DEM) to contextualize slope morphology, and land cover or settlement footprint data to calculate the spatial extent of affected residential communities.\nVerification: The study's findings verify that this correlation exists in Liguria; the authors analyzed a 28-year remote sensing deformation time-series alongside in situ instrumentation, explicitly noting that their high-frequency monitoring successfully recorded landslide acceleration following precipitation peaks.\nCitation: Danilo Godone, Paolo Allasia, Davide Notti, Marco Baldo, Flavio Poggi, Francesco Faccini (2023). Coexistence of a Marginal Mountain Community with Large-Scale and Low Kinematic Landslide: The Intensive Monitoring Approach. https://doi.org/10.3390/rs15133238",
+    "source_paper": {
+        "title": "Coexistence of a Marginal Mountain Community with Large-Scale and Low Kinematic Landslide: The Intensive Monitoring Approach",
+        "authors": "Danilo Godone, Paolo Allasia, Davide Notti, Marco Baldo, Flavio Poggi, Francesco Faccini",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs15133238"
+    }
+}

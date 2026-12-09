@@ -1,0 +1,10 @@
+{
+    "question": "For the severe landslide and debris flow events that impacted the municipalities of Sarno and Quindici in the Campania region of southern Italy around May 5, 1998, what percentage of the initial landslide source areas were spatially associated with morphological discontinuities, specifically being located immediately above or below steep rocky cliffs or road/track networks?",
+    "remarks": "Topic: landslide impact\nRegion: Sarno and Quindici, Campania, southern Italy; May 1998\nDatasets hint: Answering this requires combining multiple geospatial layers: 1) Pre- and post-event optical satellite imagery (e.g., from April and June 1998) to delineate landslide scars via spectral change detection (such as NDVI differencing). 2) A Digital Elevation Model (DEM) to compute slope gradients and identify steep terrain features indicative of rocky cliffs and scarps. 3) Geospatial vector data of the local road and track networks. A spatial proximity analysis (e.g., buffering the extracted cliffs and roads and intersecting them with the landslide source pixels) would yield the final percentage.\nVerification: Based on the paper's summary of detailed geomorphological surveys in the region, the initial failures in Sarno and Quindici were strongly linked to morphological discontinuities. The text explicitly notes that \"about 86% of their 172 investigated landslides occurred above or below roads/tracks and cliffs.\"\nCitation: P. Budetta (2010). Rockfall-induced impact force causing a debris flow on a volcanoclastic soil slope: a case study in southern Italy. https://doi.org/10.5194/nhess-10-1995-2010",
+    "source_paper": {
+        "title": "Rockfall-induced impact force causing a debris flow on a volcanoclastic soil slope: a case study in southern Italy",
+        "authors": "P. Budetta",
+        "year": 2010,
+        "url": "https://doi.org/10.5194/nhess-10-1995-2010"
+    }
+}

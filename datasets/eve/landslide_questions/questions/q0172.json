@@ -1,0 +1,10 @@
+{
+    "question": "When combining satellite-derived daily precipitation, snow cover, and land surface temperature over a digital elevation model to calculate equivalent infiltration for a modified groundwater tank model in the Aggenalm landslide area (German Alps, 1000–1200 m a.s.l.) during the rainfall and snowmelt seasons leading up to 2017, what is the expected range of daily changes in pore water pressure, and by what percentage does the inclusion of infiltration time lags improve model correlation following heavy rainfall and snowmelt events over a 1-2-day period?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Aggenalm landslide, German Alps (1000-1200 m a.s.l.), Germany; rainfall and snowmelt seasons prior to 2017\nDatasets hint: Daily precipitation products, snow cover or snow water equivalent (SWE) datasets, land surface temperature imagery (to drive the temperature-index snowmelt calculations), and a Digital Elevation Model (DEM) to constrain the spatial analysis to the specific 1000-1200 m a.s.l. altitudinal band.\nVerification: The paper's findings verify that under these modelled conditions, the predicted daily changes in pore water pressure range from -1 to 1.6 kPa. Additionally, the paper states that the inclusion of time lags improves the results of standard tank models (linear correlation with piezometric measurements) by ~36% after heavy rainfall and by ~82% following snowmelt in a 1-2-day period.\nCitation: Wen Nie, Michael Krautblatter, Kerry Leith, Kurosch Thuro, Judith Festl (2017). A modified tank model including snowmelt and infiltration time lags for deep-seated landslides in alpine environments (Aggenalm, Germany). https://doi.org/10.5194/nhess-17-1595-2017",
+    "source_paper": {
+        "title": "A modified tank model including snowmelt and infiltration time lags for deep-seated landslides in alpine environments (Aggenalm, Germany)",
+        "authors": "Wen Nie, Michael Krautblatter, Kerry Leith, Kurosch Thuro, Judith Festl",
+        "year": 2017,
+        "url": "https://doi.org/10.5194/nhess-17-1595-2017"
+    }
+}

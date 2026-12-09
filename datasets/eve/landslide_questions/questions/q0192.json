@@ -1,0 +1,10 @@
+{
+    "question": "What was the maximum cumulative precipitation and the magnitude of the surface temperature increase over steep slopes (>20 degrees) in western Norway during Storm Hilde (November 15-16, 2013), and how did these factors correlate with the reduction of snow-covered area prior to the widespread debris flow events?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Western Norway, November 14 to November 17, 2013\nDatasets hint: The analysis requires a Digital Elevation Model (DEM) to calculate slope degrees and isolate landslide-susceptible terrain, a gridded daily or sub-daily precipitation dataset to calculate cumulative rainfall, thermal satellite imagery or gridded meteorological temperature datasets to measure the sudden temperature shift, and snow cover extent or snow water equivalent (SWE) data to estimate the rapid snowmelt.\nVerification: An Earth observation analysis would find a high cumulative precipitation zone over the steep slopes of western Norway with an abrupt surface temperature increase. The findings of the paper directly verify these results: the paper states that precipitation during the 24 hours of Storm Hilde totaled 80-100 mm (reaching locally up to 129 mm), and that an additional trigger for the debris flows was a rapid air temperature rise from 0 °C to over 8 °C, which caused sudden and significant snowmelt.\nCitation: Stein Bondevik, Asgeir Sorteberg (2021). Groundwater fluctuations during a debris flow event in western Norway – triggered by rain and snowmelt. https://doi.org/10.5194/hess-25-4147-2021",
+    "source_paper": {
+        "title": "Groundwater fluctuations during a debris flow event in western Norway – triggered by rain and snowmelt",
+        "authors": "Stein Bondevik, Asgeir Sorteberg",
+        "year": 2021,
+        "url": "https://doi.org/10.5194/hess-25-4147-2021"
+    }
+}

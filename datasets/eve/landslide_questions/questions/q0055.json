@@ -1,0 +1,10 @@
+{
+    "question": "By combining ascending and descending SAR acquisitions to decompose line-of-sight displacement into vertical and east-west velocity components, and integrating high-resolution digital elevation models to characterize slope-driven slow-moving landslides versus coastal subsidence, what were the maximum vertical and east-west displacement rates observed at the Capo Colonna promontory in southern Italy between 2014 and 2020?",
+    "remarks": "Topic: landslide impact\nRegion: Capo Colonna promontory and the city of Crotone, southern Italy, spanning 2014 to 2020\nDatasets hint: Time-series of ascending and descending Synthetic Aperture Radar (SAR) imagery to calculate interferometric line-of-sight (LOS) displacements and derive 2D (vertical and east-west) velocity vectors; a Digital Elevation Model (DEM) to compute slope gradients for isolating terrain-driven landslides; and optical/land cover imagery to identify the spatial overlap of ground deformation with coastal infrastructure.\nVerification: The paper's findings directly verify this by demonstrating that long-term monitoring over the 2014-2020 period measured maximum deformation rates at the Capo Colonna promontory of up to -2.3 cm/year for vertical displacement and -1.0 cm/year for the east-west component, driven by a combination of land subsidence, coastal erosion, and slow-moving landslides.\nCitation: Francesca Cigna, Deodato Tapete (2021). Sentinel-1 Big Data Processing with P-SBAS InSAR in the Geohazards Exploitation Platform: An Experiment on Coastal Land Subsidence and Landslides in Italy. https://doi.org/10.3390/rs13050885",
+    "source_paper": {
+        "title": "Sentinel-1 Big Data Processing with P-SBAS InSAR in the Geohazards Exploitation Platform: An Experiment on Coastal Land Subsidence and Landslides in Italy",
+        "authors": "Francesca Cigna, Deodato Tapete",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/rs13050885"
+    }
+}

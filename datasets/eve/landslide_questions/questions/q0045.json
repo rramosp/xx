@@ -1,0 +1,10 @@
+{
+    "question": "By integrating daily precipitation estimates, topographic data, and land use/land cover classifications, what was the spatial overlap between the highest 5-day cumulative rainfall accumulations and steep, vulnerable land cover classes in the Styrian Basin, Austria, during the extreme thunderstorms of June 2009 and September 2014, and does this specific multi-day rainfall metric act as a primary meteorological driver for the resulting slope failures?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Styrian Basin, Austria (June 2009 and September 2014)\nDatasets hint: Answering this requires time-series precipitation datasets (to calculate 5-day cumulative rainfall totals leading up to the events), a Digital Elevation Model (DEM) to compute slope steepness, and contemporary land use/land cover (LULC) maps to identify the land surface types intersecting with the heavy rainfall anomalies.\nVerification: The paper verifies that the multi-day rainfall accumulation is indeed a dominant driver. The authors found that meteorological and LULC variables were of great importance in explaining the thousands of landslide events, specifically highlighting that five-day rainfall accounted for a 13.6–17.8% mean decrease in deviance explained.\nCitation: Raphael Knevels, Helene Petschko, Herwig Proske, Philip Leopold, Douglas Maraun, Alexander Brenning (2020). Event-Based Landslide Modeling in the Styrian Basin, Austria: Accounting for Time-Varying Rainfall and Land Cover. https://doi.org/10.3390/geosciences10060217",
+    "source_paper": {
+        "title": "Event-Based Landslide Modeling in the Styrian Basin, Austria: Accounting for Time-Varying Rainfall and Land Cover",
+        "authors": "Raphael Knevels, Helene Petschko, Herwig Proske, Philip Leopold, Douglas Maraun, Alexander Brenning",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/geosciences10060217"
+    }
+}

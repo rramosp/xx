@@ -1,0 +1,10 @@
+{
+    "question": "When processing high-resolution digital elevation models to compute slope gradients and integrating them with land cover classifications and geological layers to model landslide susceptibility in the Kravarsko area, Croatia (circa 2020-2023), what final integrated GIS product combined with infrastructure vector data provides the most practical and user-friendly mapping tool for non-expert local administration to manage these natural hazards?",
+    "remarks": "Topic: landslide management\nRegion: Kravarsko area, northern Croatia, 2020-2023\nDatasets hint: High-resolution Digital Elevation Models (DEM) for deriving slope and terrain morphology; optical satellite imagery or derived land-cover classification maps; geological spatial layers representing engineering geological units; and vector data for local infrastructure (houses, roads, water systems, power lines).\nVerification: Based on the initial landslide inventory and GIS analysis, the paper determines that after combining slope gradient, land-cover, and engineering geological units to assess susceptibility, the resulting \"terrain stability map\" combined with key infrastructure data is the \"most user-friendly and practically usable\" resource for local administration and non-expert users in natural hazard management.\nCitation: Laszlo Podolszki, Igor Karlović (2023). Remote Sensing and GIS in Landslide Management: An Example from the Kravarsko Area, Croatia. https://doi.org/10.3390/rs15235519",
+    "source_paper": {
+        "title": "Remote Sensing and GIS in Landslide Management: An Example from the Kravarsko Area, Croatia",
+        "authors": "Laszlo Podolszki, Igor Karlović",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs15235519"
+    }
+}

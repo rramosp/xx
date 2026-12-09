@@ -1,0 +1,10 @@
+{
+    "question": "What is the correlation between seasonal accumulated precipitation and slope displacement rates in the Morino-Rendinara area of the Ernici Mountains (Abruzzo-Lazio border, Italy) between January 2020 and March 2023, and how did the resulting debris flow in March 2021 alter the surface water extent and routing of the adjacent Liri River?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Morino-Rendinara area, Ernici Mountains (Abruzzo-Lazio border, Italy), January 2020 to March 2023\nDatasets hint: Answering this question requires combining multi-temporal Synthetic Aperture Radar (SAR) imagery to derive surface displacement rates via interferometry, gridded precipitation datasets to calculate seasonal rainfall accumulation, high-resolution optical imagery to map river surface water extent changes before and after the March 2021 event, and a Digital Elevation Model (DEM) for terrain context and hydrological routing.\nVerification: The paper states that major landslide kinematic activities in the Morino-Rendinara system (reaching several centimeters per year) were highly concentrated during the heavy rainfall seasons, driven by elevated water tables. Additionally, it confirms the specific impact of the March 2021 cascading debris flow, which successfully obstructed the Liri River.\nCitation: Claudia Zito, Massimo Mangifesta, Mirko Francioni, Luigi Guerriero, Diego Di Martire, Domenico Calcaterra, Nicola Sciarra (2024). Cascading Landslide: Kinematic and Finite Element Method Analysis through Remote Sensing Techniques. https://doi.org/10.3390/rs16183423",
+    "source_paper": {
+        "title": "Cascading Landslide: Kinematic and Finite Element Method Analysis through Remote Sensing Techniques",
+        "authors": "Claudia Zito, Massimo Mangifesta, Mirko Francioni, Luigi Guerriero, Diego Di Martire, Domenico Calcaterra, Nicola Sciarra",
+        "year": 2024,
+        "url": "https://doi.org/10.3390/rs16183423"
+    }
+}

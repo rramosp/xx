@@ -1,0 +1,10 @@
+{
+    "question": "Using satellite-derived precipitation anomalies to identify the temporal peak of the July 2006 flash flood event, and comparing pre- and post-event high-resolution satellite imagery to delineate the spatial extent of the resulting debris flow and road damage along Highway E14, what was the minimum detour distance required to travel between Östersund and Trondheim when computing the shortest path across the remaining viable transportation network?",
+    "remarks": "Topic: landslide impact\nRegion: Southern Norway and Central Sweden (Trondheim to Östersund corridor), July 2006\nDatasets hint: Daily satellite precipitation estimates (to pinpoint the heavy rainfall trigger), high-resolution optical imagery or SAR data (for detecting the road washout and debris flow deposits), a Digital Elevation Model (DEM) (to assess slope and topographical constraints), and regional geospatial vector road network data (for topological routing and detour calculation).\nVerification: The paper verifies this analysis by stating that a flash flood in July 2006 washed away 30 m of highway E14 between Östersund (Sweden) and Trondheim (Norway), and notes that the shortest detour distance to circumnavigate this specific road closure was greater than 200 km.\nCitation: N. K. Meyer, W. Schwanghart, O. Korup, F. Nadim (2015). Roads at risk: traffic detours from debris flows in southern Norway. https://doi.org/10.5194/nhess-15-985-2015",
+    "source_paper": {
+        "title": "Roads at risk: traffic detours from debris flows in southern Norway",
+        "authors": "N. K. Meyer, W. Schwanghart, O. Korup, F. Nadim",
+        "year": 2015,
+        "url": "https://doi.org/10.5194/nhess-15-985-2015"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "How did the spatial distribution of rapid snowmelt and heavy precipitation correlate with steep terrain to drive surface deformations and mass movements in the NE piedmont hilly area of the Abruzzo region, Italy, between January and February 2017?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: North East Abruzzo region, Central Italy, from January to February 2017\nDatasets hint: A Digital Elevation Model (DEM) is required to calculate topographic slope and identify steep, vulnerable terrain. Time-series meteorological datasets (such as snow cover extent, snow depth, or snow water equivalent) are needed to quantify snow accumulation in January 2017 and track the subsequent rapid snowmelt. Finally, high-resolution optical imagery (for pre- and post-event vegetation and soil change detection) and Synthetic Aperture Radar (SAR) data (for interferometric surface deformation mapping) are needed to detect and delineate the landslide events.\nVerification: The paper states that in January 2017, the Abruzzo region experienced an extreme snow precipitation event (accumulating 1-1.5 m of snow in the hilly piedmont and >3 m in the mountains). This severe meteorological event, combined with recent seismic activity, triggered several avalanches, flooding, and landslides in the NE piedmont hilly area from January to February 2017, leading to an official natural disaster declaration.\nCitation: Monia Calista, Enrico Miccadei, Tommaso Piacentini, Nicola Sciarra (2019). Morphostructural, Meteorological and Seismic Factors Controlling Landslides in Weak Rocks: The Case Studies of Castelnuovo and Ponzano (North East Abruzzo, Central Italy). https://doi.org/10.3390/geosciences9030122",
+    "source_paper": {
+        "title": "Morphostructural, Meteorological and Seismic Factors Controlling Landslides in Weak Rocks: The Case Studies of Castelnuovo and Ponzano (North East Abruzzo, Central Italy)",
+        "authors": "Monia Calista, Enrico Miccadei, Tommaso Piacentini, Nicola Sciarra",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/geosciences9030122"
+    }
+}

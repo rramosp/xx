@@ -1,0 +1,10 @@
+{
+    "question": "In the mountain municipalities of Ardenno (Italy) and Ronco sopra Ascona (Switzerland) between 2015 and 2019, how does the spatial intersection of recent high-severity burn scars and steep topography highlight zones where shallow landslides are susceptible to being triggered by low-intensity rainfall events, compared to the high-intensity rainfall typically required for unburned slopes?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Ardenno (Italy) and Ronco sopra Ascona (Switzerland), 2015-2019\nDatasets hint: Answering this requires combining multi-temporal optical imagery to calculate pre- and post-fire vegetation loss (e.g., using burn severity indices), a Digital Elevation Model (DEM) to compute slope steepness and isolate mountainous terrain, and high-temporal-resolution precipitation datasets to distinguish between high-intensity and low-intensity rainfall events over the burned areas.\nVerification: The findings in the paper verify that post-fire conditions fundamentally alter the hydrological balance and reduce the terrain's infiltration capacity. The authors state that this results in persistently drier terrain until a corner point is reached, after which \"the stability of the slope could be undermined by a rainfall event of negligible intensity,\" confirming that mapped burn scars on steep slopes are highly susceptible to shallow landslides even without heavy rainfall.\nCitation: Andrea Abbate, Laura Longoni, Vladislav Ivov Ivanov, Monica Papini (2019). Wildfire Impacts on Slope Stability Triggering in Mountain Areas. https://doi.org/10.3390/geosciences9100417",
+    "source_paper": {
+        "title": "Wildfire Impacts on Slope Stability Triggering in Mountain Areas",
+        "authors": "Andrea Abbate, Laura Longoni, Vladislav Ivov Ivanov, Monica Papini",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/geosciences9100417"
+    }
+}

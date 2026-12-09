@@ -1,0 +1,10 @@
+{
+    "question": "How does the correlation between seasonal surface displacement anomalies (detrended fluctuations) and surface liquid water inputs (derived from satellite precipitation and snowmelt proxies) spatially vary between the upper back scarp and the lower slope of the Åknes rockslide in western Norway over the 2005–2009 monitoring period?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Åknes rockslide, western Norway (2005–2009)\nDatasets hint: Time-series Synthetic Aperture Radar (SAR) imagery to calculate surface displacement and derive seasonal anomalies via interferometry (InSAR); a Digital Elevation Model (DEM) to delineate the upper back scarp from the lower slope sections; and gridded meteorological datasets (precipitation and land surface temperature/snow cover) to compute liquid water input equivalents over the study area.\nVerification: The paper verifies that the displacement at the Åknes rockslide consists of a constant linear trend (up to ~8 cm/year) superimposed with minor periodic (seasonal) fluctuations. Crucially, the authors found that these fluctuations have a high correlation with groundwater levels (which are driven by precipitation and snowmelt) at the upper part of the slope across the back scarp, whereas this correlation is noticeably weaker or unclear for the displacement zones located further down the slope.\nCitation: T. Nordvik, E. Nyrnes (2009). Statistical analysis of surface displacements – an example from the Åknes rockslide, western Norway. https://doi.org/10.5194/nhess-9-713-2009",
+    "source_paper": {
+        "title": "Statistical analysis of surface displacements – an example from the Åknes rockslide, western Norway",
+        "authors": "T. Nordvik, E. Nyrnes",
+        "year": 2009,
+        "url": "https://doi.org/10.5194/nhess-9-713-2009"
+    }
+}

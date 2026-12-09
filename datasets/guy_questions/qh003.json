@@ -1,0 +1,46 @@
+{
+  "id": "qh003",
+  "difficulty": 1,
+  "original_question": "How exceptional and bad were the Tewkesbury 2007 summer floods?",
+  "original_answer": "The answer is 'very bad and very exceptional'. There are tons of good reports, articles and scientific papers on this. Exceptionally high rainfall that broke all records and is still one of the highest if not the highest ever recorded. Also, economic losses for a single event were enormous. If the LLM explains some of this reasonably well and attributes it to the amount of rainfall and intensity, we are good.",
+  "source_paper": {
+    "title": "The summer 2007 floods in England and Wales -- a hydrological appraisal",
+    "authors": "T.J. Marsh, J. Hannaford",
+    "year": 2007,
+    "url": "https://www.ceh.ac.uk/sites/default/files/ceh_floodingappraisal.pdf"
+  },
+  "steps": [
+    {
+      "sub_question": "What was the total rainfall across England and Wales for the May-to-July 2007 period?",
+      "expected_answer": "414",
+      "uncertainty": null,
+      "units": "mm",
+      "paper_evidence": "Rainfall totals from May to July 2007 reached 414 mm across England and Wales, more than double the 1971-2000 long-term average of about 186 mm, marking the wettest such period since records began in 1766."
+    },
+    {
+      "sub_question": "What was the estimated return period for the May-July 2007 rainfall totals over England and Wales?",
+      "expected_answer": "200",
+      "uncertainty": "> 200",
+      "units": "years",
+      "paper_evidence": "The estimated average frequency of occurrence (return period) of these high totals is over 200 years."
+    },
+    {
+      "sub_question": "How many properties were flooded across England during the summer 2007 floods?",
+      "expected_answer": "55000",
+      "uncertainty": null,
+      "units": "properties",
+      "paper_evidence": "55,000 properties were flooded, 7,000 people had to be rescued and 13 people died in June and July 2007."
+    },
+    {
+      "sub_question": "What was the total estimated economic cost of the summer 2007 floods in England?",
+      "expected_answer": "3.2",
+      "uncertainty": "range 2.5-3.8",
+      "units": "billion GBP",
+      "paper_evidence": "The total economic costs of the summer 2007 floods are estimated at about GBP 3.2 billion in 2007 prices, within a possible range of between GBP 2.5 billion and GBP 3.8 billion."
+    }
+  ],
+  "final_qa": {
+    "question": "What were the key quantitative indicators of severity for the summer 2007 floods affecting Tewkesbury and England, in terms of rainfall totals, return period, properties affected, and economic cost?",
+    "answer": "The summer 2007 floods were exceptionally severe by every measure. May-to-July 2007 rainfall reached 414 mm across England and Wales -- more than double the long-term average and the wettest such period since records began in 1766, with a return period exceeding 200 years. The floods caused 55,000 properties to be flooded, 13 deaths, and 7,000 rescues. Total economic costs were estimated at GBP 3.2 billion (range GBP 2.5-3.8 billion). In Tewkesbury specifically, over 1,800 homes were flooded, flood waters entered Tewkesbury Abbey for the first time in 247 years, and the flooding of Mythe Water Treatment Works left up to 420,000 people without running water for 16 days."
+  }
+}

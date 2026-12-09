@@ -1,0 +1,10 @@
+{
+    "question": "Using high-resolution Digital Elevation Model (DEM) data, delineate areas based on steep slopes and calculate topographic wetness indices for the region around Vejle Fjord, Jutland, Denmark. Combine these topographic variables with baseline historical climate data (such as precipitation) representative of 2021 conditions to estimate the current spatial extent of areas highly susceptible to landslides. Next, substitute the baseline climate variables with forecasted climate data under the RCP8.5 scenario. When comparing the resulting susceptibility maps, what is the overall direction of change (increase or decrease) in the total extent of susceptible areas?",
+    "remarks": "Topic: landslide-related climate events\nRegion: Vejle Fjord, Jutland, Denmark; baseline year 2021 compared to future projections under RCP8.5\nDatasets hint: High-resolution Digital Elevation Model (DEM) data to extract topographic derivatives (e.g., slope and topographic wetness index), alongside gridded historical meteorological datasets and future climate model projections (such as precipitation or soil moisture) corresponding to the RCP8.5 scenario.\nVerification: The study's findings verify that applying the future climate change scenario (RCP8.5) paradoxically shows a reduction in the spatial extent of susceptible areas compared to present-day conditions. This unexpected decrease raised questions for the authors regarding the choice of climate models and variables used in the analysis.\nCitation: Angelina Ageenko, Lærke Christina Hansen, Kevin Lundholm Lyng, Lars Bodum, Jamal Jokar Arsanjani (2022). Landslide Susceptibility Mapping Using Machine Learning: A Danish Case Study. https://doi.org/10.3390/ijgi11060324",
+    "source_paper": {
+        "title": "Landslide Susceptibility Mapping Using Machine Learning: A Danish Case Study",
+        "authors": "Angelina Ageenko, Lærke Christina Hansen, Kevin Lundholm Lyng, Lars Bodum, Jamal Jokar Arsanjani",
+        "year": 2022,
+        "url": "https://doi.org/10.3390/ijgi11060324"
+    }
+}

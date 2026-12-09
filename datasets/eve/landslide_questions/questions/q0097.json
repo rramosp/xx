@@ -1,0 +1,10 @@
+{
+    "question": "By applying image correlation or interferometric tracking techniques to time-series satellite imagery from 2018–2019 and integrating a digital elevation model for terrain correction, what are the comparative maximum daily surface displacement rates of the Chambon landslide (Isère, France) and the Pas de l'Ours landslide (Hautes-Alpes, France)?",
+    "remarks": "Topic: landslide management\nRegion: Isère and Hautes-Alpes regions, French Alps, 2018–2019\nDatasets hint: Time-series of Synthetic Aperture Radar (SAR) or high-resolution optical satellite imagery for tracking surface motion, combined with a Digital Elevation Model (DEM) to account for complex 3D topographic geometries and orthorectification.\nVerification: Satellite-derived displacement calculations can verify the kinematic ground-truth provided in the paper, which states that the Chambon landslide is characterized by slow motion (less than 10 cm per day), whereas the Pas de l'Ours landslide experiences moderate motion (greater than 50 cm per day).\nCitation: Mathilde Desrues, Jean-Philippe Malet, Ombeline Brenguier, Julien Point, André Stumpf, Lionel Lorier (2019). TSM—Tracing Surface Motion: A Generic Toolbox for Analyzing Ground-Based Image Time Series of Slope Deformation. https://doi.org/10.3390/rs11192189",
+    "source_paper": {
+        "title": "TSM—Tracing Surface Motion: A Generic Toolbox for Analyzing Ground-Based Image Time Series of Slope Deformation",
+        "authors": "Mathilde Desrues, Jean-Philippe Malet, Ombeline Brenguier, Julien Point, André Stumpf, Lionel Lorier",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/rs11192189"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "Over a 20-year period spanning legacy and modern satellite observations, what is the long-term cumulative ground displacement, average annual deformation rate, and temporal kinematic trend of the deep-seated landslide underlying the northeastern urbanized sector of Pietracamela, Central Italy, when evaluated across optically-derived building footprints?",
+    "remarks": "Topic: landslide impact\nRegion: Pietracamela, Central Italy (Central Apennines), over a 20-year period (spanning the ERS1/2 to Sentinel-1 operational eras).\nDatasets hint: Multi-temporal Synthetic Aperture Radar (SAR) imagery across different missions (e.g., C-band and X-band) to perform interferometric (InSAR) time-series analysis for surface displacement; Digital Elevation Models (DEM) for topographic phase removal and slope characterization; and high-resolution optical imagery or existing land cover/settlement datasets to map the urbanized footprints and isolate the northeastern sector.\nVerification: The paper verifies that the northeastern sector of the village is affected by a deep-seated landslide. Over a 20-year period of InSAR data analysis, this sector exhibited a perfectly linear displacement trend, resulting in a maximum cumulative movement of about 230 mm, which corresponds to an average deformation rate of approximately 1 cm/year.\nCitation: Mirko Francioni, Domenico Calcaterra, Diego Di Martire, Luigi Guerriero, Gabriele Scarascia Mugnozza, Nicola Sciarra (2024). Deep-Seated Landslide and Rockfalls Threatening the Village of Pietracamela in Central Italy: Deciphering Phenomena from Interferometric Synthetic Aperture Radar and Point Cloud Analysis. https://doi.org/10.3390/rs16173151",
+    "source_paper": {
+        "title": "Deep-Seated Landslide and Rockfalls Threatening the Village of Pietracamela in Central Italy: Deciphering Phenomena from Interferometric Synthetic Aperture Radar and Point Cloud Analysis",
+        "authors": "Mirko Francioni, Domenico Calcaterra, Diego Di Martire, Luigi Guerriero, Gabriele Scarascia Mugnozza, Nicola Sciarra",
+        "year": 2024,
+        "url": "https://doi.org/10.3390/rs16173151"
+    }
+}

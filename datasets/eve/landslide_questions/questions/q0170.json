@@ -1,0 +1,10 @@
+{
+    "question": "Using a digital elevation model to delineate the exact hydrological boundaries of the Giampilieri catchment in northeastern Sicily, and overlaying these boundaries with spatial precipitation datasets to confirm the localized intense rainfall trigger on October 1, 2009, what are the derived total area, average elevation, and average slope of this debris-flow-affected basin?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Giampilieri catchment, Messina, Sicily, Italy; October 1, 2009\nDatasets hint: A Digital Elevation Model (DEM) is needed to compute flow direction and accumulation for catchment delineation, as well as to calculate spatial gradients for slope and zonal statistics for elevation. Gridded satellite precipitation or meteorological data are required to map the spatial distribution and intensity of the rainfall event over the newly delineated basin polygon.\nVerification: The provided excerpt verifies the derived topographical and geographical answers: it states that the Giampilieri catchment has an area of approximately 10 km², an elevation range between 0 and 1056 m a.s.l. (with an average of 513 m a.s.l.), and a very rugged topography with an average slope of 28.5° (maximum 73.9°). It also confirms that a devastating debris flow event occurred on October 1, 2009, driven by very intense rainfall concentrated over the area.\nCitation: G. T. Aronica, G. Brigandí, N. Morey (2012). Flash floods and debris flow in the city area of Messina,  north-east part of Sicily, Italy in October 2009: the case of the Giampilieri catchment. https://doi.org/10.5194/nhess-12-1295-2012",
+    "source_paper": {
+        "title": "Flash floods and debris flow in the city area of Messina,  north-east part of Sicily, Italy in October 2009: the case of the Giampilieri catchment",
+        "authors": "G. T. Aronica, G. Brigandí, N. Morey",
+        "year": 2012,
+        "url": "https://doi.org/10.5194/nhess-12-1295-2012"
+    }
+}

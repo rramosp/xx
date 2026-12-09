@@ -1,0 +1,10 @@
+{
+    "question": "By analyzing daily gridded precipitation data alongside pre- and post-event high-resolution satellite imagery, what was the spatial extent of the precipitation anomaly during the February 2019 extreme storm events (Chioni and Oceanis) in the Chania Regional Unit, Greece, and how did the resulting newly activated landslide areas spatially intersect with local infrastructure networks?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall\nRegion: Chania Regional Unit, West Crete, Greece (February 2019)\nDatasets hint: Gridded daily precipitation products to calculate the monthly accumulation and precipitation anomalies; pre- and post-event high-resolution optical or SAR imagery to map new landslide scars via change detection; a Digital Elevation Model (DEM) to filter topographic slopes susceptible to mass movement; and infrastructure/road network vector data to assess the physical impacts of the landslides.\nVerification: The provided excerpt validates this analysis by confirming that the Chioni and Oceanis storms in February 2019 produced historically extreme precipitation accumulations (e.g., up to 1255 mm recorded over the month at the Askyfou station) in the Chania regional unit. The paper explicitly documents that this extreme rainfall triggered a series of devastating landslides which resulted in considerable damage to local infrastructure, confirming both the meteorological anomaly and its physical impact.\nCitation: Constantinos Nefros, Dimitrios S. Tsagkas, Gianna Kitsara, Constantinos Loupasakis, Christos Giannakopoulos (2023). Landslide Susceptibility Mapping under the Climate Change Impact in the Chania Regional Unit, West Crete, Greece. https://doi.org/10.3390/land12010154",
+    "source_paper": {
+        "title": "Landslide Susceptibility Mapping under the Climate Change Impact in the Chania Regional Unit, West Crete, Greece",
+        "authors": "Constantinos Nefros, Dimitrios S. Tsagkas, Gianna Kitsara, Constantinos Loupasakis, Christos Giannakopoulos",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/land12010154"
+    }
+}

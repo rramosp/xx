@@ -1,0 +1,10 @@
+{
+    "question": "By integrating long-term historical precipitation records, terrain slope derivatives, and land cover data, what percentage of municipalities in Calabria, southern Italy, are estimated to have experienced rainfall-induced landslides intersecting human settlements between 1950 and 2013?",
+    "remarks": "Topic: landslide impact\nRegion: Calabria, southern Italy, 1950-2013\nDatasets hint: Historical gridded precipitation datasets (to identify extreme rainfall triggers over the decades), a Digital Elevation Model (to derive slope and terrain susceptibility), historical land cover or human settlement spatial layers (to locate populated areas), and municipal administrative boundaries (to aggregate the spatial intersections).\nVerification: The paper's findings state that between 1950 and 2013, 150 out of the 409 municipalities (37%) in Calabria experienced landslides that directly impacted populations, resulting in evacuees and homeless individuals. This provides a precise historical and statistical baseline to verify the EO-derived estimation of municipalities with settlements exposed to rainfall-induced landslides.\nCitation: S. L. Gariano, O. Petrucci, F. Guzzetti (2015). Changes in the occurrence of rainfall-induced landslides in Calabria, southern Italy, in the 20th century. https://doi.org/10.5194/nhess-15-2313-2015",
+    "source_paper": {
+        "title": "Changes in the occurrence of rainfall-induced landslides in Calabria, southern Italy, in the 20th century",
+        "authors": "S. L. Gariano, O. Petrucci, F. Guzzetti",
+        "year": 2015,
+        "url": "https://doi.org/10.5194/nhess-15-2313-2015"
+    }
+}

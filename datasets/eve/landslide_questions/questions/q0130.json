@@ -1,0 +1,10 @@
+{
+    "question": "By extracting terrain derivatives from high-resolution elevation data and integrating them with hydrological and geological geospatial layers, which specific combination of environmental factors—when evaluating elevation, slope gradient, slope aspect, curvature, drainage density, and fault density—demonstrates conditional statistical independence and is most significant for mapping landslide susceptibility in the Podhale region of southern Poland prior to 2016?",
+    "remarks": "Topic: landslide management\nRegion: Podhale region, southern Poland, prior to 2016\nDatasets hint: A high-resolution Digital Elevation Model (DEM) to derive topographical parameters such as elevation, slope gradient, slope aspect, and curvature; hydrological vector networks or DEM-derived flow accumulation to calculate drainage density; geological maps to extract lithology and calculate fault density; and a pre-2016 historical landslide inventory to perform statistical correlations and chi-square tests for conditional independence.\nVerification: The paper verifies the answer by confirming the results of a conditional independence (chi-square) test performed on the geospatial data. The authors found that out of the initially evaluated factors, curvature and fault density had to be excluded. Only five factors—slope gradient, slope aspect, elevation, drainage density, and lithology—were conditionally independent and ultimately retained as the significant parameters for the final landslide susceptibility map in the Podhale region.\nCitation: Mirosław Kamiński (2016). APPLICATION OF LiDAR DATE TO ASSESS THE LANDSLIDE SUSCEPTIBILITY MAP USING WEIGHTS OF EVIDENCE METHOD – AN EXAMPLE FROM PODHALE REGION (SOUTHERN POLAND). https://doi.org/10.5194/isprs-archives-xli-b1-25-2016",
+    "source_paper": {
+        "title": "APPLICATION OF LiDAR DATE TO ASSESS THE LANDSLIDE SUSCEPTIBILITY MAP USING WEIGHTS OF EVIDENCE METHOD – AN EXAMPLE FROM PODHALE REGION (SOUTHERN POLAND)",
+        "authors": "Mirosław Kamiński",
+        "year": 2016,
+        "url": "https://doi.org/10.5194/isprs-archives-xli-b1-25-2016"
+    }
+}

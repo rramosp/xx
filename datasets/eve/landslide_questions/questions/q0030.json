@@ -1,0 +1,10 @@
+{
+    "question": "By integrating high-resolution topographic data to identify landslide-susceptible steep terrains (e.g., slopes greater than 15 degrees) with high-temporal-resolution satellite precipitation time series, what is the multi-decadal trend (2000-2020) in the frequency and intensity of short-duration extreme rainfall events over the Portofino promontory in Liguria, Italy?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Portofino promontory, Liguria, Italy (2000-2020)\nDatasets hint: A Digital Elevation Model (DEM) is needed to derive terrain slope and isolate topographically susceptible areas. Additionally, a long-term, high-frequency satellite precipitation dataset (providing daily or sub-daily estimates) is required to construct a time series of rainfall rates, identify short-duration extreme events, and compute long-term statistical trends (e.g., using the Mann-Kendall test).\nVerification: According to the findings in the paper, the analysis will reveal a statistically significant increasing trend in both the occurrence of short-duration precipitation events and overall rainfall rates. The study confirms that this increasing trend leads to a more frequent exceedance of the area's unexpectedly low rainfall thresholds, thereby indicating an escalating landslide risk in the Portofino territory.\nCitation: Anna Roccati, Guido Paliaga, Fabio Luino, Francesco Faccini, Laura Turconi (2020). Rainfall Threshold for Shallow Landslides Initiation and Analysis of Long-Term Rainfall Trends in a Mediterranean Area. https://doi.org/10.3390/atmos11121367",
+    "source_paper": {
+        "title": "Rainfall Threshold for Shallow Landslides Initiation and Analysis of Long-Term Rainfall Trends in a Mediterranean Area",
+        "authors": "Anna Roccati, Guido Paliaga, Fabio Luino, Francesco Faccini, Laura Turconi",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/atmos11121367"
+    }
+}

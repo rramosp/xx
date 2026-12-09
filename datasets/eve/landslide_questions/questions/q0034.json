@@ -1,0 +1,10 @@
+{
+    "question": "Evaluate the urban landslide dynamics in the Iasi Municipality (Eastern Romania) between 2014 and 2021 by integrating multi-temporal C-band SAR interferometry, digital elevation models, and meteorological time-series data. Based on this multi-modal analysis, what is the maximum line-of-sight surface deformation velocity (in mm/year) recorded for active landslides in this region, and which meteorological factor acts as the primary driver for the displacement events observed in the Ticiu neighborhood?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Iasi Municipality (Eastern Romania), 2014-2021\nDatasets hint: Multi-temporal C-band Synthetic Aperture Radar (SAR) imagery to calculate surface deformation via MT-InSAR techniques, a Digital Elevation Model (DEM) to extract slope geometry, and gridded precipitation time-series data to correlate environmental triggers with landslide acceleration phases.\nVerification: The paper's findings verify that the most active landslides in the Iasi Municipality exhibit surface deformation velocities of up to 20 mm/year measured along the satellite Line of Sight (LOS). Additionally, the numerical modeling and displacement analyses confirm that the displacements in the Ticiu neighborhood are primarily sensitive to rainfall.\nCitation: Nicușor Necula, Mihai Niculiță, Simone Fiaschi, Rinaldo Genevois, Paolo Riccardi, Mario Floris (2021). Assessing Urban Landslide Dynamics through Multi-Temporal InSAR Techniques and Slope Numerical Modeling. https://doi.org/10.3390/rs13193862",
+    "source_paper": {
+        "title": "Assessing Urban Landslide Dynamics through Multi-Temporal InSAR Techniques and Slope Numerical Modeling",
+        "authors": "Nicușor Necula, Mihai Niculiță, Simone Fiaschi, Rinaldo Genevois, Paolo Riccardi, Mario Floris",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/rs13193862"
+    }
+}

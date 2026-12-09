@@ -1,0 +1,10 @@
+{
+    "question": "To assess the impact of the August 2005 extreme weather events in Vorarlberg, Austria, what was the total spatial extent of vegetation loss attributable to shallow landslides, calculated by differencing pre- and post-event vegetation indices from medium-resolution optical imagery, while using topographic derivatives to isolate susceptible slopes and masking out pre-existing bare land, built-up areas, and river networks?",
+    "remarks": "Topic: landslide impact\nRegion: Vorarlberg, Austria; August 2005\nDatasets hint: Pre- and post-event medium-resolution optical imagery (for deriving vegetation indices such as NDVI to assess vegetation loss), a Digital Elevation Model (DEM) (for calculating slope and isolating terrain susceptible to mass movements), and land cover or reference baseline data (to mask out pre-existing non-vegetated areas, agricultural fields, built-up zones, and stream networks).\nVerification: The paper verifies that in August 2005, extreme weather conditions induced numerous shallow landslides in the region of Vorarlberg, Austria. It confirms that these mass movements caused significant, detectable vegetation changes (scars and trails) that can be successfully identified by analyzing before-and-after medium-resolution optical imagery. The paper further supports the necessity of combining this optical change detection with ancillary geospatial data—specifically digital elevation model derivatives and stream networks—to accurately isolate landslide-induced vegetation loss from spectral analogues like pre-existing bare land, river beds, and built-up areas.\nCitation: Filippo Vecchiotti, Nils Tilch, Arben Kociu (2021). The Use of TERRA-ASTER Satellite for Landslide Detection. https://doi.org/10.3390/geosciences11060258",
+    "source_paper": {
+        "title": "The Use of TERRA-ASTER Satellite for Landslide Detection",
+        "authors": "Filippo Vecchiotti, Nils Tilch, Arben Kociu",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/geosciences11060258"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "Assessing the active Corvara landslide in Val Badia, South Tyrol, Italy, over the period of 2015 to 2017, what is the maximum estimated annual surface displacement rate, and how do vegetation characteristics across the slope influence the spatial distribution of interferometric decorrelation?",
+    "remarks": "Topic: landslide management\nRegion: Val Badia, South Tyrol, Italy, 2015-2017\nDatasets hint: Synthetic Aperture Radar (SAR) imagery (such as C-band SAR) for differential interferometry (DInSAR) to compute surface displacement and coherence, a Digital Elevation Model (DEM) for topographic phase removal, and high-resolution optical imagery or land cover datasets to map vegetation density across the slope.\nVerification: The paper verifies that the Corvara landslide exhibits highly unsteady kinematics with maximum slope displacement rates reaching several meters per year. Furthermore, it confirms that changes in vegetation across this complex environment cause significant spatial and temporal decorrelation of the radar signal, directly impacting measurement reliability.\nCitation: Mehdi Darvishi, Romy Schlögel, Christian Kofler, Giovanni Cuozzo, Martin Rutzinger, Thomas Zieher, Isabella Toschi, Fabio Remondino, Abraham Mejia-Aguilar, Benni Thiebes, Lorenzo Bruzzone (2018). Sentinel-1 and Ground-Based Sensors for Continuous Monitoring of the Corvara Landslide (South Tyrol, Italy). https://doi.org/10.3390/rs10111781",
+    "source_paper": {
+        "title": "Sentinel-1 and Ground-Based Sensors for Continuous Monitoring of the Corvara Landslide (South Tyrol, Italy)",
+        "authors": "Mehdi Darvishi, Romy Schlögel, Christian Kofler, Giovanni Cuozzo, Martin Rutzinger, Thomas Zieher, Isabella Toschi, Fabio Remondino, Abraham Mejia-Aguilar, Benni Thiebes, Lorenzo Bruzzone",
+        "year": 2018,
+        "url": "https://doi.org/10.3390/rs10111781"
+    }
+}

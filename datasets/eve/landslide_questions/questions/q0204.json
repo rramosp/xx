@@ -1,0 +1,10 @@
+{
+    "question": "By differencing pre- and post-event digital elevation models (DEMs) to generate a map of topographic change, and intersecting this with water boundaries derived from pre- and post-event multispectral imagery to delineate the debris tongue entering Lake Askja, what was the estimated total volume of displaced material from the July 2014 Askja caldera rockslide in central Iceland?",
+    "remarks": "Topic: landslide impact\nRegion: Askja caldera, central Iceland (July 2014)\nDatasets hint: Pre- and post-event high-resolution Digital Elevation Models (DEMs) to calculate vertical elevation changes, combined with high-resolution optical or SAR imagery to classify pre- and post-event land-water boundaries to assess the spatial extent of the debris tongue that entered the lake.\nVerification: The paper verifies that the actual volume of the displaced material from the July 2014 Askja rockslide was approximately 20 million cubic meters (20 x 10^6 m³). This finding is explicitly stated by the authors, who note that this geodetic measurement was derived from pre- and post-event photogrammetric DEMs of the rockslide area on land, lake level measurements, and surveys of the lake bottom, correcting earlier, much larger overestimations (e.g., 35-80 million m³) that were based on preliminary data or seismic signal analysis.\nCitation: Tómas Jóhannesson, Jón Kristinn Helgason, Sigríður Sif Gylfadóttir (2020). Comment on “Dynamics of the Askja caldera July 2014 landslide, Iceland, from seismic signal analysis: precursor, motion and aftermath” by Schöpa et al. (2018). https://doi.org/10.5194/esurf-8-173-2020",
+    "source_paper": {
+        "title": "Comment on “Dynamics of the Askja caldera July 2014 landslide, Iceland, from seismic signal analysis: precursor, motion and aftermath” by Schöpa et al. (2018)",
+        "authors": "Tómas Jóhannesson, Jón Kristinn Helgason, Sigríður Sif Gylfadóttir",
+        "year": 2020,
+        "url": "https://doi.org/10.5194/esurf-8-173-2020"
+    }
+}

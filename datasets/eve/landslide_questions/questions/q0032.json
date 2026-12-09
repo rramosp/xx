@@ -1,0 +1,10 @@
+{
+    "question": "By deriving surface displacement fields using multi-temporal imagery and intersecting them with vegetation density indices for the large-scale deep-seated landslides in South Tyrol (Italy) during the 2019-2021 period, how does the presence of dense vegetation cover spatially correlate with the successful detection and quantification of active multi-pixel magnitude slope movements?",
+    "remarks": "Topic: landslide management\nRegion: South Tyrol (Autonomous Province of Bolzano), Italy; 2019-2021\nDatasets hint: High-resolution multi-temporal optical imagery or elevation datasets (to compute surface displacement via digital image correlation) combined with multispectral optical imagery (to calculate vegetation density using indices such as NDVI or EVI).\nVerification: The study demonstrates that digital image correlation algorithms successfully identify and quantify multi-pixel magnitude slope movements primarily in non-densely vegetated areas, while they significantly struggle to quantify displacement patterns in areas that are densely vegetated or characterized by sub-pixel movements.\nCitation: Melissa Tondo, Marco Mulas, Giuseppe Ciccarese, Gianluca Marcato, Giulia Bossi, David Tonidandel, Volkmar Mair, Alessandro Corsini (2023). Detecting Recent Dynamics in Large-Scale Landslides via the Digital Image Correlation of Airborne Optic and LiDAR Datasets: Test Sites in South Tyrol (Italy). https://doi.org/10.3390/rs15122971",
+    "source_paper": {
+        "title": "Detecting Recent Dynamics in Large-Scale Landslides via the Digital Image Correlation of Airborne Optic and LiDAR Datasets: Test Sites in South Tyrol (Italy)",
+        "authors": "Melissa Tondo, Marco Mulas, Giuseppe Ciccarese, Gianluca Marcato, Giulia Bossi, David Tonidandel, Volkmar Mair, Alessandro Corsini",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs15122971"
+    }
+}

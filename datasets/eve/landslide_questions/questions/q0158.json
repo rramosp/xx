@@ -1,0 +1,10 @@
+{
+    "question": "Using high-resolution optical satellite imagery and a digital elevation model (DEM) representing the period between 2005 and 2009, what is the estimated spatial footprint (in square meters) and the specific elevation range (minimum and maximum altitude above sea level) of the Åknes rockslide deformation zone located on the western flank of Sunnylvsfjord, Norway?",
+    "remarks": "Topic: landslide management\nRegion: Sunnylvsfjord, Western Norway, 2005-2009\nDatasets hint: High-resolution optical satellite imagery is needed to visually identify and delineate the boundaries of the rockslide based on geomorphological features (e.g., scarp, lateral flanks). A Digital Elevation Model (DEM) must then be combined with this delineated polygon to extract the minimum and maximum elevation values of the sliding mass and to calculate the true topographic surface area.\nVerification: The paper's introduction verifies that detailed investigations mapped the Åknes rockslide over an area of approximately 550,000 m², and established that the unstable slope stretches from 900 meters down to 100 meters above sea level.\nCitation: T. Oppikofer, M. Jaboyedoff, L. Blikra, M.-H. Derron, R. Metzger (2009). Characterization and monitoring of the Åknes rockslide using terrestrial laser scanning. https://doi.org/10.5194/nhess-9-1003-2009",
+    "source_paper": {
+        "title": "Characterization and monitoring of the Åknes rockslide using terrestrial laser scanning",
+        "authors": "T. Oppikofer, M. Jaboyedoff, L. Blikra, M.-H. Derron, R. Metzger",
+        "year": 2009,
+        "url": "https://doi.org/10.5194/nhess-9-1003-2009"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "By integrating present-day high-resolution digital elevation models with optical imagery and reconstructed pre-event baseline topography, what is the estimated total volume of the Mount Keipen rock avalanche deposit in the Norang Valley, Norway, and what is the maximum vertical height of the resulting natural dam that impounded Lake Lyngstøylvatnet following the failure on 26 May 1908?",
+    "remarks": "Topic: landslide impact\nRegion: Norang Valley, southwestern Norway (May 1908 to present)\nDatasets hint: This analysis requires high-resolution Digital Elevation Models (DEMs) to represent the modern topography, optical satellite or aerial imagery to precisely delineate the current extent of the landslide deposit and lake boundaries, and historical topographic maps (or algorithms to interpolate the pre-landslide valley floor from surrounding slopes) to establish a pre-event baseline DEM for differencing calculations.\nVerification: The paper directly verifies these metrics, stating that the 26 May 1908 rock avalanche from the mountain Keipen in the Norang Valley had a volume of 1.1 million cubic metres and formed a dam that was more than 20 metres high.\nCitation: Thierry Oppikofer, Reginald L. Hermanns, Vegard U. Jakobsen, Martina Böhme, Pierrick Nicolet, Ivanna Penna (2020). Semi-empirical prediction of dam height and stability  of dams formed by rock slope failures in Norway. https://doi.org/10.5194/nhess-20-3179-2020",
+    "source_paper": {
+        "title": "Semi-empirical prediction of dam height and stability  of dams formed by rock slope failures in Norway",
+        "authors": "Thierry Oppikofer, Reginald L. Hermanns, Vegard U. Jakobsen, Martina Böhme, Pierrick Nicolet, Ivanna Penna",
+        "year": 2020,
+        "url": "https://doi.org/10.5194/nhess-20-3179-2020"
+    }
+}

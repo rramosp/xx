@@ -1,0 +1,10 @@
+{
+    "question": "For the territory of Italy (analyzing the 2010-2020 period), how can high-resolution impervious surface datasets be spatially intersected with topographical datasets to delineate distinct mapping units and quantify the continuous percentage of sealed soil (soil sealing aggregation) within each unit, and does the integration of this specific spatial metric significantly improve the identification of landslide-prone areas compared to baseline hazard assessments that rely solely on traditional explanatory variables?",
+    "remarks": "Topic: landslide management\nRegion: Italy, 2010-2020\nDatasets hint: High-resolution imperviousness or soil sealing mapping layers (to identify artificial/impermeable cover), a Digital Elevation Model (DEM) for deriving slope and delineating spatial mapping units, standard explanatory variables (e.g., land cover, lithology), and a historical landslide inventory to serve as the ground truth for evaluating susceptibility.\nVerification: The paper verifies that deriving the \"soil sealing aggregation\" parameter (the percentage of sealed soil within each spatial mapping unit) and integrating it alongside well-established explanatory variables significantly enhances the overall effectiveness of landslide susceptibility assessments compared to baseline configurations lacking these soil-sealing derivatives.\nCitation: Tania Luti, Samuele Segoni, Filippo Catani, Michele Munafò, Nicola Casagli (2020). Integration of Remotely Sensed Soil Sealing Data in Landslide Susceptibility Mapping. https://doi.org/10.3390/rs12091486",
+    "source_paper": {
+        "title": "Integration of Remotely Sensed Soil Sealing Data in Landslide Susceptibility Mapping",
+        "authors": "Tania Luti, Samuele Segoni, Filippo Catani, Michele Munafò, Nicola Casagli",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/rs12091486"
+    }
+}

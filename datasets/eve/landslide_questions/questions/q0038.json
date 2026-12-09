@@ -1,0 +1,10 @@
+{
+    "question": "How does the temporal evolution of surface displacement correlate with precipitation-derived stream discharge across the Passo della Morte landslide in North East Italy between 2015 and 2018, and based on this hydro-kinematic relationship, what is the expected percentage reduction in landslide displacement if the stream flow crossing the landslide body is mitigated through interception?",
+    "remarks": "Topic: landslide management\nRegion: Passo della Morte, North East Italy (2015-2018)\nDatasets hint: Synthetic Aperture Radar (SAR) imagery for generating deformation time-series via interferometry, a high-resolution Digital Elevation Model (DEM) for watershed delineation and flow accumulation routing, and gridded precipitation time-series to estimate surface runoff and stream discharge.\nVerification: The paper's findings verify that the landslide displacements at this site are dynamically linked to the water discharge of the small stream that crosses the landslide body. By evaluating this relationship, the authors conclude that implementing a countermeasure work to intercept the torrent discharge is expected to reduce landslide displacements by approximately 70%.\nCitation: Giulia Bossi, Gianluca Marcato (2019). Planning Landslide Countermeasure Works through Long Term Monitoring and Grey Box Modelling. https://doi.org/10.3390/geosciences9040185",
+    "source_paper": {
+        "title": "Planning Landslide Countermeasure Works through Long Term Monitoring and Grey Box Modelling",
+        "authors": "Giulia Bossi, Gianluca Marcato",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/geosciences9040185"
+    }
+}

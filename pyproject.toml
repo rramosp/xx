@@ -1,0 +1,101 @@
+[tool.poetry]
+name = "geostars"
+version = "0.0.1"
+description = "GeoSTARTS"
+authors = [
+  "r-spiewak <63987228+r-spiewak@users.noreply.github.com>",
+  "dead-water <james.walsh@trillium.tech>",
+  "rramosp",
+  "will-fawcett-trillium"
+]
+readme = "README.md"
+packages = [{include = "geostars", from = "src"}]
+license = "MIT"
+# license-files = ["LICENSE"] # optional
+keywords = ["sample", "setuptools", "development"]  # Optional
+
+# Classifiers help users find your project by categorizing it.
+#
+# For a list of valid classifiers, see https://pypi.org/classifiers/
+classifiers = [  # Optional
+  # How mature is this project? Common values are
+  #   3 - Alpha
+  #   4 - Beta
+  #   5 - Production/Stable
+  "Development Status :: 3 - Alpha",
+
+  # Indicate who your project is intended for
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Build Tools",
+
+  # Pick your license as you wish
+  # "License :: OSI Approved :: MIT License",
+
+
+  # Specify the Python versions you support here. In particular, ensure
+  # that you indicate you support Python 3. These classifiers are *not*
+  # checked by "pip install". See instead "python_requires" below.
+  "Programming Language :: Python :: 3",
+
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3 :: Only",
+]
+
+
+[tool.poetry.dependencies]
+python = "^3.12"
+numpy = "^2.4.3"
+pandas = "^2.2.3"
+geopandas = "^1.1.2"
+xarray = "^2026.2.0"
+rasterio = "^1.5.0"
+rioxarray = "^0.22.0"
+wandb = "^0.25.0"
+antlr4-python3-runtime = "^4.9.3"
+omegaconf = "^2.3.0"
+loguru = "^0.7.3"
+python-dotenv = "^1.2.2"
+hydra-core = "^1.3.2"
+scikit-image = "^0.26.0"
+scikit-learn = "^1.8.0"
+jupyterlab = "^4.5.5"
+folium = "^0.20.0"
+pyarrow = "^23.0.1"
+mapclassify = "^2.10.0"
+seaborn = "^0.13.2"
+pre-commit = "^4.5.1"
+google-genai = "^1.66.0"
+joblib = "^1.5.3"
+einops = "^0.8.2"
+mermaid-py = "^0.8.3"
+mcp = "^1.26.0"
+requests = "^2.32.5"
+beautifulsoup4 = "^4.14.3"
+markitdown = "^0.1.5"
+earthengine-api = "^1.7.16"
+google-adk = "^1.26.0"
+fastmcp = "^3.1.0"
+eve-mcp = {path = "lib/eve-mcp", develop = true, optional = true}
+
+[tool.poetry.group.dev.dependencies] # Optional
+black = "^23.3.0"
+# flake8
+# flake8-pyproject
+pylint = "^2.17.4"
+# jupyter
+# rlxutils
+coverage = "^7.4.1"
+
+[tool.pytest.ini_options]
+pythonpath = [
+  "src"
+]
+asyncio_mode = "auto"
+
+[tool.poetry.scripts]
+geostars-questions = "geostars.questions.cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "gee-metadata": {
+      "command": "/opt/conda/envs/geostars/bin/python",
+      "args": [
+        "/home/raulramos/projects/geostars/src/geostars/gee/metadata_mcpserver.py"
+      ]
+    }
+  }
+}

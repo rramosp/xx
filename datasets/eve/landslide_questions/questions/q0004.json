@@ -1,0 +1,10 @@
+{
+    "question": "Using multi-spectral optical imagery and a Digital Elevation Model (DEM) covering the Cazzaso landslide area in the Carnic Alps (Italy) during the summer of 2021, compute the vegetation density and derive terrain visibility metrics (slope and aspect) to model satellite radar line-of-sight constraints. How do these combined environmental factors characterize the terrain, and what limitations do they confirm regarding the deployment of traditional satellite-based interferometric SAR (InSAR) monitoring for this landslide?",
+    "remarks": "Topic: landslide management\nRegion: Cazzaso landslide, Carnic Alps (Municipality of Tolmezzo, Udine, Italy), Summer 2021\nDatasets hint: Multi-spectral optical imagery (for calculating vegetation indices to map dense foliage) combined with a high-resolution Digital Elevation Model (DEM) (to calculate terrain slope, aspect, and geometric distortions like radar shadow or layover).\nVerification: By performing this spatial analysis, the resulting data will show that the landslide area features dense vegetation and complex topographical orientations that severely obstruct satellite lines of sight. This verifies the authors' explicit finding that the monitored Cazzaso area imposes strict environmental limitations—specifically a \"highly vegetated slope\" and problematic \"lines of sight\"—which traditional satellite monitoring struggles to overcome, thereby justifying their deployment of a ground-based, single-frequency GPS network.\nCitation: David Zuliani, Lavinia Tunini, Federico Di Traglia, Massimiliano Chersich, Davide Curone (2022). Cost-Effective, Single-Frequency GPS Network as a Tool for Landslide Monitoring. https://doi.org/10.3390/s22093526",
+    "source_paper": {
+        "title": "Cost-Effective, Single-Frequency GPS Network as a Tool for Landslide Monitoring",
+        "authors": "David Zuliani, Lavinia Tunini, Federico Di Traglia, Massimiliano Chersich, Davide Curone",
+        "year": 2022,
+        "url": "https://doi.org/10.3390/s22093526"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "By integrating multi-temporal Synthetic Aperture Radar (SAR) imagery from 2014 to 2019 with Digital Elevation Models (DEM) and infrastructure vector layers, what is the state of surface stability—specifically regarding the presence and spatial distribution of localized vertical displacement hotspots—along the D8 highway corridor passing through the 2013 Dobkovičky landslide area in the České Středohoří Mountains, Czech Republic?",
+    "remarks": "Topic: landslide impact\nRegion: České Středohoří Mountains (Dobkovičky), Czech Republic, 2014 - 2019\nDatasets hint: Multi-temporal Synthetic Aperture Radar (SAR) imagery for deriving surface deformation via interferometry (e.g., PSI or DInSAR), high-resolution Digital Elevation Models (DEM) for topographic phase removal and slope context, and geospatial vector datasets representing transport infrastructure networks to isolate the highway corridor.\nVerification: The study verifies that the D8 highway traversing the 2013 massive landslide area continues to experience measurable surface deformation. The authors demonstrated that SAR interferometry (using DInSAR and PSI techniques) successfully achieved reliable results in detecting localized vertical displacement \"hotspots\" along the newly constructed highway, with absolute displacement values correlating strongly with in situ 3D inclinometer and geodetic measurements.\nCitation: Kateřina Fárová, Jan Jelének, Veronika Kopačková-Strnadová, Petr Kycl (2019). Comparing DInSAR and PSI Techniques Employed to Sentinel-1 Data to Monitor Highway Stability: A Case Study of a Massive Dobkovičky Landslide, Czech Republic. https://doi.org/10.3390/rs11222670",
+    "source_paper": {
+        "title": "Comparing DInSAR and PSI Techniques Employed to Sentinel-1 Data to Monitor Highway Stability: A Case Study of a Massive Dobkovičky Landslide, Czech Republic",
+        "authors": "Kateřina Fárová, Jan Jelének, Veronika Kopačková-Strnadová, Petr Kycl",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/rs11222670"
+    }
+}

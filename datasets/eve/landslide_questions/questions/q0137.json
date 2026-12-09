@@ -1,0 +1,10 @@
+{
+    "question": "By computing interferometric coherence loss and backscatter amplitude changes from pre- and post-event Synthetic Aperture Radar (SAR) time series, and intersecting these disrupted regions with topographic flow paths derived from a Digital Elevation Model (DEM), what was the spatial extent of the surface disruption originating at Piz Cengalo (Switzerland/Italy border) around August 23, 2017, and did the subsequent debris flow impact the downstream village of Bondo?",
+    "remarks": "Topic: landslide impact\nRegion: Piz Cengalo and the downstream valley towards the village of Bondo (Central Alps, Switzerland/Italy border), August 2017\nDatasets hint: Pre- and post-event Synthetic Aperture Radar (SAR) imagery to calculate interferometric coherence loss and backscatter amplitude changes indicating mass movement; high-resolution optical imagery for verifying surface changes; and a Digital Elevation Model (DEM) to calculate slope steepness and delineate the topographic routing of the debris flow.\nVerification: The excerpt verifies that a massive rock slope failure (over 3 million cubic meters) occurred at Piz Cengalo on August 23, 2017. The paper confirms that this event evolved into a debris flow that successfully reached the village of Bondo, causing significant damage and fatalities. The authors explicitly state that spaceborne radar imagery can be utilized to define the area of impact and magnitude of this specific event.\nCitation: Andrea Manconi, Alessandro C. Mondini,  (2022). Landslides caught on seismic networks and satellite radars. https://doi.org/10.5194/nhess-22-1655-2022",
+    "source_paper": {
+        "title": "Landslides caught on seismic networks and satellite radars",
+        "authors": "Andrea Manconi, Alessandro C. Mondini, ",
+        "year": 2022,
+        "url": "https://doi.org/10.5194/nhess-22-1655-2022"
+    }
+}

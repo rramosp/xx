@@ -1,0 +1,10 @@
+{
+    "question": "By extracting slope gradients from digital elevation models, estimating runoff thresholds from land cover data, and aggregating rainfall accumulation from meteorological datasets, which combination of environmental factors demonstrates the strongest spatial influence on rockfall hazard zones along mountainous road networks in Cantabria, Spain during the 2010-2020 period?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Cantabria, Northern Spain (2010-2020)\nDatasets hint: A Digital Elevation Model (DEM) to calculate slope and terrain derivatives; optical land cover and soil characteristics datasets to estimate runoff thresholds/potential; and gridded precipitation datasets to calculate historical rainfall accumulation and intensity over the time period.\nVerification: The paper's findings verify that slope, runoff threshold, and precipitation are the primary factors that explain the occurrence and spatial distribution of rockfall hazard in the mountainous roads of Cantabria.\nCitation: Daniel Jato-Espino, Alejandro Roldan-Valcarce, Felipe Collazos-Arias, Jorge Rodriguez-Hernandez (2021). Spatial Statistical Modeling of Rockfall Hazard in a Mountainous Road in Cantabria (Spain). https://doi.org/10.1109/jstars.2021.3075112",
+    "source_paper": {
+        "title": "Spatial Statistical Modeling of Rockfall Hazard in a Mountainous Road in Cantabria (Spain)",
+        "authors": "Daniel Jato-Espino, Alejandro Roldan-Valcarce, Felipe Collazos-Arias, Jorge Rodriguez-Hernandez",
+        "year": 2021,
+        "url": "https://doi.org/10.1109/jstars.2021.3075112"
+    }
+}

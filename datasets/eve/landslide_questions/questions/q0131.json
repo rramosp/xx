@@ -1,0 +1,10 @@
+{
+    "question": "By integrating temporal stacks of Synthetic Aperture Radar (SAR) imagery, high-resolution Digital Elevation Models (DEM), and atmospheric delay models over the 2014-2016 period, what is the maximum yearly ground displacement magnitude observed at the active landslide in the Corvara area (Bolzano, Northern Italy), and what level of displacement monitoring accuracy can be achieved when using solely the amplitude (slant-range) tracking information from high-resolution SAR data?",
+    "remarks": "Topic: landslide management\nRegion: Corvara area, Bolzano, Northern Italy (2014-2016)\nDatasets hint: Temporal stacks of Synthetic Aperture Radar (SAR) imagery (for amplitude/slant-range tracking and interferometry), a high-resolution Digital Elevation Model (DEM) (for topographic correction and reference frame geocoding), and meteorological/atmospheric data models (to correct for tropospheric and ionospheric signal propagation delays).\nVerification: The paper states that the active landslide in the Corvara area exhibits relevant yearly displacements of \"up to decimeters.\" Furthermore, the preliminary results indicate that after applying geophysical and atmospheric corrections, high-resolution SAR imagery can guarantee displacement monitoring with an accuracy of a \"few centimeters\" using only the amplitude data (provided at least one stable Persistent Scatterer is available).\nCitation: F. Fratarcangeli, A. Nascetti, P. Capaldo, A. Mazzoni, M. Crespi (2016). CENTIMETER COSMO-SKYMED RANGE MEASUREMENTS FOR  MONITORING GROUND DISPLACEMENTS. https://doi.org/10.5194/isprs-archives-xli-b7-815-2016",
+    "source_paper": {
+        "title": "CENTIMETER COSMO-SKYMED RANGE MEASUREMENTS FOR  MONITORING GROUND DISPLACEMENTS",
+        "authors": "F. Fratarcangeli, A. Nascetti, P. Capaldo, A. Mazzoni, M. Crespi",
+        "year": 2016,
+        "url": "https://doi.org/10.5194/isprs-archives-xli-b7-815-2016"
+    }
+}

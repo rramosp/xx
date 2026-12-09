@@ -1,0 +1,10 @@
+{
+    "question": "By integrating multi-temporal satellite precipitation estimates, digital elevation models, and land surface change detection algorithms, what is the primary meteorological driver and the dominant seasonal window associated with landslide triggering in the Asturias region of NW Spain between 2008 and 2016?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall\nRegion: Asturias (NW Spain), 2008 to 2016\nDatasets hint: Time-series precipitation data to measure rainfall intensity and duration, a Digital Elevation Model (DEM) to calculate slope and isolate landslide-prone topography, and optical/multispectral imagery (e.g., vegetation index differencing) to detect localized terrain disturbances and mass movements.\nVerification: The paper's findings verify that precipitation is the main triggering factor, specifically linking most of the 1,064 landslides recorded during this timeframe to intense and continuous rainfall events occurring during a peak seasonal window between October and May.\nCitation: Pablo Valenzuela, Miguel Iglesias, María Domínguez-Cuesta, Manuel Mora García (2018). Meteorological Patterns Linked to Landslide Triggering in Asturias (NW Spain): A Preliminary Analysis. https://doi.org/10.3390/geosciences8010018",
+    "source_paper": {
+        "title": "Meteorological Patterns Linked to Landslide Triggering in Asturias (NW Spain): A Preliminary Analysis",
+        "authors": "Pablo Valenzuela, Miguel Iglesias, María Domínguez-Cuesta, Manuel Mora García",
+        "year": 2018,
+        "url": "https://doi.org/10.3390/geosciences8010018"
+    }
+}

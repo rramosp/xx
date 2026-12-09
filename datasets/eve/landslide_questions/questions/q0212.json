@@ -1,0 +1,10 @@
+{
+    "question": "By calculating monthly precipitation anomalies, deriving topographic susceptibility (such as steep slopes for landslides and low-lying areas for floods), and intersecting these extreme hazard proxies with populated and agricultural land cover classifications across Switzerland between 2000 and 2007, which specific month and year exhibits the maximum spatial extent of severe hazard exposure to human assets?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Switzerland, 2000-2007\nDatasets hint: Time-series gridded precipitation datasets (to establish baselines and calculate monthly anomalies), a Digital Elevation Model (DEM) (to calculate slope degrees and map topographic susceptibility), and land cover maps (to extract urban, settled, and agricultural areas for exposure calculation).\nVerification: The paper identifies August 2005 as the time when \"large parts of Switzerland were flooded or affected by landslides and debris flows.\" It explicitly notes this event resulted in an estimated financial loss of 1870 million Euros, making it the most costly natural catastrophe for the country in at least the past 100 years, which would correspond to the maximum spatial extent of hazard exposure to human assets over the 2000-2007 period.\nCitation: N. Hilker, A. Badoux, C. Hegg (2009). The Swiss flood and landslide damage database 1972–2007. https://doi.org/10.5194/nhess-9-913-2009",
+    "source_paper": {
+        "title": "The Swiss flood and landslide damage database 1972–2007",
+        "authors": "N. Hilker, A. Badoux, C. Hegg",
+        "year": 2009,
+        "url": "https://doi.org/10.5194/nhess-9-913-2009"
+    }
+}

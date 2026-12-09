@@ -1,0 +1,3 @@
+[submodule "lib/eve-api"]
+	path = lib/eve-api
+	url = https://github.com/FrontierDevelopmentLab/eve-api.git

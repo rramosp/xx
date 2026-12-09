@@ -1,0 +1,10 @@
+{
+    "question": "How did the state of activity and kinematic displacement rates of landslides in Central Italy vary across different topographic slopes between 1992 and 2010, based on the integration of surface deformation velocities derived from dual-geometry (ascending and descending) historical Synthetic Aperture Radar interferometry and elevation data?",
+    "remarks": "Topic: landslide management\nRegion: Central Italy, 1992 to 2010\nDatasets hint: Historical Synthetic Aperture Radar (SAR) imagery in both ascending and descending orbits for advanced differential interferometry (to extract line-of-sight surface displacement rates) and a Digital Elevation Model (DEM) to compute slope, aspect, and support geomorphological classifications.\nVerification: The paper validates this approach by analyzing historical SAR data from 1992 to 2010 using Advanced Differential Interferometric Synthetic Aperture Radar (A-DInSAR) techniques. The authors successfully assessed the state of activity and kinematics of over 90 landslides in a Central Italy river basin by combining ground displacement measurements derived from double orbital geometry with geomorphological evidence criteria.\nCitation: Francesca Bozzano, Paolo Mazzanti, Daniele Perissin, Alfredo Rocca, Pierfederico De Pari, Marco Discenza (2017). Basin Scale Assessment of Landslides Geomorphological Setting by Advanced InSAR Analysis. https://doi.org/10.3390/rs9030267",
+    "source_paper": {
+        "title": "Basin Scale Assessment of Landslides Geomorphological Setting by Advanced InSAR Analysis",
+        "authors": "Francesca Bozzano, Paolo Mazzanti, Daniele Perissin, Alfredo Rocca, Pierfederico De Pari, Marco Discenza",
+        "year": 2017,
+        "url": "https://doi.org/10.3390/rs9030267"
+    }
+}

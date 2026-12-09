@@ -1,0 +1,10 @@
+{
+    "question": "By integrating pre- and post-event Digital Elevation Models (DEMs) to compute surface deformation, and combining this with optical imagery to delineate failure perimeters, how do the derived 3D topological metrics (e.g., volume change, elongation, and surface roughness) characterize and differentiate the underlying failure movements (slides, flows, and falls) of landslides recorded in Italy between 2000 and 2020?",
+    "remarks": "Topic: landslide management\nRegion: Italy, 2000-2020\nDatasets hint: High-resolution pre- and post-event Digital Elevation Models (DEMs) to calculate 3D structural characteristics, surface deformation, and slope topology; and multi-temporal optical imagery to accurately map the boundaries, shape, and spatial extent of the landslides.\nVerification: The findings of the paper verify that analyzing the 3D shapes and topological properties of landslides reveals distinct morphological patterns that can successfully distinguish between different underlying failure movements, such as slides, flows, and falls. The authors specifically validated this topology-based approach across diverse geographical regions, including Italy.\nCitation: Kushanav Bhuyan, Kamal Rana, Joaquin V. Ferrer, Fabrice Cotton, Ugur Ozturk, Filippo Catani, Nishant Malik (2024). Landslide topology uncovers failure movements. https://doi.org/10.1038/s41467-024-46741-7",
+    "source_paper": {
+        "title": "Landslide topology uncovers failure movements",
+        "authors": "Kushanav Bhuyan, Kamal Rana, Joaquin V. Ferrer, Fabrice Cotton, Ugur Ozturk, Filippo Catani, Nishant Malik",
+        "year": 2024,
+        "url": "https://doi.org/10.1038/s41467-024-46741-7"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "By combining multi-temporal optical imagery to detect annual vegetation disturbances and bare-earth exposures with topographical data, how can we quantify the spatial clustering of newly formed landslides relative to the locations of past landslides in Umbria, central Italy between 1990 and 2020, and does the data demonstrate that past landslide events locally increase the likelihood of subsequent landslides within a two-decade window?",
+    "remarks": "Topic: landslide management\nRegion: Umbria, central Italy, 1990-2020\nDatasets hint: Multi-temporal medium-to-high resolution optical imagery (to calculate vegetation indices and detect bare earth anomalies or landslide scars over a 30-year period) and a Digital Elevation Model (DEM) (to calculate slope/topographic derivatives and mask out flat areas, ensuring accurate classification of slope failures rather than general land cover change).\nVerification: By calculating the spatial proximity of new landslide detections to older ones over time, the data will verify the paper's finding that landslides exhibit \"path dependency\" in Umbria. The authors explicitly state that earlier landslides locally increase the susceptibility to future landslides for a period of about 2 decades, during which this elevated susceptibility decays exponentially.\nCitation: Jalal Samia, Arnaud Temme, Arnold Bregt, Jakob Wallinga, Fausto Guzzetti, Francesca Ardizzone (2020). Dynamic path-dependent landslide susceptibility modelling. https://doi.org/10.5194/nhess-20-271-2020",
+    "source_paper": {
+        "title": "Dynamic path-dependent landslide susceptibility modelling",
+        "authors": "Jalal Samia, Arnaud Temme, Arnold Bregt, Jakob Wallinga, Fausto Guzzetti, Francesca Ardizzone",
+        "year": 2020,
+        "url": "https://doi.org/10.5194/nhess-20-271-2020"
+    }
+}

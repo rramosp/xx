@@ -1,0 +1,10 @@
+{
+    "question": "By analyzing historical multispectral imagery and gridded climate data, what was the total reduction in the surface area of the Costantino landslide-dammed lake in the Bonamico River Valley (Southern Italy) between its formation in January 1973 and the year 2008, and how do the phases of lake shrinking temporally correlate with extreme precipitation anomalies (e.g., alternating drought and heavy rainfall cycles) during this time frame?",
+    "remarks": "Topic: landslide impact\nRegion: Bonamico River Valley, Southern Italy; 1973 to 2008\nDatasets hint: Historical multispectral optical imagery (to compute water indices like NDWI and delineate the evolving lake surface area over the decades), long-term gridded precipitation datasets (to compute the Standardized Precipitation Index or evaluate rainfall anomalies), and a Digital Elevation Model (to delineate the upstream catchment and analyze the river valley's topography).\nVerification: The paper verifies this by stating that the Costantino landslide-dammed lake reached a maximum area of about 175,000 square meters shortly after January 1973. It confirms that the lake surface gradually decreased over the 1973-2008 period until it became completely extinct (0 square meters) by filling. Furthermore, the paper verifies the climate correlation by concluding that standardized precipitation indices show alternating periods of drought and heavy rainfall directly affected the inflow/outflow dynamics and solid transport that ultimately filled the lake.\nCitation: Corrado Cencetti, Lucio Di Matteo, Saverio Romeo (2017). Analysis of Costantino Landslide Dam Evolution (Southern Italy) by Means of Satellite Images, Aerial Photos, and Climate Data. https://doi.org/10.3390/geosciences7020030",
+    "source_paper": {
+        "title": "Analysis of Costantino Landslide Dam Evolution (Southern Italy) by Means of Satellite Images, Aerial Photos, and Climate Data",
+        "authors": "Corrado Cencetti, Lucio Di Matteo, Saverio Romeo",
+        "year": 2017,
+        "url": "https://doi.org/10.3390/geosciences7020030"
+    }
+}

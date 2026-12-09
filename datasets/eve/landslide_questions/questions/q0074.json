@@ -1,0 +1,10 @@
+{
+    "question": "By decomposing multi-track Synthetic Aperture Radar time-series into vertical and horizontal vectors, what are the relative rates of subsidence and lateral displacement at the Lowherville Graben compared to the coastline south of Ventnor Park in the Ventnor Landslide Complex (UK) between 2015 and 2019, and what is the estimated temporal lag between heavy precipitation events and peak displacement velocities?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Ventnor Landslide Complex, Isle of Wight, United Kingdom (2015-2019)\nDatasets hint: Multi-track Synthetic Aperture Radar (SAR) imagery (both ascending and descending orbits to allow 2D decomposition of movement vectors), a high-resolution Digital Elevation Model (DEM) for topographic phase removal, daily precipitation records to construct rainfall time series, and land cover or municipal boundary data to spatially mask the relevant built-up and coastal zones.\nVerification: The paper identifies that between 2015 and 2019, vertical subsidence was -9.8 mm/year at the Lowherville Graben, while horizontal (eastward) displacement was approximately 12.4 mm/year along the coastline south of Ventnor Park, demonstrating the landslide displaced more horizontally than vertically. Additionally, the study established a temporal lag of approximately 13 to 20 days between high rainfall events and subsequent peaks in ground displacement.\nCitation: William O’Connor, Gosia Mider, James A. Lawrence, Stewart Agar, Philippa J. Mason, Richard Ghail, Jennifer Scoular (2021). An Investigation into Ground Movement on the Ventnor Landslide Complex, UK Using Persistent Scatterer Interferometry. https://doi.org/10.3390/rs13183711",
+    "source_paper": {
+        "title": "An Investigation into Ground Movement on the Ventnor Landslide Complex, UK Using Persistent Scatterer Interferometry",
+        "authors": "William O’Connor, Gosia Mider, James A. Lawrence, Stewart Agar, Philippa J. Mason, Richard Ghail, Jennifer Scoular",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/rs13183711"
+    }
+}

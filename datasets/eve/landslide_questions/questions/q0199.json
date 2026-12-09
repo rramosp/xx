@@ -1,0 +1,10 @@
+{
+    "question": "How does the estimated mobilized volume of debris correlate with runout mobility for the five major debris flows triggered by intense rainfall in the Eastern Pyrenees during the summer of 2008, when derived from a combination of satellite precipitation anomalies, multi-temporal optical imagery for event delineation, and digital elevation models for topographic routing and volume estimation?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Eastern Pyrenees, Europe (Summer 2008)\nDatasets hint: Time-series precipitation datasets (to identify the intense rainfall triggers), pre- and post-event high-resolution optical satellite imagery (to map the spatial extent and runout paths of the five debris flows), and Digital Elevation Models (DEM) to calculate slope, topographic variables, and estimate the volume of mobilized mass.\nVerification: The findings of the paper verify that there is a positive correlation between these two variables; specifically, the authors note that the runout analysis of the 2008 Eastern Pyrenees events \"confirms the trend that larger volumes generally induce higher mobility.\"\nCitation: M. Portilla, G. Chevalier, M. Hürlimann (2010). Description and analysis of the debris flows occurred during 2008 in the Eastern Pyrenees. https://doi.org/10.5194/nhess-10-1635-2010",
+    "source_paper": {
+        "title": "Description and analysis of the debris flows occurred during 2008 in the Eastern Pyrenees",
+        "authors": "M. Portilla, G. Chevalier, M. Hürlimann",
+        "year": 2010,
+        "url": "https://doi.org/10.5194/nhess-10-1635-2010"
+    }
+}

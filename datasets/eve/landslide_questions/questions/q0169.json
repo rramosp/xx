@@ -1,0 +1,10 @@
+{
+    "question": "By integrating digital elevation models to classify steep topography and analyzing pre- and post-event multi-temporal optical satellite imagery to map vegetation loss via spectral indices (such as dNDVI), what is the spatial location and estimated detachment magnitude of the slope failure that occurred on the southern face of Mt. Peron (Belluno Dolomites, NE Italy) in 2011?",
+    "remarks": "Topic: landslide impact\nRegion: Mt. Peron, Belluno Dolomites, NE Italy (2010-2012 time period)\nDatasets hint: Multi-temporal optical imagery (to compute pre- and post-event spectral indices like NDVI) and Digital Elevation Models (DEM) for extracting slope gradients, aspect, and identifying steep upper-cliff detachment zones.\nVerification: The provided paper excerpt confirms the location and magnitude of this event, noting that in 2011 a rockfall detached from the upper part of the southern cliff of Mt. Peron with an estimated volume of approximately 1000 cubic meters and blocks up to 2.5 cubic meters.\nCitation: Sandro Rossato, Susan Ivy-Ochs, Silvana Martin, Alfio Viganò, Christof Vockenhuber, Manuel Rigo, Giovanni Monegato, Marco De Zorzi, Nicola Surian, Paolo Campedel, Paolo Mozzi (2020). Timing, drivers and impacts of the historic Masiere di Vedana  rock avalanche (Belluno Dolomites, NE Italy). https://doi.org/10.5194/nhess-20-2157-2020",
+    "source_paper": {
+        "title": "Timing, drivers and impacts of the historic Masiere di Vedana  rock avalanche (Belluno Dolomites, NE Italy)",
+        "authors": "Sandro Rossato, Susan Ivy-Ochs, Silvana Martin, Alfio Viganò, Christof Vockenhuber, Manuel Rigo, Giovanni Monegato, Marco De Zorzi, Nicola Surian, Paolo Campedel, Paolo Mozzi",
+        "year": 2020,
+        "url": "https://doi.org/10.5194/nhess-20-2157-2020"
+    }
+}

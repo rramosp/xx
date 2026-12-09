@@ -1,0 +1,10 @@
+{
+    "question": "By integrating multi-temporal Synthetic Aperture Radar (SAR) imagery from 2014 to 2016, high-resolution Digital Elevation Models (DEM), and land cover datasets, what is the spatial distribution and average annual velocity of surface displacements within the Mortisa landslide area in the Italian Alps, and what proportion of these active displacement zones intersect with existing infrastructure and recreational facilities such as ski slopes?",
+    "remarks": "Topic: landslide management\nRegion: Mortisa landslide area, Italian Alps, Europe (2014–2016)\nDatasets hint: Answering this question requires multi-temporal SAR imagery (to extract surface deformation velocities via Persistent Scatterer Interferometry), a high-resolution DEM (to calculate slope gradients and define the geomorphological extent of the landslide), and land use/land cover classifications (to spatially intersect deformation hotspots with built environments and ski slopes).\nVerification: Conducting this Earth observation analysis will reveal distinct zones of surface displacement that overlap directly with recreational land use. This is verified by the paper's explicit finding that the Mortisa landslide is an active geomorphological hazard located precisely on the site of the ski slopes selected for the Alpine World Ski Championships, making its mapping and assessment a compulsory requirement for risk reduction.\nCitation: Giulia Bossi, Matteo Mantovani, Simone Frigerio, Luca Schenato, Gianluca Marcato, Alessandro Pasuto (2016). A Monitoring Network to Map and Assess Landslide Activity in a Highly Anthropized Area. https://doi.org/10.3390/geosciences6030040",
+    "source_paper": {
+        "title": "A Monitoring Network to Map and Assess Landslide Activity in a Highly Anthropized Area",
+        "authors": "Giulia Bossi, Matteo Mantovani, Simone Frigerio, Luca Schenato, Gianluca Marcato, Alessandro Pasuto",
+        "year": 2016,
+        "url": "https://doi.org/10.3390/geosciences6030040"
+    }
+}

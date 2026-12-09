@@ -1,0 +1,10 @@
+{
+    "question": "By computing a DEM of Difference (DoD) from pre- and post-event high-resolution topographic datasets, and applying a spatial mask derived from pre- and post-event optical imagery to delineate the boundaries of the disturbed area, what is the estimated initiation volume of the Le Laste rock landslide that occurred on Mount Antelao on November 12, 2014?",
+    "remarks": "Topic: landslide impact\nRegion: Mount Antelao, Dolomites (eastern Italian Alps, Italy), focusing on the event of November 12, 2014.\nDatasets hint: High-resolution pre-event and post-event Digital Elevation Models (DEMs) to perform geometric change detection (volumetric differencing), along with pre- and post-event multispectral optical satellite imagery to delineate the landslide's spatial footprint and mask out unaffected regions.\nVerification: The paper verifies this calculation by stating that the comparison of pre- and post-event DEMs allowed for the identification of erosion and deposition areas, and estimates that the Le Laste landslide initiated as a 365,000 m³ rockslide near the summit before transforming into a debris avalanche.\nCitation: Ricarda Gatter, Marco Cavalli, Stefano Crema, Giulia Bossi (2018). Modelling the dynamics of a large rock landslide in the Dolomites (eastern Italian Alps) using multi-temporal DEMs. https://doi.org/10.7717/peerj.5903",
+    "source_paper": {
+        "title": "Modelling the dynamics of a large rock landslide in the Dolomites (eastern Italian Alps) using multi-temporal DEMs",
+        "authors": "Ricarda Gatter, Marco Cavalli, Stefano Crema, Giulia Bossi",
+        "year": 2018,
+        "url": "https://doi.org/10.7717/peerj.5903"
+    }
+}

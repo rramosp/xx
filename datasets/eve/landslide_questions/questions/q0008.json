@@ -1,0 +1,10 @@
+{
+    "question": "By integrating multi-temporal synthetic aperture radar (SAR) time-series with elevation models, what were the spatial patterns of surface deformation velocities and their relationship to topographic slopes across the Zaldibar landfill in Spain between 2018 and early 2020, and did these combined metrics reveal critical instability prior to failure?",
+    "remarks": "Topic: landslide management\nRegion: Zaldibar, Spain (2018 - early 2020)\nDatasets hint: Multi-temporal Synthetic Aperture Radar (SAR) imagery to calculate surface deformation velocities using Persistent Scatterer Interferometry (PSI), a Digital Elevation Model (DEM) to derive slope angles and topographic metrics, and optical imagery to delineate the exact boundaries of the landfill site.\nVerification: The paper verifies that the Zaldibar landfill site exhibited significant pre-failure instability that could be successfully detected from space. Specifically, the authors' findings demonstrate that calculating deformation velocities using the Persistent Scatterer Method on SAR imagery serves as an effective, proactive tool for identifying high-risk sites and accurately estimating the probability of a landfill landslide.\nCitation: Adrián García-Gutiérrez, Jesús Gonzalo, Carlos Rubio, Maria Michela Corvino (2024). Estimating Landfill Landslide Probability Using SAR Satellite Products: A Novel Approach. https://doi.org/10.3390/rs16091618",
+    "source_paper": {
+        "title": "Estimating Landfill Landslide Probability Using SAR Satellite Products: A Novel Approach",
+        "authors": "Adrián García-Gutiérrez, Jesús Gonzalo, Carlos Rubio, Maria Michela Corvino",
+        "year": 2024,
+        "url": "https://doi.org/10.3390/rs16091618"
+    }
+}

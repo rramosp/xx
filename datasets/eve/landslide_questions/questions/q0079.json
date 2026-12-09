@@ -1,0 +1,10 @@
+{
+    "question": "By integrating time-series radar interferometry to map surface displacement with digital elevation data and historical precipitation records, what were the spatial boundaries of the active deformation zones of the Santo Stefano d'Aveto landslide in the Northern Apennines, Italy, in the decade prior to 2013, and how did the temporal deformation patterns correlate with intense rainfall events?",
+    "remarks": "Topic: landslide management\nRegion: Santo Stefano d'Aveto, Northern Apennines, Italy (2000-2012)\nDatasets hint: Time-series Synthetic Aperture Radar (SAR) imagery for Persistent Scatterer Interferometry (PSI) to derive surface displacement rates, a Digital Elevation Model (DEM) for topographic and slope context, and historical gridded precipitation or meteorological datasets to identify landslide triggering events.\nVerification: The paper's findings verify this by demonstrating that PSI measurements successfully redefined the active boundaries and state of activity of the Santo Stefano d'Aveto landslide. Furthermore, the authors found that time-series analysis of the deformations, especially when analyzed alongside triggering factors like water table changes (driven by precipitation), allowed for a better understanding of the landslide's deformation patterns and kinematics.\nCitation: Veronica Tofani, Federico Raspini, Filippo Catani, Nicola Casagli (2013). Persistent Scatterer Interferometry (PSI) Technique for Landslide Characterization and Monitoring. https://doi.org/10.3390/rs5031045",
+    "source_paper": {
+        "title": "Persistent Scatterer Interferometry (PSI) Technique for Landslide Characterization and Monitoring",
+        "authors": "Veronica Tofani, Federico Raspini, Filippo Catani, Nicola Casagli",
+        "year": 2013,
+        "url": "https://doi.org/10.3390/rs5031045"
+    }
+}

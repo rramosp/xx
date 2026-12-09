@@ -1,0 +1,10 @@
+{
+    "question": "By analyzing pre- and post-event satellite optical imagery alongside high-resolution precipitation records and geological maps, how many shallow landslides were triggered during the extreme weather event of August 2005 in Switzerland, and how did the density of these landslides vary as a function of 6-day accumulated rainfall and lithological setting?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Switzerland, August 2005\nDatasets hint: Pre- and post-event optical satellite imagery (for landslide mapping/detection), daily or sub-daily precipitation datasets (to calculate the 6-day rainfall accumulation), geological or lithological maps (to classify the terrain into distinct settings), and a Digital Elevation Model (DEM) for topographic analysis.\nVerification: The paper states that the August 2005 extreme rainfall event in Switzerland reached 324 mm over 6 days and triggered more than 5,000 landslides. The authors verify that the spatial density of these landslides was highly correlated with the total precipitation amount and was strongly dependent on the underlying lithological setting.\nCitation: P. Nicolet, L. Foresti, O. Caspar, M. Jaboyedoff (2013). Shallow landslide's stochastic risk modelling based on the precipitation event of August 2005 in Switzerland: results and implications. https://doi.org/10.5194/nhess-13-3169-2013",
+    "source_paper": {
+        "title": "Shallow landslide's stochastic risk modelling based on the precipitation event of August 2005 in Switzerland: results and implications",
+        "authors": "P. Nicolet, L. Foresti, O. Caspar, M. Jaboyedoff",
+        "year": 2013,
+        "url": "https://doi.org/10.5194/nhess-13-3169-2013"
+    }
+}

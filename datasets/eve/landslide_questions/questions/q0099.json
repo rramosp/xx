@@ -1,0 +1,10 @@
+{
+    "question": "How does the spatial intersection of heavy rainfall anomalies, predisposing natural topographic factors (such as steep slopes), and anthropic land-cover disturbances identify the specific susceptibility zones where road and urban infrastructure suffered extensive damage from shallow landslides in the Entella River basin between 2000 and 2019?",
+    "remarks": "Topic: landslide impact\nRegion: Entella River basin (eastern Liguria), Italy, 2000-2019\nDatasets hint: Answering this question requires combining multi-temporal gridded precipitation datasets to identify heavy rainfall anomalies; high-resolution Digital Elevation Models (DEMs) to calculate natural predisposing topographic factors like slope and aspect; optical satellite imagery or land cover maps to delineate areas of anthropic disturbance; and geospatial vector layers of local infrastructure (roads, buildings, and structures) to intersect with the derived slope instability zones.\nVerification: The paper verifies that recent shallow landslides and earth flows in the Entella River basin are directly triggered by heavy rainfall events and statistically controlled by a combination of natural and anthropic predisposing factors. Furthermore, the authors' findings confirm that these specific instability processes resulted in widespread, extensive damage to roads, buildings, and infrastructure within these parametrically defined susceptibility zones.\nCitation: Anna Roccati, Francesco Faccini, Fabio Luino, Andrea Ciampalini, Laura Turconi (2019). Heavy Rainfall Triggering Shallow Landslides: A Susceptibility Assessment by a GIS-Approach in a Ligurian Apennine Catchment (Italy). https://doi.org/10.3390/w11030605",
+    "source_paper": {
+        "title": "Heavy Rainfall Triggering Shallow Landslides: A Susceptibility Assessment by a GIS-Approach in a Ligurian Apennine Catchment (Italy)",
+        "authors": "Anna Roccati, Francesco Faccini, Fabio Luino, Andrea Ciampalini, Laura Turconi",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/w11030605"
+    }
+}

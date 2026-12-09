@@ -1,0 +1,10 @@
+{
+    "question": "What was the change in the estimated economic value of residential areas exposed to landslide hazards in the Autonomous Community of Valencia, Spain, between 2005 and 2009?",
+    "remarks": "Topic: landslide impact\nRegion: Autonomous Community of Valencia, Spain (2005 and 2009)\nDatasets hint: High-resolution land use and land cover classifications to identify the spatial extent of residential areas for the two time periods, a Digital Elevation Model (DEM) to derive slope and topographic characteristics for generating a landslide hazard mask, and statistical spatial data representing residential property financial valuations.\nVerification: The paper explicitly conducts a case study estimating the economic risk of landslides to residential buildings across the 23,200 km² of the Valencia Autonomous Community. By combining dasymetric disaggregation of high-resolution land-use data with financial valuation reports and hazard maps, the authors calculate and analyze the exposed residential values at the municipal level for the years 2005 and 2009. Any remote sensing derivation of these exposed economic changes can be directly verified against the results detailed in the paper's 2005-2009 temporal analysis.\nCitation: I. Cantarino, F. J. Torrijo, S. Palencia, E. Gielen (2014). Assessing residential building values in Spain for risk analyses – application to the landslide hazard in the Autonomous Community of Valencia. https://doi.org/10.5194/nhess-14-3015-2014",
+    "source_paper": {
+        "title": "Assessing residential building values in Spain for risk analyses – application to the landslide hazard in the Autonomous Community of Valencia",
+        "authors": "I. Cantarino, F. J. Torrijo, S. Palencia, E. Gielen",
+        "year": 2014,
+        "url": "https://doi.org/10.5194/nhess-14-3015-2014"
+    }
+}

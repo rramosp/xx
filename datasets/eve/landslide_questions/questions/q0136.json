@@ -1,0 +1,10 @@
+{
+    "question": "By deriving morphometric indices (local terrain slope and regional relative relief) from a digital elevation model to delineate and mask out areas of negligible landslide susceptibility across Italy, what percentage of the country's total population resided in these non-susceptible, safe zones during the year 2001?",
+    "remarks": "Topic: landslide impact\nRegion: Italy, 2001\nDatasets hint: A global or regional Digital Elevation Model (DEM) to compute topographic parameters (local slope and regional relative relief) and a gridded geospatial population or census dataset corresponding to the year 2001.\nVerification: The authors determined that exactly 57.5% of the population of Italy (in 2001) was located in areas where landslide susceptibility is expected to be negligible, verified by intersecting their best-performing morphometric non-susceptibility model (the QNL model) with Italian geographic census data in a GIS environment.\nCitation: I. Marchesini, F. Ardizzone, M. Alvioli, M. Rossi, F. Guzzetti (2014). Non-susceptible landslide areas in Italy and in the Mediterranean region. https://doi.org/10.5194/nhess-14-2215-2014",
+    "source_paper": {
+        "title": "Non-susceptible landslide areas in Italy and in the Mediterranean region",
+        "authors": "I. Marchesini, F. Ardizzone, M. Alvioli, M. Rossi, F. Guzzetti",
+        "year": 2014,
+        "url": "https://doi.org/10.5194/nhess-14-2215-2014"
+    }
+}

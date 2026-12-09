@@ -1,0 +1,10 @@
+{
+    "question": "By mapping the extent of the August 21, 2018 wildfire in the Eastern Alps using pre- and post-event optical satellite imagery to derive a burn scar, and combining this spatial extent with topographic and land cover data, what is the slope inclination range of the affected talus slope beneath the rock wall, and what type of vegetation was predominantly lost in this designated rockfall protection forest?",
+    "remarks": "Topic: landslide impact\nRegion: Eastern Alps, Europe (August 2018)\nDatasets hint: Multispectral optical imagery (to compute pre- and post-fire vegetation indices like dNBR to delineate the burn scar), a Digital Elevation Model (DEM) to calculate terrain slope, and pre-fire land cover or forest classification datasets to identify the affected vegetation type.\nVerification: The paper's findings describe the specific site characteristics that dictate the post-wildfire rockfall risk: the affected talus slope has an inclination between 30 and 40 degrees, and the pre-fire vegetation that was impacted consisted of a medium old forest featuring coniferous trees (spruces) and broad-leaved trees (beech and larches).\nCitation: Sandra Melzner, Nurit Shtober-Zisu, Oded Katz, Lea Wittenberg (2019). Brief communication: Post-wildfire rockfall risk in the eastern Alps. https://doi.org/10.5194/nhess-19-2879-2019",
+    "source_paper": {
+        "title": "Brief communication: Post-wildfire rockfall risk in the eastern Alps",
+        "authors": "Sandra Melzner, Nurit Shtober-Zisu, Oded Katz, Lea Wittenberg",
+        "year": 2019,
+        "url": "https://doi.org/10.5194/nhess-19-2879-2019"
+    }
+}

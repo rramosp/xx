@@ -1,0 +1,10 @@
+{
+    "question": "By integrating high-resolution topographic data to derive slope gradient and Topographic Wetness Index, alongside geospatial layers of soil texture and lithology, what proportion of the Mesima basin in southern Calabria is classified as having high to very high shallow landslide susceptibility for the period up to 2021, and what percentage of historically mapped shallow landslides are located within these specific zones?",
+    "remarks": "Topic: landslide management\nRegion: Mesima basin, southern Calabria, Italy (historical period up to 2021)\nDatasets hint: High-resolution digital elevation models (for calculating topographic variables such as slope gradient, profile curvature, and Topographic Wetness Index), geological maps (for lithology and fault lines), soil datasets (for soil texture and bulk density), and historical landslide inventory datasets (points or polygons mapping past events).\nVerification: The paper verifies this by stating that after mapping 1511 shallow landslides and evaluating predisposing factors, about 26.1% of the study area falls into the high and very high susceptibility classes, and the majority of the mapped landslides (82.4%) occur within these two classes.\nCitation: Massimo Conforti, Fabio Ietto (2021). Modeling Shallow Landslide Susceptibility and Assessment of the Relative Importance of Predisposing Factors, through a GIS-Based Statistical Analysis. https://doi.org/10.3390/geosciences11080333",
+    "source_paper": {
+        "title": "Modeling Shallow Landslide Susceptibility and Assessment of the Relative Importance of Predisposing Factors, through a GIS-Based Statistical Analysis",
+        "authors": "Massimo Conforti, Fabio Ietto",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/geosciences11080333"
+    }
+}

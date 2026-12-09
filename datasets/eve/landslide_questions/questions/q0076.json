@@ -1,0 +1,10 @@
+{
+    "question": "Using historical C-band synthetic aperture radar archives and topographic data, what proportion of the Campania region (Italy) exhibited stable ground conditions (defined as average annual vertical and horizontal deformation rates between -1 and +1 mm/yr) between 1992 and 2010, and how do the spatial patterns of significant deformation contrast when comparing low-elevation coastal plains with high-slope mountainous sectors known to be affected by landslide activity?",
+    "remarks": "Topic: landslide impact\nRegion: Campania region, Italy (1992-2010)\nDatasets hint: Historical C-band Synthetic Aperture Radar (SAR) imagery to compute average annual ground deformation rates (vertical and East-West horizontal components) using Persistent Scatterer Interferometry (PSI); a Digital Elevation Model (DEM) to compute slope and elevation thresholds for separating low-elevation coastal plains from high-slope, hilly/mountainous inner sectors.\nVerification: The paper's findings state that 57% of the Campania region was characterized by stable ground areas (deformation rates not exceeding ±1 mm/yr) during the 1992-2010 period. Furthermore, it verifies the spatial contrast in deformation patterns: coastal plains exhibit widespread and continuous strong subsidence (due to sediment compaction and human activity), whereas ground deformation in the hilly and mountainous inner sectors is primarily controlled by local landslide activity and large-scale tectonics.\nCitation: Fabio Matano (2019). Analysis and Classification of Natural and Human-Induced Ground Deformations at Regional Scale (Campania, Italy) Detected by Satellite Synthetic-Aperture Radar Interferometry Archive Datasets. https://doi.org/10.3390/rs11232822",
+    "source_paper": {
+        "title": "Analysis and Classification of Natural and Human-Induced Ground Deformations at Regional Scale (Campania, Italy) Detected by Satellite Synthetic-Aperture Radar Interferometry Archive Datasets",
+        "authors": "Fabio Matano",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/rs11232822"
+    }
+}

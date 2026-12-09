@@ -1,0 +1,10 @@
+{
+    "question": "By integrating daily precipitation data to isolate the heavy rainfall events of November 2013 and May 2014 with pre-event vegetation spatial patterns and post-event landslide occurrence maps derived from satellite imagery, which specific morphological vegetation structures experienced the highest concentration of slope failures in the Esino river basin, central Italy?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall\nRegion: Esino river basin, central Italy; November 2013 and May 2014\nDatasets hint: Answering this question requires combining gridded daily precipitation datasets to characterize the rainfall intensity and duration, pre-event multispectral optical imagery or land cover datasets to perform Morphological Spatial Pattern Analysis (MSPA) for vegetation segmentation, and pre- and post-event high-resolution optical or SAR imagery to map spatial landslide occurrences and intersect them with the vegetation structural classes.\nVerification: The paper evaluates the spatial and temporal correlation between these specific rainfall events and landslide occurrences using an empirical approach. The authors found that \"the core areas and the fragmented vegetation structures defined by the MSPA [were] the most affected by slope failures ('where').\"\nCitation: E. Gioia, T. Carone, F. Marincioni (2015). Rainfall and land use empirically coupled to forecast landslides in the Esino river basin, central Italy. https://doi.org/10.5194/nhess-15-1289-2015",
+    "source_paper": {
+        "title": "Rainfall and land use empirically coupled to forecast landslides in the Esino river basin, central Italy",
+        "authors": "E. Gioia, T. Carone, F. Marincioni",
+        "year": 2015,
+        "url": "https://doi.org/10.5194/nhess-15-1289-2015"
+    }
+}

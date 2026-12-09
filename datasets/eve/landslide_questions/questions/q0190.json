@@ -1,0 +1,10 @@
+{
+    "question": "By integrating pre- and post-event optical imagery to detect areas of sudden vegetation loss and bare soil exposure, and intersecting these changes with slope and flow accumulation networks derived from high-resolution digital elevation data, how does the total count of storm-triggered debris flows mapped in the 10 km² Itala torrent catchment (Sicily, Italy) during the 2009 disaster compare to the number of debris flows activated during the 2007 storm event?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Itala torrent catchment, Messina province, Sicily, Italy (2007 and 2009)\nDatasets hint: High-resolution optical imagery (to calculate vegetation indices like NDVI and extract bare earth changes before and after the respective storm events), a Digital Elevation Model (DEM) to compute slope gradients and topographic flow accumulation (essential for distinguishing channelized debris flows from other mass movements), and precipitation data to define the exact temporal windows of the 2007 and 2009 triggering storms.\nVerification: The paper verifies this by explicitly stating that mapping the small catchment produced \"two event inventories which include 73 debris flows, activated in 2007, and 616 debris flows, triggered by the 2009 storm.\" An Earth observation-based mapping analysis combining optical and topographic data would successfully quantify this drastic difference, revealing over 8 times as many debris flows in 2009 compared to 2007.\nCitation: M. Cama, L. Lombardo, C. Conoscenti, V. Agnesi, E. Rotigliano (2015). Predicting storm-triggered debris flow events: application to the 2009 Ionian Peloritan disaster (Sicily, Italy). https://doi.org/10.5194/nhess-15-1785-2015",
+    "source_paper": {
+        "title": "Predicting storm-triggered debris flow events: application to the 2009 Ionian Peloritan disaster (Sicily, Italy)",
+        "authors": "M. Cama, L. Lombardo, C. Conoscenti, V. Agnesi, E. Rotigliano",
+        "year": 2015,
+        "url": "https://doi.org/10.5194/nhess-15-1785-2015"
+    }
+}

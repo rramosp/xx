@@ -1,0 +1,10 @@
+{
+    "question": "By analyzing historical topographic data over the Alpujarras region (Granada, Spain), what were the average elevation changes within the depletion and accumulation zones of the Almegíjar rockslide between 1984 and 2010, and what was the total estimated volume of the mobilized mass during this period?",
+    "remarks": "Topic: landslide impact\nRegion: Almegíjar, Alpujarras region, Granada, Spain (1984-2010)\nDatasets hint: Historical optical aerial imagery (to extract historical elevations via digital stereophotogrammetry) and high-resolution Digital Terrain Models (e.g., derived from airborne LiDAR) to perform DEM of Difference (DoD) calculations to quantify volume and elevation changes.\nVerification: The paper states that the landslide triggered after 1984, resulting in an average surface elevation drop of more than 8 meters in the depleted zones and a rise of nearly 4 meters in the accumulation zones. The total volume of the mobilized mass was calculated to be approximately 300,000 m³ (300 x 10³ m³).\nCitation: Tomás Fernández, José Pérez, Carlos Colomo, Javier Cardenal, Jorge Delgado, José Palenzuela, Clemente Irigaray, José Chacón (2017). Assessment of the Evolution of a Landslide Using Digital Photogrammetry and LiDAR Techniques in the Alpujarras Region (Granada, Southeastern Spain). https://doi.org/10.3390/geosciences7020032",
+    "source_paper": {
+        "title": "Assessment of the Evolution of a Landslide Using Digital Photogrammetry and LiDAR Techniques in the Alpujarras Region (Granada, Southeastern Spain)",
+        "authors": "Tomás Fernández, José Pérez, Carlos Colomo, Javier Cardenal, Jorge Delgado, José Palenzuela, Clemente Irigaray, José Chacón",
+        "year": 2017,
+        "url": "https://doi.org/10.3390/geosciences7020032"
+    }
+}

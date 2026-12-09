@@ -1,0 +1,10 @@
+{
+    "question": "By integrating high-resolution pre-event and post-event digital elevation models with derived morphometric parameters (such as slope, aspect, and surface roughness), what was the spatial extent of the topographic changes associated with the deep-seated gravitational slope deformation (DSGSD) that reactivated in North Italy on November 4, 2010, and how do the elevation differences characterize the distinct structural zones (e.g., the crown area versus the lower bulging area)?",
+    "remarks": "Topic: landslide impact\nRegion: North Italy, November 2010\nDatasets hint: High-resolution pre-event and post-event Digital Elevation Models (DEMs) to compute elevation differences, and derived terrain layers (slope, aspect, surface roughness, curvature) to analyze the geomorphic and structural characteristics of the displaced mass.\nVerification: The paper verifies that the November 4, 2010 reactivation affected a 450,000 m² mountainous area. Topographic analysis using pre- and post-event DEMs confirms that the morphological changes correspond to a Sackung-type structure, specifically characterized by a continuous perimeter fracture near the crown area (source of deeper movements) and a detrital debris flow triggered from the lower bulging area.\nCitation: Stefano Morelli, Veronica Pazzi, William Frodella, Riccardo Fanti (2018). Kinematic Reconstruction of a Deep-Seated Gravitational Slope Deformation by Geomorphic Analyses. https://doi.org/10.3390/geosciences8010026",
+    "source_paper": {
+        "title": "Kinematic Reconstruction of a Deep-Seated Gravitational Slope Deformation by Geomorphic Analyses",
+        "authors": "Stefano Morelli, Veronica Pazzi, William Frodella, Riccardo Fanti",
+        "year": 2018,
+        "url": "https://doi.org/10.3390/geosciences8010026"
+    }
+}

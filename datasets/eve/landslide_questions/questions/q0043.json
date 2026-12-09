@@ -1,0 +1,10 @@
+{
+    "question": "What is the mean annual ground deformation velocity associated with mass wasting phenomena in the Valle d'Aosta region of Northern Italy during the 1992-2000 and 2002-2010 periods, when calculating line-of-sight displacement on steep slopes and mitigating temporal decorrelation by masking out scenes with extensive seasonal snow cover?",
+    "remarks": "Topic: landslide impact\nRegion: Valle d'Aosta region, Northern Italy (1992-2000 and 2002-2010)\nDatasets hint: Synthetic Aperture Radar (SAR) imagery for Differential SAR Interferometry (DInSAR) processing to calculate displacement time series, a Digital Elevation Model (DEM) to compute topographic slope and isolate high-relief terrain prone to mass wasting, and historical snow cover datasets or multispectral optical imagery to identify and mask periods heavily affected by snow to minimize temporal decorrelation.\nVerification: The study demonstrates that by applying advanced DInSAR techniques and an iterative image selection procedure to minimize temporal decorrelation (primarily caused by snow cover), reliable mean deformation velocity maps and ground displacement time series can be successfully obtained for mass wasting assessment in the high-altitude, complex morphology of the Valle d'Aosta region. The paper verifies these surface deformation records specifically for the 1992-2000 and 2002-2010 timeframes.\nCitation: Martina Cignetti, Andrea Manconi, Michele Manunta, Daniele Giordan, Claudio De Luca, Paolo Allasia, Francesca Ardizzone (2016). Taking Advantage of the ESA G-POD Service to Study Ground Deformation Processes in High Mountain Areas: A Valle d’Aosta Case Study, Northern Italy. https://doi.org/10.3390/rs8100852",
+    "source_paper": {
+        "title": "Taking Advantage of the ESA G-POD Service to Study Ground Deformation Processes in High Mountain Areas: A Valle d’Aosta Case Study, Northern Italy",
+        "authors": "Martina Cignetti, Andrea Manconi, Michele Manunta, Daniele Giordan, Claudio De Luca, Paolo Allasia, Francesca Ardizzone",
+        "year": 2016,
+        "url": "https://doi.org/10.3390/rs8100852"
+    }
+}

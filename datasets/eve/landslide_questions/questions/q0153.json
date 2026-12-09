@@ -1,0 +1,10 @@
+{
+    "question": "How do the pre-failure ground displacement rates and temporal acceleration patterns in the Sattelkar catchment, Austria, between June and September of 2018 to 2020, calculated using sub-pixel cross-correlation of high-cadence multispectral optical imagery and slope-constrained by a digital elevation model, inform the operational thresholds of a landslide early warning system?",
+    "remarks": "Topic: landslide management\nRegion: Sattelkar catchment, Austria; Summer/snow-free periods of 2018 to 2020\nDatasets hint: High-temporal-resolution multispectral optical imagery (to track surface features and compute displacement time-series) and a high-resolution Digital Elevation Model (DEM) (to compute slope angles and isolate steep alpine terrain).\nVerification: The paper's findings verify this by demonstrating that recent improvements in the spatial and temporal resolution of optical satellite imagery allow for the accurate detection of displacement rates and approximate acceleration thresholds. The authors specifically test this in the steep alpine catchment of the Sattelkar, Austria, proving that tracking pre-failure motion with these remote sensing systems can successfully fulfill the spatiotemporal requirements needed for a landslide early warning system.\nCitation: Doris Hermle, Markus Keuschnig, Ingo Hartmeyer, Robert Delleske, Michael Krautblatter (2021). Timely prediction potential of landslide early warning systems with multispectral remote sensing: a conceptual approach tested in the Sattelkar, Austria. https://doi.org/10.5194/nhess-21-2753-2021",
+    "source_paper": {
+        "title": "Timely prediction potential of landslide early warning systems with multispectral remote sensing: a conceptual approach tested in the Sattelkar, Austria",
+        "authors": "Doris Hermle, Markus Keuschnig, Ingo Hartmeyer, Robert Delleske, Michael Krautblatter",
+        "year": 2021,
+        "url": "https://doi.org/10.5194/nhess-21-2753-2021"
+    }
+}

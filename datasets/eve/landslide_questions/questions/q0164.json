@@ -1,0 +1,10 @@
+{
+    "question": "What was the estimated volumetric displacement and spatial extent of the mass movement in the Rappenlochschlucht gorge on May 10, 2011, and how many meters of the primary road network leading to the village of Ebnit were directly destroyed or obstructed by the resulting rockfall debris?",
+    "remarks": "Topic: landslide impact\nRegion: Rappenlochschlucht gorge, Vorarlberg Alps, Austria (May 2011)\nDatasets hint: This analysis requires pre- and post-event high-resolution Digital Elevation Models (DEMs) or stereoscopic optical imagery to calculate topographic differencing (DEM of Difference) for volumetric estimation. High-resolution optical imagery or Synthetic Aperture Radar (SAR) amplitude data is needed to delineate the spatial extent of the debris field. Finally, pre-event road infrastructure vector data is required to intersect with the mapped debris extent to calculate the length of the impacted road.\nVerification: The paper verifies the spatial and volumetric impacts of the event: it states that the rock masses broke out along a width of 40 to 50 meters, the total volume of the rockfall was estimated to be around 15,000 cubic meters, and the debris destroyed the bridge on the only road to the village of Ebnit over a length of approximately 30 meters (while also covering a hiking trail with up to 20 meters of rock blocks).\nCitation: M. Walter, U. Schwaderer, M. Joswig (2012). Seismic monitoring of precursory fracture signals from a destructive rockfall in the Vorarlberg Alps, Austria. https://doi.org/10.5194/nhess-12-3545-2012",
+    "source_paper": {
+        "title": "Seismic monitoring of precursory fracture signals from a destructive rockfall in the Vorarlberg Alps, Austria",
+        "authors": "M. Walter, U. Schwaderer, M. Joswig",
+        "year": 2012,
+        "url": "https://doi.org/10.5194/nhess-12-3545-2012"
+    }
+}

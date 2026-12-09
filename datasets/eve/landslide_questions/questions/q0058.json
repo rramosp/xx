@@ -1,0 +1,10 @@
+{
+    "question": "By integrating terrain elevation data to isolate steep slopes, along with satellite-derived precipitation, actual evapotranspiration, and surface soil moisture time series, which season during the 2017–2020 period demonstrated the most critical hydrological preconditioning for shallow landslides (characterized by the highest net water accumulation and increasing soil saturation) in the Cervinara region of Campania, Italy?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Cervinara, Campania, Southern Italy (2017–2020)\nDatasets hint: A Digital Elevation Model (DEM) to compute slope gradients and isolate steep mountainous terrain, gridded satellite precipitation datasets to quantify rainfall inputs, satellite-derived actual evapotranspiration data to estimate the surface water balance, and remote sensing soil moisture estimates to track seasonal saturation levels.\nVerification: The paper's findings verify that \"late autumn\" is the potentially most critical period for landslide triggering in the Cervinara slope. This is due to the soil covers receiving large amounts of precipitation while slope drainage processes (and evapotranspiration) are not yet effective, leading to peak hydrological predisposing conditions.\nCitation: Pasquale Marino, Luca Comegna, Emilia Damiano, Lucio Olivares, Roberto Greco (2020). Monitoring the Hydrological Balance of a Landslide-Prone Slope Covered by Pyroclastic Deposits over Limestone Fractured Bedrock. https://doi.org/10.3390/w12123309",
+    "source_paper": {
+        "title": "Monitoring the Hydrological Balance of a Landslide-Prone Slope Covered by Pyroclastic Deposits over Limestone Fractured Bedrock",
+        "authors": "Pasquale Marino, Luca Comegna, Emilia Damiano, Lucio Olivares, Roberto Greco",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/w12123309"
+    }
+}

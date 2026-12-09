@@ -1,0 +1,10 @@
+{
+    "question": "Evaluate the spatial distribution of historical surface displacement in Ano Kerassovo village, Western Greece, prior to February 2021. By processing an archive of SAR imagery using Persistent Scatterer Interferometry (PSI) to calculate line-of-sight displacement velocities, and filtering these deformation rates using a DEM-derived slope map to isolate steep terrain, do the identified long-term ground motion anomalies successfully indicate the initialization points of the subsequent landslide?",
+    "remarks": "Topic: landslide management\nRegion: Ano Kerassovo village, Western Greece (Historical/archived period prior to February 2021)\nDatasets hint: Archive of Synthetic Aperture Radar (SAR) imagery (for PSI-based ground deformation derivation) and a high-resolution Digital Elevation Model (DEM) (for terrain slope calculation and topographic phase removal).\nVerification: The paper verifies this by concluding that archived PSI measurements successfully map broader-scale ground deformations and can be reliably used as an indicator of possible landslide initialization points, providing critical historical context before the high-resolution UAV monitoring campaigns began in February 2021.\nCitation: Konstantinos G. Nikolakopoulos, Aggeliki Kyriou, Ioannis K. Koukouvelas, Nikolaos Tomaras, Epameinondas Lyros (2023). UAV, GNSS, and InSAR Data Analyses for Landslide Monitoring in a Mountainous Village in Western Greece. https://doi.org/10.3390/rs15112870",
+    "source_paper": {
+        "title": "UAV, GNSS, and InSAR Data Analyses for Landslide Monitoring in a Mountainous Village in Western Greece",
+        "authors": "Konstantinos G. Nikolakopoulos, Aggeliki Kyriou, Ioannis K. Koukouvelas, Nikolaos Tomaras, Epameinondas Lyros",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs15112870"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "By integrating digital elevation models to derive slope gradients, historical soil moisture proxies to assess pre-event saturation, and spatial precipitation data to map cumulative rainfall accumulations, what is the difference in the total spatial extent of areas highly susceptible to shallow landslides between the major rainfall event of 2000 and the milder event of 2006 in the Armea basin, Italy?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Armea basin, Italy; 2000 and 2006\nDatasets hint: A Digital Elevation Model (DEM) is required to calculate slope steepness and hydrological catchments. Historical gridded precipitation datasets or radar-derived meteorological data are needed to calculate total rainfall accumulation during the two events. Additionally, historical soil moisture estimates or land cover mapping from optical imagery would be necessary to assess predisposing basin saturation and surface conditions.\nVerification: An Earth observation analysis modeling landslide susceptibility for these two dates should reveal a significantly larger area at risk of shallow slope failure during the 2000 event compared to 2006. This directly aligns with the paper's findings, which document that the 2000 rainfall event was larger and caused widespread landslides, whereas the 2006 event was smaller and generated substantially fewer landslides in total affected area.\nCitation: S. Segoni, L. Leoni, A. I. Benedetti, F. Catani, G. Righini, G. Falorni, S. Gabellani, R. Rudari, F. Silvestro, N. Rebora (2009). Towards a definition of a real-time forecasting network for rainfall induced shallow landslides. https://doi.org/10.5194/nhess-9-2119-2009",
+    "source_paper": {
+        "title": "Towards a definition of a real-time forecasting network for rainfall induced shallow landslides",
+        "authors": "S. Segoni, L. Leoni, A. I. Benedetti, F. Catani, G. Righini, G. Falorni, S. Gabellani, R. Rudari, F. Silvestro, N. Rebora",
+        "year": 2009,
+        "url": "https://doi.org/10.5194/nhess-9-2119-2009"
+    }
+}

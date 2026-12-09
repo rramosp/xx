@@ -1,0 +1,10 @@
+{
+    "question": "By performing change detection on pre- and post-event optical satellite imagery, and intersecting the resulting landslide debris footprint with digital elevation models and infrastructure vector datasets, which coastal regions of Lefkada Island, Greece, experienced the highest density of beach obliteration and access road damage triggered by the November 17, 2015 earthquake?",
+    "remarks": "Topic: landslide impact\nRegion: Lefkada Island, Greece (November 2015)\nDatasets hint: Pre- and post-earthquake multispectral or high-resolution optical imagery for change detection and debris mapping, Digital Elevation Models (DEM) for deriving slope steepness along the coast, and geographic vector datasets representing the island's road networks to calculate intersections with the landslide spatial footprints.\nVerification: The paper explicitly states that following the November 17, 2015 earthquake, the most affected area by large rockslides was the western coast of the island, especially along its central and south portions. The authors verify that in these specific areas, coseismic landslides completely covered the majority of the west coast beaches and severely damaged access roads.\nCitation: Charalampos Saroglou, Pavlos Asteriou, Dimitrios Zekkos, George Tsiambaos, Marin Clark, John Manousakis (2018). UAV-based mapping, back analysis and trajectory modeling  of a coseismic rockfall in Lefkada island, Greece. https://doi.org/10.5194/nhess-18-321-2018",
+    "source_paper": {
+        "title": "UAV-based mapping, back analysis and trajectory modeling  of a coseismic rockfall in Lefkada island, Greece",
+        "authors": "Charalampos Saroglou, Pavlos Asteriou, Dimitrios Zekkos, George Tsiambaos, Marin Clark, John Manousakis",
+        "year": 2018,
+        "url": "https://doi.org/10.5194/nhess-18-321-2018"
+    }
+}

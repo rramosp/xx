@@ -1,0 +1,10 @@
+{
+    "question": "Based on the integration of 10-meter spatial resolution topography, land cover classifications, and geological features, what is the spatial extent and distribution of the five-zone debris flow hazard runout areas in the Valtellina di Tirano region (Central Alps, Italy) for the period up to 2010?",
+    "remarks": "Topic: landslide management\nRegion: Valtellina di Tirano (Central Alps), Italy; up to 2010\nDatasets hint: A high-resolution Digital Elevation Model (DEM) (approximately 10m resolution) to calculate slope and multiple flow directions; land cover and land use maps derived from multispectral optical imagery; geological spatial layers; and historical high-resolution aerial photographs or optical imagery to estimate temporal probabilities and calibrate past runout events.\nVerification: The paper demonstrates that medium-scale debris flow hazard zonation in this region can be achieved by first restricting potential initiation areas using a 10 m resolution digital elevation model combined with land use and geology layers. Afterwards, the maximum probable runout areas can be calculated using multiple flow direction and energy-based algorithms—calibrated with historical aerial photographs—resulting in a final debris flow hazard map that categorizes the landscape into five distinct hazard zones.\nCitation: J. Blahut, P. Horton, S. Sterlacchini, M. Jaboyedoff (2010). Debris flow hazard modelling on medium scale: Valtellina di Tirano, Italy. https://doi.org/10.5194/nhess-10-2379-2010",
+    "source_paper": {
+        "title": "Debris flow hazard modelling on medium scale: Valtellina di Tirano, Italy",
+        "authors": "J. Blahut, P. Horton, S. Sterlacchini, M. Jaboyedoff",
+        "year": 2010,
+        "url": "https://doi.org/10.5194/nhess-10-2379-2010"
+    }
+}

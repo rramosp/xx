@@ -1,0 +1,10 @@
+{
+    "question": "Using topography data to calculate slope and aspect, combined with satellite-derived land cover mapping for the year 2020, compute a multicriteria landslide susceptibility index for the Sperchios River basin in Greece. Following a spatial aggregation of the resulting susceptibility map, which geographical sections of the river basin exhibit the highest susceptibility to landslides?",
+    "remarks": "Topic: landslide management\nRegion: Sperchios River basin, Greece (2020)\nDatasets hint: A Digital Elevation Model (DEM) is required to derive intermediate topographical datasets such as slope and aspect. Additionally, optical imagery-derived land cover mapping for the corresponding time period is needed to evaluate surface exposure and calculate the weighted multicriteria susceptibility index.\nVerification: The paper explicitly states that after integrating Geographic Information Systems (GIS)-based multicriteria analysis and Earth Observation (EO) data, \"the results showed that the most susceptible areas are located at the west and south-west regions of the basin.\"\nCitation: Emmanouil Psomiadis, Nikos Charizopoulos, Nikolaos Efthimiou, Konstantinos X. Soulis, Ioannis Charalampopoulos (2020). Earth Observation and GIS-Based Analysis for Landslide Susceptibility and Risk Assessment. https://doi.org/10.3390/ijgi9090552",
+    "source_paper": {
+        "title": "Earth Observation and GIS-Based Analysis for Landslide Susceptibility and Risk Assessment",
+        "authors": "Emmanouil Psomiadis, Nikos Charizopoulos, Nikolaos Efthimiou, Konstantinos X. Soulis, Ioannis Charalampopoulos",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/ijgi9090552"
+    }
+}

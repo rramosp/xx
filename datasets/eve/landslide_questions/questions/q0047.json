@@ -1,0 +1,10 @@
+{
+    "question": "What is the spatial and temporal relationship between wildfire-induced vegetation loss (quantified via burn severity indices), slope gradients, and subsequent heavy rainfall events, and how does this combination explain the distribution of landslide occurrences in the Camaldoli and Agnano hills leading up to 2020?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Camaldoli and Agnano hills, Naples, Italy (Time period: historical events leading up to 2020)\nDatasets hint: Multispectral optical satellite imagery (for computing burn severity and vegetation indices to delineate and assess burnt areas), a Digital Elevation Model (DEM) (for deriving slope and topographical susceptibility), and high-resolution gridded precipitation data (to identify heavy rainfall events acting as temporal triggers).\nVerification: The findings in the paper verify that for the Camaldoli and Agnano hills study area, historical wildfires act as a major predisposing factor for ground instability (often linked to vegetation removal along slopes), while precipitation serves as the primary triggering factor for the recorded landslides.\nCitation: Mariano Di Napoli, Palmira Marsiglia, Diego Di Martire, Massimo Ramondini, Silvia Liberata Ullo, Domenico Calcaterra (2020). Landslide Susceptibility Assessment of Wildfire Burnt Areas through Earth-Observation Techniques and a Machine Learning-Based Approach. https://doi.org/10.3390/rs12152505",
+    "source_paper": {
+        "title": "Landslide Susceptibility Assessment of Wildfire Burnt Areas through Earth-Observation Techniques and a Machine Learning-Based Approach",
+        "authors": "Mariano Di Napoli, Palmira Marsiglia, Diego Di Martire, Massimo Ramondini, Silvia Liberata Ullo, Domenico Calcaterra",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/rs12152505"
+    }
+}

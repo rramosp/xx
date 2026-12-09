@@ -1,0 +1,10 @@
+{
+    "question": "To assess the structural exposure of cultural heritage access routes to rockfall hazards in Taormina, Italy (circa 2019), an analysis requires generating a slope map from a high-resolution elevation model, identifying critical cliff faces (e.g., slopes > 50 degrees), computing a hazard buffer, and performing a spatial intersection of these hazard zones with the local infrastructure network. Based on this spatial analysis, which historic castle and which cliff-top village are identified as having their primary or only access roads directly threatened by these steep, rockfall-prone slopes?",
+    "remarks": "Topic: landslide impact\nRegion: Taormina, Sicily, Italy, 2019\nDatasets hint: A high-resolution Digital Elevation Model (DEM) to compute slope gradients and delineate steep cliffs, combined with vector datasets of transportation infrastructure (road networks) and cultural heritage points/polygons of interest.\nVerification: An Earth observation spatial analysis would identify the roads leading to the Saracen castle and Castelmola village as having severe intersection with steep cliff hazard zones. This is verified by the paper, which explicitly states that the Saracen castle is closed to the public because of repeated rockfalls on its entrance road, and Castelmola village stands on a cliff where frequent rockfalls affect its only access road.\nCitation: Simone Mineo, Giovanna Pappalardo (2019). Sustainable Fruition of Cultural Heritage in Areas Affected by Rockfalls. https://doi.org/10.3390/su12010296",
+    "source_paper": {
+        "title": "Sustainable Fruition of Cultural Heritage in Areas Affected by Rockfalls",
+        "authors": "Simone Mineo, Giovanna Pappalardo",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/su12010296"
+    }
+}

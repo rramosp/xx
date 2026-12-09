@@ -1,0 +1,10 @@
+{
+    "question": "By integrating daily satellite precipitation estimations, soil moisture anomalies, and topographic slope derived from a Digital Elevation Model (DEM), how do the antecedent rainfall accumulation patterns over short (4-25 days) versus long (23-90 days) temporal windows distinguish the triggering conditions of shallow versus deep landslides detected in the region north of Lisbon, Portugal, between 2010 and 2021?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Region north of Lisbon, Portugal (2010-2021)\nDatasets hint: Daily satellite precipitation datasets, microwave-based surface soil moisture data, high-resolution multispectral optical or SAR imagery (for identifying and mapping landslide extents), and a Digital Elevation Model (DEM) for extracting slope and terrain characteristics.\nVerification: The paper explicitly highlights that in the region north of Lisbon, deep and shallow landslides have distinct hydrometeorological triggers. Specifically, it notes that 70%-83% of deep landslides are preceded by a temporal cluster of precipitation events over a long antecedent window (23-90 days), which results in high soil moisture and pore water pressure. In contrast, only 7%-9% of shallow landslides are preceded by such clusters, as they are typically associated with shorter, 4-25 day antecedent windows of high-intensity rainfall.\nCitation: Fabiola Banfi, Emanuele Bevacqua, Pauline Rivoire, Sérgio C. Oliveira, Joaquim G. Pinto, Alexandre M. Ramos, Carlo De Michele (2024). Temporal clustering of precipitation  for detection of potential landslides. https://doi.org/10.5194/nhess-24-2689-2024",
+    "source_paper": {
+        "title": "Temporal clustering of precipitation  for detection of potential landslides",
+        "authors": "Fabiola Banfi, Emanuele Bevacqua, Pauline Rivoire, Sérgio C. Oliveira, Joaquim G. Pinto, Alexandre M. Ramos, Carlo De Michele",
+        "year": 2024,
+        "url": "https://doi.org/10.5194/nhess-24-2689-2024"
+    }
+}

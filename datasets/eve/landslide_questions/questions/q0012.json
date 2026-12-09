@@ -1,0 +1,10 @@
+{
+    "question": "Using digital elevation models to derive geomorphological parameters (such as slope, curvature, and aspect), optical imagery to classify land cover and anthropogenic modifications, and geospatial hydrological distance layers, what percentage of mapped mass-wasting events from the 2011-2012 period fall into the highest computed landslide susceptibility class in the city of Gdansk, and how does this proportion compare to the neighboring urban areas of Sopot and Gdynia in Poland?",
+    "remarks": "Topic: landslide management\nRegion: Tri-City Area (Gdansk, Sopot, Gdynia), Poland, 2011-2012\nDatasets hint: A Digital Elevation Model (DEM) is needed to calculate topographic variables like slope and terrain curvature. Multispectral optical imagery is required to map land cover types and anthropogenic boundaries. Geospatial hydrological vector data or derived distance-to-water rasters are needed to assess hydrological conditions. Finally, historical landslide inventory polygons or mapped optical anomalies from the 2011-2012 period are needed to intersect with the derived susceptibility map.\nVerification: The paper verifies this by calculating landslide susceptibility using a statistical landslide index across the region. It finds that in Gdansk, 84.50% of the total diagnosed landslide area falls into the high susceptibility class. In contrast, when extrapolating to the neighboring areas of Sopot and Gdynia, 81.6% of the known landslide area belongs to the high susceptibility class.\nCitation: Anna Malka (2022). GIS-Based Landslide Susceptibility Modelling in Urbanized Areas: A Case Study of the Tri-City Area of Poland. https://doi.org/10.3390/geohazards3040026",
+    "source_paper": {
+        "title": "GIS-Based Landslide Susceptibility Modelling in Urbanized Areas: A Case Study of the Tri-City Area of Poland",
+        "authors": "Anna Malka",
+        "year": 2022,
+        "url": "https://doi.org/10.3390/geohazards3040026"
+    }
+}

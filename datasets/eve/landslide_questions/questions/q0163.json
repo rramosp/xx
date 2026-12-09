@@ -1,0 +1,10 @@
+{
+    "question": "Using historical optical satellite imagery and a digital elevation model (DEM) representing conditions around 2010, quantify the spatial overlap and proximity between active agricultural land and areas exhibiting severe denudation or slope instability in the Upper Orcia River Basin, Italy. How does the intersection of these land cover classes across varying slope gradients demonstrate their mutual influence on local landslide susceptibility?",
+    "remarks": "Topic: landslide management\nRegion: Upper Orcia River Basin, Southern Tuscany, Italy; circa 2010\nDatasets hint: Historical optical multispectral imagery (to classify agricultural land cover and derive spectral indices for bare soil or denuded areas) and a Digital Elevation Model (DEM) to compute slope gradients and delineate the basin boundaries.\nVerification: By extracting both agricultural land and denuded areas from satellite imagery and overlaying them with topographic slope maps, the Earth observation analysis will reveal a strong spatial intersection and co-occurrence between farming practices and soil instability. This mathematically verifies the authors' observation that in the Upper Orcia River Basin, \"widespread denudation processes and agricultural practices have a mutual impact.\"\nCitation: F. Vergari, M. Della Seta, M. Del Monte, P. Fredi, E. Lupia Palmieri (2011). Landslide susceptibility assessment in the Upper Orcia Valley (Southern Tuscany, Italy) through conditional analysis: a contribution to the unbiased selection of causal factors. https://doi.org/10.5194/nhess-11-1475-2011",
+    "source_paper": {
+        "title": "Landslide susceptibility assessment in the Upper Orcia Valley (Southern Tuscany, Italy) through conditional analysis: a contribution to the unbiased selection of causal factors",
+        "authors": "F. Vergari, M. Della Seta, M. Del Monte, P. Fredi, E. Lupia Palmieri",
+        "year": 2011,
+        "url": "https://doi.org/10.5194/nhess-11-1475-2011"
+    }
+}

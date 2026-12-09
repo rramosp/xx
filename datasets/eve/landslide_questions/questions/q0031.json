@@ -1,0 +1,10 @@
+{
+    "question": "By performing InSAR time-series analysis utilizing Synthetic Aperture Radar (SAR) imagery and a Digital Elevation Model (DEM) to remove topographic phase contributions, what were the estimated average annual line-of-sight (LOS) deformation rates for the Hollin Hill landslide in North Yorkshire, UK, derived from both ascending and descending orbital tracks over the period from October 2015 to January 2019?",
+    "remarks": "Topic: landslide management\nRegion: Hollin Hill, North Yorkshire, United Kingdom; October 2015 to January 2019\nDatasets hint: Synthetic Aperture Radar (SAR) imagery from both ascending and descending orbital passes to compute interferometric phase differences over time, and a Digital Elevation Model (DEM) to simulate and subtract the topographic phase contributions prior to phase unwrapping and deformation rate calculation.\nVerification: The study analyzed the Hollin Hill landslide using InSAR data from October 2015 to January 2019 and found that the line-of-sight component of down-slope movement was 2.7 mm/year for the descending track and between 7.5 and 7.7 mm/year for the ascending track.\nCitation: Krisztina Kelevitz, Alessandro Novellino, Arnaud Watlet, James Boyd, James Whiteley, Jonathan Chambers, Colm Jordan, Tim Wright, Andrew Hooper, Juliet Biggs (2022). Ground and Satellite-Based Methods of Measuring Deformation at a UK Landslide Observatory: Comparison and Integration. https://doi.org/10.3390/rs14122836",
+    "source_paper": {
+        "title": "Ground and Satellite-Based Methods of Measuring Deformation at a UK Landslide Observatory: Comparison and Integration",
+        "authors": "Krisztina Kelevitz, Alessandro Novellino, Arnaud Watlet, James Boyd, James Whiteley, Jonathan Chambers, Colm Jordan, Tim Wright, Andrew Hooper, Juliet Biggs",
+        "year": 2022,
+        "url": "https://doi.org/10.3390/rs14122836"
+    }
+}

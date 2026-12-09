@@ -1,0 +1,10 @@
+{
+    "question": "Evaluate the impact of the February 15, 2019 extreme rainfall event on the highway infrastructure near Pissouri, Cyprus. By calculating the normalized interferometric coherence difference using pre- and post-event Synthetic Aperture Radar (SAR) imagery, and combining these change-detection results with topographic slope parameters and road network vectors, which major transport corridor exhibits significant ground deformation indicative of a landslide?",
+    "remarks": "Topic: landslide impact\nRegion: Pissouri, Cyprus (Limassol-Paphos corridor), February to March 2019\nDatasets hint: Single Look Complex (SLC) Synthetic Aperture Radar (SAR) imagery for calculating pre- and post-event interferometric coherence, a Digital Elevation Model (DEM) to derive topographic slope and identify susceptible terrain, and vector data representing the regional road infrastructure to assess intersection with the deformation.\nVerification: The paper verifies that a major landslide was triggered by heavy rainfall near Pissouri on February 15, 2019, which caused severe ground deformation that directly impacted the motorway connecting Limassol and Paphos (forcing it to close for more than a month). The authors confirmed that computing the normalized coherence difference from SAR data effectively detects and maps the extent of this landslide.\nCitation: Marios Tzouvaras, Chris Danezis, Diofantos G. Hadjimitsis (2020). Small Scale Landslide Detection Using Sentinel-1 Interferometric SAR Coherence. https://doi.org/10.3390/rs12101560",
+    "source_paper": {
+        "title": "Small Scale Landslide Detection Using Sentinel-1 Interferometric SAR Coherence",
+        "authors": "Marios Tzouvaras, Chris Danezis, Diofantos G. Hadjimitsis",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/rs12101560"
+    }
+}

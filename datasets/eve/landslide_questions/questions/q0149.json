@@ -1,0 +1,10 @@
+{
+    "question": "What was the total volume of displaced material and the distinct spatial extent of the initial rock avalanche compared to the subsequent long-runout debris flow during the 2017 Piz Cengalo-Bondo landslide cascade in southeastern Switzerland?",
+    "remarks": "Topic: landslide impact\nRegion: Piz Cengalo and the Val Bondasca down to Bondo, southeastern Switzerland, August 2017\nDatasets hint: Pre- and post-event high-resolution Digital Elevation Models (DEMs) to compute a DEM of Difference (DoD) for estimating erosion and deposition volumes, combined with pre- and post-event multispectral optical imagery or Synthetic Aperture Radar (SAR) data to calculate spectral/backscatter change indices for delineating the separate impact zones of the rockfall and debris flow.\nVerification: The provided paper confirms that the 2017 Piz Cengalo-Bondo event was a complex cascading disaster specifically characterized by the physical transformation of a rock avalanche into a long-runout debris flow. Earth observation analysis would independently verify the distinct spatial footprints and massive volumetric shifts of these two different flow phases described in the authors' back-calculation study.\nCitation: Martin Mergili, Michel Jaboyedoff, José Pullarello, Shiva P. Pudasaini (2020). Back calculation of the 2017 Piz Cengalo–Bondo landslide cascade with r.avaflow: what we can do and what we can learn. https://doi.org/10.5194/nhess-20-505-2020",
+    "source_paper": {
+        "title": "Back calculation of the 2017 Piz Cengalo–Bondo landslide cascade with r.avaflow: what we can do and what we can learn",
+        "authors": "Martin Mergili, Michel Jaboyedoff, José Pullarello, Shiva P. Pudasaini",
+        "year": 2020,
+        "url": "https://doi.org/10.5194/nhess-20-505-2020"
+    }
+}

@@ -1,0 +1,15 @@
+{
+  "disabledTools": [
+    "google_web_search"
+  ],
+  "mcpServers": {
+    "gee-metadata": {
+      "command": "python",
+      "args": [
+        "metadata_mcpserver.py",
+        "--port",
+        "8080"
+      ]
+    }
+  }
+}

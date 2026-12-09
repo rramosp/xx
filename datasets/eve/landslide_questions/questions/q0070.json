@@ -1,0 +1,10 @@
+{
+    "question": "By applying image correlation techniques to pre- and post-event high-resolution optical and SAR imagery, and utilizing a digital elevation model to delineate the slope features, what was the spatial distribution of surface displacement caused by the December 3, 2013, Montescaglioso landslide in Basilicata, Southern Italy, and how did the peak displacement values in the central body compare to those in the north-eastern sector?",
+    "remarks": "Topic: landslide impact\nRegion: Montescaglioso, Basilicata, Southern Italy; December 2013\nDatasets hint: Pre- and post-event high-resolution optical imagery, Synthetic Aperture Radar (SAR) amplitude imagery, and a Digital Terrain Model (DTM) or Digital Elevation Model (DEM) for spatial reference and topographic analysis.\nVerification: The paper verifies this analysis by stating that the landslide displacement field yielded values ranging from 2-3 meters in the north-eastern sector of the landslide to local peaks of 20-21 meters on the central body of the landslide.\nCitation: Paolo Caporossi, Paolo Mazzanti, Francesca Bozzano (2018). Digital Image Correlation (DIC) Analysis of the 3 December 2013 Montescaglioso Landslide (Basilicata, Southern Italy): Results from a Multi-Dataset Investigation. https://doi.org/10.3390/ijgi7090372",
+    "source_paper": {
+        "title": "Digital Image Correlation (DIC) Analysis of the 3 December 2013 Montescaglioso Landslide (Basilicata, Southern Italy): Results from a Multi-Dataset Investigation",
+        "authors": "Paolo Caporossi, Paolo Mazzanti, Francesca Bozzano",
+        "year": 2018,
+        "url": "https://doi.org/10.3390/ijgi7090372"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "By applying a Digital Elevation Model (DEM) of Difference (DoD) approach between pre- and post-event high-resolution topographic datasets, and intersecting the resulting depositional footprint with pre-event land use and infrastructure layers, what was the estimated detached volume of the rockslide that occurred in Castrocucco (Maratea, Italy) on November 30, 2022, and which specific types of infrastructure were destroyed or affected in the depositional area?",
+    "remarks": "Topic: landslide impact\nRegion: Castrocucco, Maratea municipality (Basilicata region, Southern Italy) on and immediately after November 30, 2022\nDatasets hint: Pre- and post-event high-resolution Digital Elevation Models (DEMs) to calculate volumetric changes, combined with pre-event high-resolution optical imagery and infrastructure/land use vector maps (such as regional cadastral databases or crowd-sourced mapping) to identify the impacted assets.\nVerification: The paper verifies that the detached volume calculated via quantitative multi-temporal DEM comparison (DoD) was approximately 8000 cubic meters. It also confirms that the infrastructure affected in the depositional area included the main road to the tourist hub of Maratea (which was destroyed), a beach club, and a boat storage facility.\nCitation: Antonio Minervino Amodio, Giuseppe Corrado, Ilenia Graziamaria Gallo, Dario Gioia, Marcello Schiattarella, Valentino Vitale, Gaetano Robustelli (2024). Three-Dimensional Rockslide Analysis Using Unmanned Aerial Vehicle and LiDAR: The Castrocucco Case Study, Southern Italy. https://doi.org/10.3390/rs16122235",
+    "source_paper": {
+        "title": "Three-Dimensional Rockslide Analysis Using Unmanned Aerial Vehicle and LiDAR: The Castrocucco Case Study, Southern Italy",
+        "authors": "Antonio Minervino Amodio, Giuseppe Corrado, Ilenia Graziamaria Gallo, Dario Gioia, Marcello Schiattarella, Valentino Vitale, Gaetano Robustelli",
+        "year": 2024,
+        "url": "https://doi.org/10.3390/rs16122235"
+    }
+}

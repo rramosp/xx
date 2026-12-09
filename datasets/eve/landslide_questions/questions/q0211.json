@@ -1,0 +1,10 @@
+{
+    "question": "By analyzing time-series precipitation anomalies in 2008 to identify extreme rainfall events, and integrating pre- and post-event optical imagery with digital elevation models to delineate surface morphological changes on the local alluvial fan, what meteorological factor triggered the 2008 mass movement in Villar Pellice (Piedmont, Italy), and did the resulting depositional tracks spatially intersect with mapped human infrastructure and properties?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and landslide impact\nRegion: Villar Pellice (Piedmont, North-Western Italy), 2008\nDatasets hint: Answering this question requires time-series precipitation data (to isolate the meteorological trigger), pre- and post-event high-resolution optical imagery (to map the mass movement tracks and surface changes), a Digital Elevation Model (to confirm the alluvial fan topography and flow constraints), and localized land cover or infrastructure data (to assess spatial intersections with human properties).\nVerification: An Earth observation analysis would conclude that an extreme rainfall event triggered a massive debris flow that directly intersected with residential and structural land cover. This is fully verified by the paper's findings, which explicitly classify the 2008 Villar Pellice occurrence as a \"catastrophic debris flow event\" resulting from \"triggering rainfalls\" that had direct \"effects on human life and properties.\"\nCitation: M. Arattano, R. Conte, L. Franzi, D. Giordan, A. Lazzari, F. Luino (2010). Risk management on an alluvial fan: a case study of the 2008 debris-flow event at Villar Pellice (Piedmont, N-W Italy). https://doi.org/10.5194/nhess-10-999-2010",
+    "source_paper": {
+        "title": "Risk management on an alluvial fan: a case study of the 2008 debris-flow event at Villar Pellice (Piedmont, N-W Italy)",
+        "authors": "M. Arattano, R. Conte, L. Franzi, D. Giordan, A. Lazzari, F. Luino",
+        "year": 2010,
+        "url": "https://doi.org/10.5194/nhess-10-999-2010"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "Between 2000 and 2012, what was the spatial extent of new urban expansion located on steep, landslide-prone hillsides (e.g., slopes > 15 degrees) in the densely populated areas of Naples and Ischia, Italy, determined by extracting built-up area changes from multi-temporal optical satellite imagery and intersecting them with topographic slope classifications?",
+    "remarks": "Topic: landslide impact\nRegion: Naples and Ischia (Campania region), Italy; 2000-2012\nDatasets hint: Multi-temporal optical satellite imagery (to compute built-up indices or perform land cover classification across different years) and a Digital Elevation Model (DEM) (to derive slope angles and identify high-propensity hillside terrains).\nVerification: The excerpt explicitly states that in Naples and Ischia, recent urban evolution—often illegal—has disregarded the high landslide propensity of the hillsides, resulting in unsafe lands being occupied even in recent years. An Earth observation analysis intersecting new built-up areas with steep slopes would verify this finding by quantifying the physical encroachment of urban infrastructure into these high-hazard zones.\nCitation: D. Di Martire, M. De Rosa, V. Pesce, M. A. Santangelo, D. Calcaterra (2012). Landslide hazard and land management in high-density urban areas of Campania region, Italy. https://doi.org/10.5194/nhess-12-905-2012",
+    "source_paper": {
+        "title": "Landslide hazard and land management in high-density urban areas of Campania region, Italy",
+        "authors": "D. Di Martire, M. De Rosa, V. Pesce, M. A. Santangelo, D. Calcaterra",
+        "year": 2012,
+        "url": "https://doi.org/10.5194/nhess-12-905-2012"
+    }
+}

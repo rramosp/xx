@@ -1,0 +1,10 @@
+{
+    "question": "Using multi-temporal radar imagery to calculate surface deformation, and intersecting these results with slope metrics derived from a digital elevation model to isolate landslide-prone terrains, what was the peak annual ground displacement velocity of active slope deformations affecting the Upper Nitra region, Slovakia, between November 2014 and March 2017?",
+    "remarks": "Topic: landslide management\nRegion: Upper Nitra region, Slovakia (November 2014 to March 2017)\nDatasets hint: Multi-temporal Synthetic Aperture Radar (SAR) imagery to derive ground displacement time series via interferometric processing (InSAR), and a Digital Elevation Model (DEM) to calculate topographic slope in order to distinguish landslide movements on slopes from flat-ground mining subsidence.\nVerification: The paper verifies that MT-InSAR analysis in the Upper Nitra region detected substantial ground instability caused by active slope deformations, with the peak annual displacement velocities exceeding 30 mm/year during the monitored 2014-2017 timeframe.\nCitation: Richard Czikhardt, Juraj Papco, Matus Bakon, Pavel Liscak, Peter Ondrejka, Marian Zlocha (2017). Ground Stability Monitoring of Undermined and Landslide Prone Areas by Means of Sentinel-1 Multi-Temporal InSAR, Case Study from Slovakia. https://doi.org/10.3390/geosciences7030087",
+    "source_paper": {
+        "title": "Ground Stability Monitoring of Undermined and Landslide Prone Areas by Means of Sentinel-1 Multi-Temporal InSAR, Case Study from Slovakia",
+        "authors": "Richard Czikhardt, Juraj Papco, Matus Bakon, Pavel Liscak, Peter Ondrejka, Marian Zlocha",
+        "year": 2017,
+        "url": "https://doi.org/10.3390/geosciences7030087"
+    }
+}

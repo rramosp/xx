@@ -1,0 +1,60 @@
+{
+  "id": "qh002",
+  "difficulty": 4,
+  "original_question": "Was a simulation of the devastating Severn flood event better than very high-resolution satellite observations of the event?",
+  "original_answer": "The answer is Yes and No. As is very often the case in science and any good LLM should be able to answer like any educated human being would do. So, this is a question where the LLM would need to explain its answer well, because the answer is yes (and no). For the Tewkesbury flood of 2007 high res, accurate data was available to build a flood model at very high res that could be arguably the best analysis of the actual event, better than aerial photos, high-res satellite images etc. However, combining all available EO data for the 2007 event showed that missing details in the model could be identified.",
+  "source_paper": {
+    "title": "The accuracy of sequential aerial photography and SAR data for observing urban flood dynamics, a case study of the UK summer 2007 floods",
+    "authors": "G.J.-P. Schumann, J.C. Neal, D.C. Mason, P.D. Bates",
+    "year": 2011,
+    "url": "https://doi.org/10.1016/j.rse.2011.04.039"
+  },
+  "steps": [
+    {
+      "sub_question": "What was the vertical accuracy in meters of the airborne LiDAR DEM used to build the hydraulic model for the Tewkesbury 2007 flood?",
+      "expected_answer": "0.1",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "LiDAR data (2m resolution, 0.1m height accuracy) of the un-flooded area."
+    },
+    {
+      "sub_question": "At what spatial resolution was the LISFLOOD-FP hydraulic model run to simulate the Tewkesbury 2007 flood, using the available airborne LiDAR DEM?",
+      "expected_answer": "2",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "The July event was then simulated at the 2 m resolution of the available airborne LiDAR DEM."
+    },
+    {
+      "sub_question": "What was the spatial resolution of the TerraSAR-X StripMap SAR image acquired during the Tewkesbury 2007 flood?",
+      "expected_answer": "3",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "On July 25, TerraSAR-X acquired a 3m-resolution StripMap image of the region."
+    },
+    {
+      "sub_question": "What was the RMSE of water levels derived from TerraSAR-X SAR data compared to the high-resolution hydraulic model simulation for the Tewkesbury 2007 flood?",
+      "expected_answer": "0.56",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "The best vertical accuracy was obtained for the high-resolution TerraSAR-X SAR data, with a 0.56 m RMSE evaluated against high resolution hydraulic model simulations."
+    },
+    {
+      "sub_question": "What percentage of flooded pixels in rural areas were correctly classified by TerraSAR-X SAR during the Tewkesbury 2007 flood?",
+      "expected_answer": "89",
+      "uncertainty": null,
+      "units": "%",
+      "paper_evidence": "The algorithm proved capable of detecting flooding in rural areas using TerraSAR-X with good accuracy, classifying 89% of flooded pixels correctly, with an associated false positive rate of 6%."
+    },
+    {
+      "sub_question": "What percentage of urban water pixels visible to TerraSAR-X were correctly detected during the Tewkesbury 2007 flood?",
+      "expected_answer": "75",
+      "uncertainty": null,
+      "units": "%",
+      "paper_evidence": "Of the urban water pixels visible to TerraSAR-X, 75% were correctly detected, with a false positive rate of 24%."
+    }
+  ],
+  "final_qa": {
+    "question": "For the 1-in-150-year Tewkesbury flood of July 2007, how did the accuracy of the 2 m resolution LISFLOOD-FP hydraulic model compare to 3 m TerraSAR-X SAR satellite observations, as measured by water level RMSE and flood extent detection rates?",
+    "answer": "The answer is nuanced. The 2 m LISFLOOD-FP model, built on high-accuracy LiDAR DEM data (0.1 m vertical accuracy), produced arguably the best representation of flood dynamics and served as the benchmark against which satellite observations were evaluated. TerraSAR-X SAR water levels had an RMSE of 0.56 m compared to the model. However, satellite observations were valuable complements: TerraSAR-X correctly classified 89% of rural flooding (6% false positive rate) and 75% of visible urban flooding (24% false positive rate), identifying spatial details that the model missed. The combination of model and EO data proved more informative than either alone -- the model provided the best temporal and spatial simulation of flood dynamics, while satellite imagery revealed missing details and validated the model in areas where traditional gauges were unavailable."
+  }
+}

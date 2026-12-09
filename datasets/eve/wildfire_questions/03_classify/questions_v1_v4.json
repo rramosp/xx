@@ -1,0 +1,1314 @@
+[
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Estimating post-fire changes in sediment yield and runoff requires chaining temporal burn severity detection, spatial terrain analysis, and complex hydrological modeling using multi-source data.",
+    "id": "q0007"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question primarily involves a temporal comparison between a specific event and a historical baseline, requiring multi-step aggregation of standard burnt area indices where the exact figures depend moderately on the chosen sensor and thresholding methodology.",
+    "id": "q0001"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "medium",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question requires retrieving specific legal dimensions for fire breaks, sensor resolution specifications, and documented event dates directly from published literature regarding a specific test site.",
+    "id": "q0009"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands chaining spatial and temporal tracking of atmospheric plumes using a combination of satellite observations (CO, AOD), ground-based lidar, and complex atmospheric backward trajectory modelling, resulting in highly methodology-dependent answers.",
+    "id": "q0003"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining temporal disturbance mapping, spatial topographic analysis, and cross-dataset integration with meteorological data to run a domain-specific soil erosion model, making it a highly complex and methodology-dependent integrated analysis.",
+    "id": "q0008"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires a complex workflow integrating temporal baselining, spatial anomaly delineation, and multi-sensor fusion (passive AOD/CO and active CALIOP lidar profiles), demanding specialist atmospheric science expertise to execute and interpret.",
+    "id": "q0005"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The workflow centers on a temporal change detection task (calculating pre- and post-fire difference in NBR) to quantify the burned area, requiring specific image selection that moderately influences the exact hectare output.",
+    "id": "q0002"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining a spatial burn severity classification (RBR thresholding) with a multitemporal vegetation recovery assessment (fCover/LAI trajectories), demanding domain knowledge in fire ecology to parameterise and interpret.",
+    "id": "q0006"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question requires extracting specific metadata parameters (end date, spatial resolution, and a snow-masking threshold) directly from the documentation of a specific global Fire Weather Index reanalysis dataset.",
+    "id": "q0014"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The primary workflow evaluates the detection effectiveness of two different satellite products (Landsat optical vs. MODIS thermal) for mapping peatland fires, requiring cross-dataset comparison and specialist domain expertise in fire remote sensing.",
+    "id": "q0013"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The refined question specifically requires extracting predefined domain categories and exact percentages from a published scientific study on climate-fire teleconnections, making it a literature lookup whose independent computational verification from raw satellite archives would be highly complex.",
+    "id": "q0004"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow combining optical burn severity calculations, multi-year InSAR time-series processing for deformation trends, and a spatial correlation analysis with hydrological features, requiring highly specialised algorithms and methodology-dependent geohazard modelling.",
+    "id": "q0011"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question asks for specific dates, area statistics, and study-defined thresholds (e.g., dNBR and FCOVER values) which must be extracted directly from a specific publication, classifying it as a lookup task, though independently verifying these exact figures from public archives would be extremely difficult due to the reliance on high-density point cloud data and specific study methodologies.",
+    "id": "q0010"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands comparing top-down satellite-derived emission estimates against a standard bottom-up emission inventory, which requires highly specialized atmospheric chemistry modeling that is difficult to reproduce and sensitive to methodological choices.",
+    "id": "q0012"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question explicitly requires combining multi-temporal satellite imagery, topography, and meteorological data into an empirical soil erosion model (RUSLE) to evaluate complex temporal trajectories, necessitating specialist geomorphological knowledge and highly methodology-dependent parameterizations.",
+    "id": "q0017"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Assessing post-fire ecosystem service degradation requires an integrated workflow combining temporal change detection (burn severity and vegetation health), spatial analysis (proximity buffering and land cover intersections), and specialized ecological valuation models.",
+    "id": "q0016"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires extracting multi-decadal temporal recovery trajectories from spectral transformations and combining them with climate indices, burn severity maps, and topography in a spatial regression model, demanding deep domain expertise and complex multi-source processing.",
+    "id": "q0020"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The core analytical workflow relies on a temporal comparison (pre- and post-fire dNBR) combined with GIS intersections, requiring careful selection of imagery dates and burn severity thresholds.",
+    "id": "q0018"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands the integration of spatial, multi-sensor (optical, LiDAR, DEM), and meteorological data to generate a multi-criteria risk map, which requires specialist forestry knowledge and involves highly subjective weighting methodologies that make independent reproduction very difficult.",
+    "id": "q0015"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining spatial analysis (calculating regional burned area extents) with multi-source data integration (intersecting burned masks with meteorological indices like FFMC) to characterize fire conditions, requiring specific domain knowledge in fire science.",
+    "id": "q0023"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow chains together temporal change detection (pre- and post-fire burned area mapping), spatial intersection with categorical datasets (land cover), and specialized biogeochemical attribution (trace element enrichment in topsoil), requiring synthesis of multi-modal data and domain-specific literature.",
+    "id": "q0024"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The refined question requires extracting specific methodological parameters, spatial resolutions, and metadata (such as scene counts and temporal intervals) directly from published literature, which involves no new geospatial computation.",
+    "id": "q0021"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The workflow combines temporal change detection (dNBR), spatial cross-correlation with thermal imagery (LST derivation), and multi-year time-series tracking, leading to highly methodology-dependent results that are difficult to replicate exactly.",
+    "id": "q0019"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question demands calculating specific area extents by applying thresholds to burn severity indices and intersecting them with land cover masks for a single time window, which is a standard geospatial computation heavily dependent on chosen thresholds and land cover products.",
+    "id": "q0026"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question and sub-steps seek specific methodological parameters (CCT count thresholds), metadata, and dates directly from published literature regarding a historical 1991 fire event, functioning as a literature lookup rather than a geospatial computation.",
+    "id": "q0028"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The primary workflow evaluates vegetation change over time (burn severity and subsequent recovery) using dNBR time-series, although it involves spatial stratification by land cover type.",
+    "id": "q0027"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question requires retrieving specific methodological parameters, dataset compilation details, and event dates directly from a published study on ecosystem functional attributes rather than performing new geospatial computations.",
+    "id": "q0022"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining fire hotspot mapping with multi-spectral atmospheric composition retrievals and comparing these integrated satellite observations against atmospheric transport model outputs, making it a highly complex, domain-specific integrated analysis with a nuanced qualitative answer.",
+    "id": "q0030"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires synthesizing topographic data, land cover classifications, and multi-year temporal fire histories to extract composite vulnerability metrics and agronomic constraints, demanding specialized knowledge in land use dynamics and fire ecology.",
+    "id": "q0025"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The core analytical workflow involves mapping and comparing burned areas across different time periods (mid-summer event versus full season), which is methodology-dependent and requires proprietary high-resolution data to reproduce the exact reference values.",
+    "id": "q0029"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The primary workflow requires mapping and characterising the spatial distribution of burned areas and active fires across a region, though interpreting how these reflect overall \"fire risk\" introduces significant methodological ambiguity.",
+    "id": "q0033"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The refined question consists entirely of retrieving factual metadata, historical event dates, and sensor specifications, requiring no geospatial computation.",
+    "id": "q0036"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow intrinsically chains together spatial DEM analysis, multi-spectral burn severity mapping, and meteorological time-series extraction to address a complex geomorphological and hydrological problem.",
+    "id": "q0037"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining temporal burn severity mapping, spatial topographic analysis, and multi-source precipitation data to model landslide susceptibility, demanding specialized geomorphological expertise and highly methodology-dependent modelling.",
+    "id": "q0034"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining together a temporal climatological baseline computation, spatio-temporal data extraction at specific fire ignition dates, and statistical correlation between different datasets (LST and burned area) to derive risk probabilities.",
+    "id": "q0032"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow that chains together multi-source spatial modeling (combining DEMs, precipitation, soil data, and satellite-derived vegetation indices for the USLE framework) with a pre- and post-fire temporal comparison.",
+    "id": "q0031"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question necessitates a complex chaining of multi-source data fusion (burn severity, precipitation, topography, soils) into an empirical soil erosion model (RUSLE) followed by a spatial and temporal analysis of the resulting erosion rates, requiring specialist domain expertise and yielding highly methodology-dependent results.",
+    "id": "q0042"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires validating satellite-derived Live Fuel Moisture Content (LFMC) models against ground-truth data to identify systematic biases, demanding specialist knowledge in radiative transfer modeling and fire ecology, as well as access to specific field validation datasets.",
+    "id": "q0035"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires integrating multispectral burn scar classifications with DEM-derived topographic metrics to perform a hazard assessment, bridging remote sensing with geomorphology and hydrology.",
+    "id": "q0041"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question focuses on comparing specific albedo metrics between two distinct time periods (immediately post-fire and one year later) over derived burn severity masks, requiring a multi-step standard remote sensing workflow where results depend on severity thresholds and albedo calculation methods.",
+    "id": "q0045"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "Despite the prompt's mention of vegetation moisture, the core operation required is a standard geospatial computation to extract and compare burned forest areas across two specific regions using land cover and fire perimeter datasets.",
+    "id": "q0038"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The core workflow requires comparing land cover before and after historical fire events to quantify forest loss over time, a challenging process with older Landsat imagery that produces highly methodology-dependent results.",
+    "id": "q0043"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining a temporal land cover change analysis (using non-standard, digitized historical maps) with a spatial overlay of localized forest fire risk models, making it a complex integrated analysis that is difficult to independently reproduce.",
+    "id": "q0044"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core operation is tracking vegetation recovery over time, but the need for specialised regional vegetation trait datasets (seeder vs. resprouter) and specific ecological resilience indices makes verification difficult and requires advanced fire ecology expertise.",
+    "id": "q0046"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question demands extracting specific event counts, exact area measurements, and image acquisition dates directly from a published study's results and metadata rather than performing new geospatial computations.",
+    "id": "q0049"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "Verifying the spatial extents of the burned areas and peak elevation requires computing derived quantities (e.g., extracting fire scars via dNBR and maximum values from a DEM), which involves standard remote sensing steps but is sensitive to methodological choices like thresholding.",
+    "id": "q0040"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow centers on evaluating long-term temporal recovery trajectories post-wildfire, requiring specialized ecological knowledge to interpret spectral recovery, and yields highly methodology-dependent results based on the exact definitions of \"completely recovered\" and specific trend analysis parameters.",
+    "id": "q0052"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question primarily requires calculating total area and land cover class proportions for a specific administrative subregion using a single discrete land cover dataset (Corine 2018), which is a standard and straightforward geospatial computation.",
+    "id": "q0048"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question primarily demands retrieving specific algorithm threshold parameters and exact reported measurements for a historical fire event directly from published literature or operational specifications regarding a regional MSG-SEVIRI monitoring system.",
+    "id": "q0039"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Assessing scenario-based wildfire carbon emissions requires integrating topographic models, canopy structure metrics, and specialized fire behaviour and biomass proxies, making it a highly complex multidimensional analysis.",
+    "id": "q0047"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires combining spatial (slope, catchments, land use) and temporal (post-fire burn extent and vegetation loss) analyses across multiple datasets to evaluate hydrological vulnerability, necessitating domain expertise in post-fire geomorphology.",
+    "id": "q0053"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question explicitly asks for defined thresholds, methodological parameters, and specific summary findings from a published study on wildfire severity, requiring literature retrieval rather than geospatial computation.",
+    "id": "q0051"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands the spatial mapping and area calculation of specific forest fuel types, requiring a highly specialised workflow combining airborne LiDAR metrics and multispectral data in an SVM model that would be difficult to perfectly reproduce.",
+    "id": "q0055"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a multicriteria decision analysis that chains together temporal change detection (burn severity), spatial terrain analysis, and land cover data, requiring specialised ecological knowledge to calibrate the model weights.",
+    "id": "q0056"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The refined question entirely asks for specific factual details, observation years, and reported statistics from published literature rather than demanding a new geospatial analysis.",
+    "id": "q0050"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires fusing topographic derivatives from a DEM with forest structural characteristics from optical imagery through a multi-criteria decision analysis, a complex workflow highly dependent on specific methodological weights and specialist forestry knowledge.",
+    "id": "q0061"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question requires retrieving specific dates, classification thresholds, and area statistics directly from a published study utilizing OBIA on SPOT-4 imagery, classifying it as a literature lookup, although independently reproducing the OBIA workflow to verify the results would be highly complex and require specialized software.",
+    "id": "q0058"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex workflow integrating temporal optical time-series, spatial DEMs, and multi-source land data to compute a specialized wildfire danger index, which relies heavily on specific methodological choices and domain expertise in fire risk modelling.",
+    "id": "q0057"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining together spatial mapping (burn footprints, ignition coordinates) and temporal tracking (progression patterns, duration) while fusing optical and active fire thermal datasets, demanding specialist expertise in wildfire remote sensing.",
+    "id": "q0060"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires a highly complex workflow that integrates temporal change analysis (fire recovery tracking) with multi-source data correlation (SAR backscatter versus meteorological drought/canopy moisture), relying heavily on specialized SAR processing and methodology-dependent sensitivity definitions.",
+    "id": "q0059"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question demands chaining fundamentally different analytical workflows—combining topographic (slope from DEM), spatial (forest land cover), and temporal (historical burned area) datasets—into a composite regional assessment, with results depending moderately on the specific resolutions and products chosen.",
+    "id": "q0054"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The analysis tightly couples spatial tracking of active fire clusters with temporal TROPOMI atmospheric trace gas retrievals to map transboundary plumes and correlate spatial shifts with emission peaks, requiring specialised atmospheric processing.",
+    "id": "q0063"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Fusing burned area products with lightning records and population data to attribute ignition sources requires complex spatio-temporal matching and domain-specific modeling, with results heavily dependent on the chosen thresholds.",
+    "id": "q0067"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining temporal change detection (burn area delineation) with topographic spatial analysis (DEM slope extraction) to assess a composite post-fire erosion risk.",
+    "id": "q0064"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow involves chaining multi-decadal temporal analysis for fire recurrence mapping, spatial calculation of burn severity, and temporal tracking of vegetation recovery to identify a composite ecological relationship.",
+    "id": "q0066"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The refined question requires retrieving specific dates, documented area sizes, and methodological parameters (thresholds and minimum mapping units) directly from literature or metadata, constituting a straightforward lookup task.",
+    "id": "q0068"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "medium",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question primarily demands extracting specific methodology details (dates, thresholds) and findings (burned area, structure diversity) directly from a published study concerning the 2017 Yeste fire.",
+    "id": "q0069"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires integrating satellite-derived burned area with gridded meteorological fire weather indices across a spatial border buffer to evaluate relationships and justify cross-border calibration, necessitating specialist fire science knowledge.",
+    "id": "q0070"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question primarily requires retrieving specific event dates, image acquisition metadata, and a reported burned area, which involves literature or catalog lookups rather than active geospatial computation.",
+    "id": "q0075"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question necessitates chaining multi-temporal burn mapping, cross-dataset intersection with land cover records to evaluate post-fire transitions, and municipal-level spatial statistics (convergence), requiring domain-specific modeling choices that introduce significant ambiguity.",
+    "id": "q0062"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining burned area mapping, topographic slope analysis, and meteorological data extraction during specific temporal events, which heavily depends on the spatial resolution of the chosen weather and satellite datasets.",
+    "id": "q0071"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The primary workflow is a temporal comparison of pre- and post-fire evapotranspiration, which requires running complex, specialised energy balance models (eeMETRIC and SSEBop) over specific reference plots that make independent replication highly methodology-dependent.",
+    "id": "q0077"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands tracking post-fire vegetation index time series to classify land cover transitions, a complex temporal change detection task that heavily relies on specific ecological knowledge and subjective methodological choices.",
+    "id": "q0078"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow centres on validating coarse-resolution geostationary active fire products against high-resolution burned area datasets, requiring complex spatiotemporal matching and specialised knowledge of fire detection algorithms.",
+    "id": "q0074"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining spatial burn scar delineation, topographic analysis, and temporal precipitation modeling to identify landslide thresholds, demanding advanced geomorphological expertise and complex, highly methodology-dependent calibration.",
+    "id": "q0080"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question asks for specific classification accuracy results reported in a published study, constituting a literature lookup, though independently verifying these results from satellite imagery would require complex fire behavior modeling and unavailable field data.",
+    "id": "q0072"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires analyzing spatial relationships between historical wildfire occurrences, topography, and vegetation indices to determine susceptibility thresholds, demanding specialized modeling that is highly sensitive to methodological choices.",
+    "id": "q0079"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question specifically asks for exact acquisition dates used and the reported affected areas for specific events, which requires retrieving known values and metadata directly from published literature or a specific mapping product rather than performing new geospatial computations.",
+    "id": "q0073"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This analysis requires integrating spatial (fire perimeters), temporal (spring baselines and pre-fire windows), and multi-source data (SMAP and Landsat) to establish characteristic environmental thresholds for wildfires.",
+    "id": "q0082"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining spatial analysis (fire and dust locations), temporal analysis (identifying specific days and peak months), and multi-source data integration (satellite detections, aerosol models, and atmospheric trajectories), demanding highly specialized atmospheric modeling expertise.",
+    "id": "q0081"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining 2D spatial plume tracking (via AOD) with vertical lidar profile analysis to classify aerosol layers and extract highly specific optical properties, representing a complex multi-sensor integration.",
+    "id": "q0065"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This workflow chains temporal change detection (to delineate a burn scar) with multi-source spatial extractions (climate, topography, canopy structure) and requires specialist fire ecology knowledge to synthesize these baseline conditions for natural regeneration.",
+    "id": "q0084"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The core analytical workflow requires validating satellite-derived fire metrics (ignition locations and start dates) against ground-reported databases, involving complex algorithms, proprietary ground data, and specialist fire remote sensing expertise.",
+    "id": "q0085"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow intrinsically chains multi-temporal change detection for burn mapping with spatial DEM extraction, cross-dataset land-cover intersections, and domain-specific modeling of vegetation versus soil burn severity.",
+    "id": "q0083"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "This requires chaining two distinct analytical workflows—temporal change detection (burn scar delineation) and spatial classification (pre-fire land cover mapping)—to calculate historical cross-tabulated area statistics, which are highly sensitive to methodological choices and difficult to verify exactly without historical 1994 forestry ground-truth data.",
+    "id": "q0087"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining spatial burn severity mapping using optical indices with temporal change detection of trace gases using atmospheric sensors to evaluate their relationship.",
+    "id": "q0090"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Reconstructing the multi-faceted characteristics of a wildfire event requires integrating spatial burn mapping, temporal progression from active fire data, atmospheric plume tracking, and topographic analysis, which relies on subjective methodological definitions.",
+    "id": "q0086"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question primarily requires retrieving explicit image metadata values (cloud cover, zenith angle) and basic terrain statistics (min/max elevation) for a defined study area, involving no significant geospatial computation.",
+    "id": "q0092"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands chaining spatial modelling of soil erosion, mapping of infrastructure (reservoirs), and temporal fire frequency analysis into a complex composite risk index, requiring specialised hydrological and geomorphological expertise to define the methodology.",
+    "id": "q0096"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core analytical workflow requires validating and comparing coarse-resolution global burned area products against a high-resolution reference dataset derived from multi-sensor imagery, which is a complex, large-scale cross-dataset evaluation involving specialised fire mapping knowledge.",
+    "id": "q0089"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The refined question consists entirely of retrieving specific historical statistics, reported areas, event durations, and image acquisition dates from an existing benchmark dataset and Copernicus reports, requiring no new geospatial computation.",
+    "id": "q0094"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The workflow intrinsically chains temporal change detection (pre- and post-fire burn severity mapping) with spatial cross-tabulation of multi-temporal land cover classifications, making it highly dependent on methodological choices.",
+    "id": "q0095"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The original question explicitly requires chaining a spatial correlation (topographic conditions vs. burn severity) with a temporal trend analysis (post-fire NDVI recovery), though reproducing the exact extracted metrics from the sub-steps requires multi-step processing whose exact results are highly sensitive to the perimeter delineation methodology.",
+    "id": "q0076"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The question focuses on evaluating and comparing the outputs of optical and SAR methodologies for mapping burned area, but the exact area calculations are highly dependent on unstated image dates, preprocessing steps, and exact threshold implementations.",
+    "id": "q0088"
+  },
+  {
+    "category": "spatial_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "Determining the extent of a wildfire and its distribution across different land cover types requires a spatial overlay analysis, which relies on multi-step processing and is moderately sensitive to the chosen burned-area thresholds and land cover classification scheme.",
+    "id": "q0097"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question demands a multi-dimensional workflow that chains temporal change detection (pre- and post-fire dNBR) with spatial analysis (intersection and proximity calculations) using multi-source data (satellite imagery and cultural heritage vector databases).",
+    "id": "q0091"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The core analysis compares a historical baseline to future climate projections to detect changes in extreme fire weather indices, which requires complex FWI modelling, multi-model ensemble processing, and specialized climate science knowledge, resulting in high methodological dependency.",
+    "id": "q0100"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The workflow requires a temporal comparison of pre- and post-fire imagery to calculate a difference index (dNBR), with the final burned area highly dependent on the chosen severity thresholds.",
+    "id": "q0098"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question necessitates combining temporal change detection (comparing two multi-year periods) with spatial analysis (filtering fire sizes >500 ha) and cross-dataset operations (intersecting burn perimeters with land cover maps), using multi-step standard remote sensing techniques that will yield area estimates dependent on index thresholds.",
+    "id": "q0099"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "This question requires chaining a climatological baseline precipitation analysis with pre- and post-fire optical burned area delineations across multiple distinct events.",
+    "id": "q0108"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires combining diurnal (temporal) comparisons, spatial latitudinal distribution analysis, and quantitative trace gas retrievals from hyperspectral satellite data, necessitating specialized atmospheric science expertise.",
+    "id": "q0106"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question requires an integrated workflow that chains together temporal change detection (burned area mapping) with spatial analysis across multiple distinct datasets (topography, meteorology, and specific local vegetation classifications) to characterize the fire event.",
+    "id": "q0093"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires synthesizing optical remote sensing for burn mapping, topographic data for slope analysis, spatial distance calculations, and meteorological datasets to characterize the multi-dimensional drivers and geography of a specific fire event.",
+    "id": "q0105"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "Although the question describes a complex geospatial workflow involving thermal anomalies and soil maps, it ultimately asks for specific parameter thresholds and the name of a composite index (Peat Fire Index) established in published literature, making the core operation a literature lookup.",
+    "id": "q0102"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question primarily requires retrieving dataset metadata (spatial resolutions), performing a basic date count, and extracting documented regional fire regime characteristics from published literature, without any geospatial computation.",
+    "id": "q0107"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires combining multi-source data (optical burn indices, SAR/terrain local incidence angles, and land cover maps) to characterise wildfires, leading to methodologically sensitive results that demand specialised radar and fire remote sensing expertise to reproduce.",
+    "id": "q0109"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The core workflow requires validating multiple derived spectral index outputs against reference fire perimeters (cross-dataset comparison), demanding computationally intensive time-series processing where the \"best\" index is highly sensitive to the specific change detection algorithm and parameters used.",
+    "id": "q0104"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Calculating enhancement ratios requires chaining the spatial isolation of active fire plumes with the multi-product statistical correlation of different trace gas columns (NH3, HCOOH, CO), demanding deep atmospheric chemistry expertise and complex background subtraction methodologies.",
+    "id": "q0112"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The primary workflow is comparing burned area estimates derived from two distinct satellite products (MCD64A1 and FireCCI51), but reproducing the exact figures is difficult and moderately ambiguous without the specific region boundaries and cropland masks used in the original study.",
+    "id": "q0101"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow involves chaining multi-decadal temporal trend analysis, anomaly detection, and cross-dataset correlation (meteorological variables versus satellite-derived burned area) to understand complex fire-climate interactions.",
+    "id": "q0110"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Extracting multi-decadal fire regimes and defining individual fire events requires complex spatiotemporal tracking of burn scars, making the object size distributions highly sensitive to methodological thresholds and requiring specialist domain knowledge.",
+    "id": "q0103"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The primary workflow involves comparing aggregated burned areas between two historical periods, but verifying the exact percentage change requires access to specific pre-satellite regional fire perimeter databases that are difficult to reproduce using standard public archives.",
+    "id": "q0113"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "ambiguous",
+    "domain": "general_rs",
+    "justification": "The workflow demands an integrated approach combining temporal anomaly detection (comparing 2017 to a historical baseline) across multiple datasets (LST, vegetation index) and a spatial intersection with burned area perimeters, with the final result being highly sensitive to the arbitrary thresholds chosen to define 'extreme' and 'significant'.",
+    "id": "q0111"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a highly complex synthesis of multi-sensor satellite data (MODIS for AOT, CALIOP for vertical profiles, trace gas retrievals) and atmospheric chemistry to correlate spatial trace gas anomalies with aerosol-induced photolysis changes.",
+    "id": "q0116"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow genuinely requires chaining spatial analysis (burned vs. adjacent unburned matching), multi-source data integration (burned area perimeters, land cover maps, spectral indices), and temporal targeting (pre-fire windows), relying on domain-specific fire ecology concepts that make exact replication sensitive to methodological choices.",
+    "id": "q0114"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question explicitly asks for specific study methodology parameters (e.g., maximum slope threshold for plot selection) and field-calibrated results (carbon density, mortality), requiring a literature lookup from a specific published paper rather than geospatial computation.",
+    "id": "q0115"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The refined question requires retrieving officially reported fire statistics, literature-derived fire size distributions, and standard satellite sensor specifications, without necessitating any geospatial computation.",
+    "id": "q0122"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining temporal land cover change mapping with spatial point-in-polygon analysis of fire ignitions, relying on specific regional datasets and ecological definitions that make independent reproduction difficult.",
+    "id": "q0123"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires a complex multi-step workflow involving spatio-temporal clustering of active fire detections to determine event durations, followed by spatial intersection with land cover products to compare regional fire regimes.",
+    "id": "q0118"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining together multi-sensor cross-dataset comparisons (CALIOP vertical profiles, OMI AOD, ozone), temporal tracking across continents, and complex atmospheric profiling, demanding deep domain expertise to execute.",
+    "id": "q0119"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "hard",
+    "ambiguity": "sharp",
+    "domain": "specialist",
+    "justification": "The question asks for a specific finding from published literature regarding atmospheric model sensitivity (\"which parameterization has been demonstrated...\"), requiring no new geospatial computation but rather a literature search and highly specialized domain knowledge.",
+    "id": "q0117"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The primary workflow involves calculating temporal anomalies (percentage decreases) during a specific event compared to a baseline, which requires specialized atmospheric radiation data and complex, methodology-dependent definitions of clear-sky conditions.",
+    "id": "q0120"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining multi-sensor workflows, including spatial burn scar delineation from multispectral imagery, land cover intersection, and high-temporal-resolution active fire tracking to determine sub-daily fire expansion rates.",
+    "id": "q0127"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "medium",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The question explicitly asks to retrieve specific numbers (burned forest extent and a classification threshold) reported in a specific study, categorising it as a literature lookup.",
+    "id": "q0128"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining spatial analysis of WUI and landscape fragmentation with the temporal modeling of fire recurrence intervals and the spatial extraction of burn scars, demanding specialist fire ecology expertise.",
+    "id": "q0124"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "easy",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "Calculating the total burnt area for a specific year and region involves straightforward aggregation of a standard burned area product, though the exact figure may vary slightly depending on the dataset used.",
+    "id": "q0132"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires combining land surface change detection (burned area) with atmospheric time-series (AOD) and vertical profile analysis (CALIOP lidar), demanding specialist knowledge across distinct remote sensing disciplines.",
+    "id": "q0130"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires an integrated workflow chaining long-term temporal burned area mapping, spatial filtering of individual fire perimeters, and multi-source intersection with historical land cover datasets across a large region.",
+    "id": "q0125"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining spatial identification of aerosol plumes with temporal anomaly calculations across multiple atmospheric and radiative variables using specialised reanalysis or meteorological datasets.",
+    "id": "q0133"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This workflow integrates optical burn severity mapping with complex atmospheric composition retrievals (trace gas mixing ratios and total columns), requiring specialist knowledge of atmospheric soundings and specific retrieval algorithms that are challenging to reproduce exactly.",
+    "id": "q0131"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining land cover filtering, multi-sensor fire mapping (active fires and burned area), and statistical correlation with meteorological reanalysis to calculate fuel moisture indices.",
+    "id": "q0134"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The core analytical workflow is temporal change detection (calculating pre- and post-fire dNBR) combined with historical temporal comparisons, requiring multi-step processing and careful thresholding that introduces moderate ambiguity in the final area estimate.",
+    "id": "q0129"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining a temporal search for peak aerosol events with multi-source dataset integration (AOD and shortwave radiation fluxes) to calculate complex atmospheric forcing metrics.",
+    "id": "q0135"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands a complex combination of calculating total trace gas burdens, spatially correlating disparate atmospheric datasets (CO and AOD), and analysing vertical lidar profiles, requiring highly specialised methodology and domain expertise.",
+    "id": "q0137"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires integrating a temporal anomaly calculation from passive 2D satellite imagery (MODIS AOD) with vertical profiling from active sensors (lidar) to characterize both the horizontal extent and 3D structure of an aerosol event.",
+    "id": "q0126"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow involves a complex chain of spatial-temporal clustering of thermal anomalies, cross-dataset masking with land cover, and calculating kinematic properties like rate of spread, requiring specialized fire remote sensing algorithms whose specific parameterizations heavily influence the final metrics.",
+    "id": "q0141"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This workflow requires chaining together spatial operations (extracting fire perimeters), temporal analyses (calculating pre-fire trends and baseline anomalies), and integrating multiple distinct hydro-meteorological and remote sensing datasets (soil moisture, LST, burned area).",
+    "id": "q0140"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This task requires chaining burn area mapping, forest classification, and biomass estimation, demanding specialist forestry knowledge to calculate dry wood biomass loss, and will yield highly variable results depending on the chosen models and datasets.",
+    "id": "q0138"
+  },
+  {
+    "category": "single_computation",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "While the original prompt suggests a complex temporal correlation, the refined actionable question focuses on extracting specific derived quantities (burnt area via spectral differencing, peak temperature, and heatwave duration) for a single localized event, which represents independent single computations.",
+    "id": "q0121"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The analysis requires integrating active fire counts, atmospheric aerosol and gas retrievals, and wind vector data across temporal baselines to evaluate complex pollution dynamics.",
+    "id": "q0142"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining multi-sensor fire detection, burn scar delineation from optical imagery, and spatial intersection with high-resolution DEMs to extract specific geomorphological parameters, demanding specialized geological knowledge and careful methodological design.",
+    "id": "q0143"
+  },
+  {
+    "category": "lookup",
+    "reproducibility": "easy",
+    "ambiguity": "sharp",
+    "domain": "general_rs",
+    "justification": "The refined question requires retrieving specific areal classification thresholds, reported burned area percentages, and meteorological grid metadata directly from a published study or dataset documentation, which constitutes a literature and metadata lookup.",
+    "id": "q0145"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question demands the synthesis of spatial burned area mapping, temporal fire event tracking, AOD measurements, and cross-dataset analysis of MISR plume heights relative to planetary boundary layer depth, representing a complex integrated workflow.",
+    "id": "q0144"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This complex analysis chains together spatiotemporal fire occurrence calculations, cross-dataset validation against local national records (which may not be easily accessible), and statistical correlation with meteorological variables to identify driving environmental conditions.",
+    "id": "q0139"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question requires combining multiple distinct datasets—land cover masks, burned area time series, topographic boundaries, and atmospheric PM10 measurements—to generate a comprehensive multi-parameter assessment over a 16-year period.",
+    "id": "q0136"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The core analysis relies on temporal change detection (pre- versus post-season differencing of spectral indices) combined with a spatial mask, which requires standard multi-step processing and whose exact area results will depend moderately on chosen severity thresholds.",
+    "id": "q0152"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question explicitly requires comparing and validating satellite-derived fire products against ground-based authoritative records to quantify discrepancies in area and event counts.",
+    "id": "q0149"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "This question requires combining digital elevation models, thermal satellite imagery, and active fire or burned area products to characterize complex mountain meteorology (thermal belts) and their relationship to fire events.",
+    "id": "q0147"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "Identifying the meteorological drivers of fire danger and assessing the temporal lead time of forecasts requires integrating historical weather forecast archives, multiple meteorological variables, and fire occurrence records.",
+    "id": "q0150"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining spatial analysis (delineating climate regions) with temporal analysis (statistical structural breakpoint detection) and dataset-specific thresholding using specialized historical fire records.",
+    "id": "q0146"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This question requires a highly complex workflow integrating spatial land cover maps, temporal thermal hotspot tracking, and atmospheric trace gas column calculations to derive combustion efficiency and infer fire behaviour, demanding specialist expertise in fire science and atmospheric chemistry.",
+    "id": "q0148"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining temporal change detection, spatial topographic analysis, and multi-dataset intersection (burned area, DEM, vegetation maps) over a 50-year period, demanding specialised fire ecology indices and historical datasets.",
+    "id": "q0153"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The question requires chaining spatial plume tracking, temporal lag calculations, and the integration of diverse datasets (thermal anomalies/FRP and atmospheric composition), demanding specialised knowledge of atmospheric aerosols and trajectory modelling.",
+    "id": "q0155"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The core operation involves calculating long-term trends and structural breakpoints in fire weather indices over decades, which requires specialized meteorological knowledge and complex time-series algorithms that can yield varying results depending on the statistical methods used.",
+    "id": "q0154"
+  },
+  {
+    "category": "temporal_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core workflow requires a temporal analysis of NDVI time-series to quantify post-fire vegetation recovery durations, which are then compared across different regions and land cover types.",
+    "id": "q0156"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This question demands the integration of spatial topographic constraints, multi-source temporal datasets (precipitation, soil moisture), and optical burn severity mapping to perform a complex geotechnical and hydrological assessment of post-fire debris flow triggers, requiring specialist domain knowledge and methodology-dependent modeling.",
+    "id": "q0161"
+  },
+  {
+    "category": "cross_dataset",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The core analytical workflow involves comparing and quantifying the discrepancy between spaceborne lidar observations and atmospheric reanalysis models, requiring specialist knowledge in atmospheric aerosols and 3D spatio-temporal collocation.",
+    "id": "q0157"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires combining atmospheric trace gas and aerosol retrievals with meteorological reanalysis and complex trajectory modelling to attribute pollution events to specific sources, demanding advanced domain expertise and highly specific methodology.",
+    "id": "q0151"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "moderate",
+    "domain": "specialist",
+    "justification": "The workflow requires chaining optical burn severity mapping, temporal active fire anomaly tracking, and spatial intersections with demographic grids to derive composite baseline fire regime metrics and human attribution.",
+    "id": "q0160"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "medium",
+    "ambiguity": "moderate",
+    "domain": "general_rs",
+    "justification": "The question demands a complex, multi-step workflow chaining temporal analysis (pre/post fire comparisons and 6-year recovery trends), spatial delineation (burn severity mapping), and cross-dataset integration (combining optical time-series with DEM-derived aspect).",
+    "id": "q0163"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires synthesizing multi-sensor 2D (POLDER) and 3D (CALIOP) satellite aerosol retrievals with ground-based PM10 records over a specific spatio-temporal window to characterize an extreme atmospheric event, though the exact figures strongly suggest it is drawn from a specific published study.",
+    "id": "q0158"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The question requires chaining together pre-fire land cover data, initial fire severity calculations, and post-fire time-series clustering to evaluate vegetation recovery dynamics, demanding specialized ecological knowledge and complex, multi-step methodology.",
+    "id": "q0159"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "This question requires a complex fusion of long-term thermal time series, time-of-observation metadata, and spatial land cover data to model the physical impacts of orbital drift, demanding highly specialised sensor knowledge and involving significant methodological choices that make exact replication difficult.",
+    "id": "q0164"
+  },
+  {
+    "category": "integrated_analysis",
+    "reproducibility": "hard",
+    "ambiguity": "ambiguous",
+    "domain": "specialist",
+    "justification": "The workflow requires integrating multi-source data (Sentinel-2 multispectral indices, LiDAR 3D point cloud metrics, DEM, and fire perimeters) to model and assess vegetation structural recovery.",
+    "id": "q0162"
+  }
+]

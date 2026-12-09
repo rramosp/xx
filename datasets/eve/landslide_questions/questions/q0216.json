@@ -1,0 +1,10 @@
+{
+    "question": "By first partitioning the landscape into hydro-morphological topographic units based on terrain gradients derived from a 10m digital elevation model, and then applying change detection techniques on multi-temporal optical imagery from pre-1992 up to 2008, what is the total count of newly triggered slide-type slope failures within the 277 km² area of the Flemish Ardennes, Belgium, and how does this compare to the number of historical slope failures mapped prior to 1992?",
+    "remarks": "Topic: landslide management\nRegion: Flemish Ardennes, Belgium (pre-1992 to 2008)\nDatasets hint: A high-resolution (e.g., 10m) digital elevation model (DEM) to compute slope gradients and delineate hydro-morphological topographic units, alongside historical multi-temporal optical satellite imagery covering the period before 1992 up to 2008 to detect temporal land surface disruptions associated with new slope failures.\nVerification: The paper's findings state that within the 277 km² study area of the Flemish Ardennes, the regional inventory contains 192 total slide-type landslides. This is explicitly broken down into 158 slope failures that occurred before 1992 (used as a calibration set) and 34 slope failures that occurred after 1992 (used as a validation set).\nCitation: M. Van Den Eeckhaut, P. Reichenbach, F. Guzzetti, M. Rossi, J. Poesen (2009). Combined landslide inventory and susceptibility assessment based on different mapping units: an example from the Flemish Ardennes, Belgium. https://doi.org/10.5194/nhess-9-507-2009",
+    "source_paper": {
+        "title": "Combined landslide inventory and susceptibility assessment based on different mapping units: an example from the Flemish Ardennes, Belgium",
+        "authors": "M. Van Den Eeckhaut, P. Reichenbach, F. Guzzetti, M. Rossi, J. Poesen",
+        "year": 2009,
+        "url": "https://doi.org/10.5194/nhess-9-507-2009"
+    }
+}

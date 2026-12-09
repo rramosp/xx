@@ -1,0 +1,11 @@
+# Requirements for local LLM inference (EVE-Instruct / Mistral)
+# Install with: pip install -r requirements-inference.txt
+
+torch>=2.5.0
+transformers>=4.52.0
+mistral-common>=1.6.2
+accelerate
+safetensors
+
+# For production serving (optional):
+# vllm>=0.9.1

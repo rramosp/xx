@@ -1,0 +1,10 @@
+{
+    "question": "By calculating the difference in satellite radar backscatter and coherence spanning the November 26, 2022 event, and constraining the analysis using local topographic data, what is the spatial extent of the triggered landslide and subsequent mud accumulation along the northern flank of Mt. Epomeo (Ischia Island, Italy), and what is the total area of built infrastructure in the Casamicciola Terme municipality that intersects with this disturbed zone?",
+    "remarks": "Topic: landslide impact\nRegion: Ischia Island (specifically the northern flank of Mt. Epomeo and Casamicciola Terme), Southern Italy, spanning the November 26, 2022 event.\nDatasets hint: Pre- and post-event Synthetic Aperture Radar (SAR) imagery (for backscatter and coherence change detection), a Digital Elevation Model (DEM) (to isolate the northern flank topography and slope gradients), and high-resolution land cover or building footprint vector data (to quantify affected urban infrastructure).\nVerification: The paper confirms that a major landslide and mudflow occurred on November 26, 2022, specifically located along the northern flank of Mt. Epomeo. It further verifies that this event severely impacted the Casamicciola Terme area, causing significant damages and collapses to local buildings, phenomena which the authors successfully detected using SAR change detection mapping.\nCitation: Marco Polcari, Emanuele Ferrentino, Christian Bignami, Sven Borgstrom, Rosa Nappi, Valeria Siniscalchi (2023). SAR Data for Detecting Landslide Phenomena: The November 26, 2022 Landslide of the Ischia Island (Southern Italy). https://doi.org/10.1109/jstars.2023.3286993",
+    "source_paper": {
+        "title": "SAR Data for Detecting Landslide Phenomena: The November 26, 2022 Landslide of the Ischia Island (Southern Italy)",
+        "authors": "Marco Polcari, Emanuele Ferrentino, Christian Bignami, Sven Borgstrom, Rosa Nappi, Valeria Siniscalchi",
+        "year": 2023,
+        "url": "https://doi.org/10.1109/jstars.2023.3286993"
+    }
+}

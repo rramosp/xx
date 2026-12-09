@@ -1,0 +1,10 @@
+{
+    "question": "How did the spatial distribution of cumulative precipitation anomalies correlate with the incidence of new slope failures (identified through pre- and post-event vegetation index differencing) across various slope gradients in the Grande da Pipa River basin, Portugal, during the 2009/2010 hydrological year?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Grande da Pipa River basin, Portugal (Hydrological year 2009/2010)\nDatasets hint: Answering this question requires combining daily precipitation products (to compute cumulative rainfall and identify temporal anomalies), a Digital Elevation Model (DEM) (to derive slope gradients and topographic wetness parameters), and optical satellite imagery (to extract vegetation indices like NDVI pre- and post-event, calculating differences to map landslide-induced vegetation clearance and bare soil exposure).\nVerification: The paper verifies that the 2009/2010 hydrological year experienced abnormally high amounts of rainfall in the Grande da Pipa River basin, which directly triggered a correspondingly high number of landslides by elevating the local water table.\nCitation: Carlos Jesus, Sérgio Oliveira, Clara Sena, Fernando Marques (2017). Understanding Constraints and Triggering Factors of Landslides: Regional and Local Perspectives on a Drainage Basin. https://doi.org/10.3390/geosciences8010002",
+    "source_paper": {
+        "title": "Understanding Constraints and Triggering Factors of Landslides: Regional and Local Perspectives on a Drainage Basin",
+        "authors": "Carlos Jesus, Sérgio Oliveira, Clara Sena, Fernando Marques",
+        "year": 2017,
+        "url": "https://doi.org/10.3390/geosciences8010002"
+    }
+}

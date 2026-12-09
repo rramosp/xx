@@ -1,0 +1,10 @@
+{
+    "question": "By calculating the elevation differences between pre- and post-event high-resolution digital terrain models and delineating the affected geomorphological area using contemporary optical or SAR imagery, what is the estimated volume of the displaced mass from the landslide event that occurred on November 4, 2010, in the Rotolon catchment (eastern Italian Alps)?",
+    "remarks": "Topic: landslide impact\nRegion: Rotolon catchment, eastern Italian Alps, Italy (November 2010)\nDatasets hint: High-resolution pre-event and post-event Digital Elevation Models (DEMs/DTMs) to calculate the elevation change (Difference of DEMs), combined with multi-temporal optical or SAR imagery from late 2010 to delineate the spatial extent and boundaries of the landslide detachment and deposition zones.\nVerification: The paper states that by analyzing high-resolution LiDAR DTMs acquired just before and after the November 4, 2010 event, the researchers identified the erosion and depositional areas and determined the volume of this complex landslide to be 340,000 m³.\nCitation: G. Bossi, M. Cavalli, S. Crema, S. Frigerio, B. Quan Luna, M. Mantovani, G. Marcato, L. Schenato, A. Pasuto (2015). Multi-temporal LiDAR-DTMs as a tool for modelling a complex landslide: a case study in the Rotolon catchment (eastern Italian Alps). https://doi.org/10.5194/nhess-15-715-2015",
+    "source_paper": {
+        "title": "Multi-temporal LiDAR-DTMs as a tool for modelling a complex landslide: a case study in the Rotolon catchment (eastern Italian Alps)",
+        "authors": "G. Bossi, M. Cavalli, S. Crema, S. Frigerio, B. Quan Luna, M. Mantovani, G. Marcato, L. Schenato, A. Pasuto",
+        "year": 2015,
+        "url": "https://doi.org/10.5194/nhess-15-715-2015"
+    }
+}

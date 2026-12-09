@@ -1,0 +1,10 @@
+{
+    "question": "What was the quantitative change in landslide morphological indicators—specifically total surface area and runout distance—in the middle section of the Ubaye valley (southern French Alps) between 1956 and 2010, derived by delineating historical mass movements from multi-temporal optical and SAR imagery, extracting relative elevation changes using a DEM, and analyzing the resulting shifts in frequency-area density distributions?",
+    "remarks": "Topic: landslide management\nRegion: Middle section of the Ubaye valley (southern French Alps, France), 1956-2010\nDatasets hint: Multi-temporal optical imagery (such as historical orthophotographs or satellite imagery) and Synthetic Aperture Radar (SAR) data to delineate active landslide boundaries over time; Digital Elevation Models (DEM) to calculate slope, relative elevation, and runout distances; and historical land cover datasets to evaluate affected areas.\nVerification: The provided paper's abstract verifies that a multi-date inventory for the Ubaye valley was prepared covering the 1956–2010 period using a combination of orthophotographs and SAR satellite images. The authors explicitly calculate morphological indicators (including length, area, relative elevation, and runout distance) to describe the evolution of the landslides quantitatively, and compute frequency-area density functions to estimate spatial and temporal changes in the landslide distributions.\nCitation: R. Schlögel, J.-P. Malet, P. Reichenbach, A. Remaître, C. Doubre (2015). Analysis of a landslide multi-date inventory in a complex mountain landscape: the Ubaye valley case study. https://doi.org/10.5194/nhess-15-2369-2015",
+    "source_paper": {
+        "title": "Analysis of a landslide multi-date inventory in a complex mountain landscape: the Ubaye valley case study",
+        "authors": "R. Schlögel, J.-P. Malet, P. Reichenbach, A. Remaître, C. Doubre",
+        "year": 2015,
+        "url": "https://doi.org/10.5194/nhess-15-2369-2015"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "Using topographical variables derived from digital elevation data, optical imagery for land cover mapping, and meteorological data representative of 2023, what percentage of the Portofino promontory in Liguria, Italy, is classified as highly susceptible to landslides, and what proportion of the total study area is suitable for the implementation of vegetative nature-based solutions (NBS) for landslide risk reduction?",
+    "remarks": "Topic: landslide management\nRegion: Portofino promontory, Liguria region, Italy (2023)\nDatasets hint: A Digital Elevation Model (DEM) to compute terrain morphometry (slope, aspect, elevation), optical satellite imagery to map existing vegetation cover and compute vegetation indices (e.g., NDVI), land use/land cover (LULC) datasets to identify natural vs. built-up areas, and historical precipitation datasets to factor in hydro-meteorological triggers.\nVerification: The paper states that when their spatial allocation methodology was applied to the Portofino promontory case study, 70% of the area was found to be highly susceptible to landslides, and the suitability maps produced showed that 65% of the study area is suitable for vegetative measures as nature-based solutions for landslide risk reduction.\nCitation: Vishal Devanand, Adam Mubeen, Zoran Vojinovic, Arlex Sanchez Torres, Guido Paliaga, Ahmad Abdullah, João Leitão, Natasa Manojlovic, Peter Fröhle (2023). Innovative Methods for Mapping the Suitability of Nature-Based Solutions for Landslide Risk Reduction. https://doi.org/10.3390/land12071357",
+    "source_paper": {
+        "title": "Innovative Methods for Mapping the Suitability of Nature-Based Solutions for Landslide Risk Reduction",
+        "authors": "Vishal Devanand, Adam Mubeen, Zoran Vojinovic, Arlex Sanchez Torres, Guido Paliaga, Ahmad Abdullah, João Leitão, Natasa Manojlovic, Peter Fröhle",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/land12071357"
+    }
+}

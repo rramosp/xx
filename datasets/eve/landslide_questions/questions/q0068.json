@@ -1,0 +1,10 @@
+{
+    "question": "How did the topography and surface composition of the Sciara del Fuoco slope on the Stromboli Volcano (Sicily, Italy) change during the 2002-2003 eruptive period, specifically regarding the spatial extent of the initial slope failure and the net volumetric impact of the subsequent lava field that filled the resulting landslide depression?",
+    "remarks": "Topic: landslide impact\nRegion: Sciara del Fuoco, Stromboli Volcano, Sicily, Italy (2002-2003)\nDatasets hint: Answering this question requires pre-event and post-event Digital Elevation Models (DEMs) to perform topographic differencing (subtracting pre-event elevations from post-event elevations) to map both the mass loss from the slope failure and the mass gain from the lava fill. Additionally, multi-temporal optical or multispectral imagery is needed to calculate spectral indices and perform land cover classification to delineate the extent of the fresh lava emplaced over the landslide scar.\nVerification: The findings in the paper confirm that the 2002-2003 eruption triggered a failure of the Sciara del Fuoco slope (which caused a tsunami) and that the eruption subsequently produced a lava field that directly filled the area affected by the landslide. This confirms that Earth observation analysis of the site during this time frame will reveal a sequence of initial topographic loss (landslide) followed by localized material accumulation (lava field filling the scar).\nCitation: Alessandro Bonforte, Pablo González, José Fernández (2016). Joint Terrestrial and Aerial Measurements to Study Ground Deformation: Application to the Sciara Del Fuoco at the Stromboli Volcano (Sicily). https://doi.org/10.3390/rs8060463",
+    "source_paper": {
+        "title": "Joint Terrestrial and Aerial Measurements to Study Ground Deformation: Application to the Sciara Del Fuoco at the Stromboli Volcano (Sicily)",
+        "authors": "Alessandro Bonforte, Pablo González, José Fernández",
+        "year": 2016,
+        "url": "https://doi.org/10.3390/rs8060463"
+    }
+}

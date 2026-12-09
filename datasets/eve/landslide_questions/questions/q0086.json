@@ -1,0 +1,10 @@
+{
+    "question": "What was the maximum cumulative surface displacement caused by shallow active landslides over a two-year monitoring period prior to 2021 within the expanding built-up zones located on susceptible hilly terrain in the metropolitan area of Cluj-Napoca, Romania?",
+    "remarks": "Topic: landslide management\nRegion: Cluj-Napoca, Romania, over a two-year period prior to 2021\nDatasets hint: This question requires combining multiple datasets: multi-temporal land cover or built-up area datasets to map the urban expansion boundaries; a Digital Elevation Model (DEM) to calculate slope degrees and isolate hilly, landslide-susceptible terrain; and Synthetic Aperture Radar (SAR) imagery to calculate millimeter-scale surface displacement using Interferometric SAR (InSAR) techniques over the specified timeframe.\nVerification: The paper verifies this by evaluating a susceptible hotspot in the expanding metropolitan area of Cluj-Napoca over a two-year span, finding that the shallow active landslide caused a maximum displacement value of 67 mm (moving at a rate of a few centimeters per year).\nCitation: Paul Sestras, Ștefan Bilașco, Sanda Roșca, Branislav Dudic, Artan Hysa, Velibor Spalević (2021). Geodetic and UAV Monitoring in the Sustainable Management of Shallow Landslides and Erosion of a Susceptible Urban Environment. https://doi.org/10.3390/rs13030385",
+    "source_paper": {
+        "title": "Geodetic and UAV Monitoring in the Sustainable Management of Shallow Landslides and Erosion of a Susceptible Urban Environment",
+        "authors": "Paul Sestras, Ștefan Bilașco, Sanda Roșca, Branislav Dudic, Artan Hysa, Velibor Spalević",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/rs13030385"
+    }
+}

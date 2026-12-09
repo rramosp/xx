@@ -1,0 +1,10 @@
+{
+    "question": "By fusing historical time-series SAR imagery to calculate ground displacement rates (using Persistent Scatterer Interferometry), high-resolution optical imagery to classify disrupted morphological features, and human settlement footprint layers for the Aosta Valley region in Italy (analyzing the 2005–2011 timeframe), which specific localized mountain slope emerges as a single large, active landslide posing a high level of risk to exposed built-up areas?",
+    "remarks": "Topic: landslide impact\nRegion: Aosta Valley, Italy; 2005-2011\nDatasets hint: Answering this question requires historical Synthetic Aperture Radar (SAR) imagery to derive ground displacement anomalies via interferometry, high-resolution optical imagery to perform object-based classification of surface disruptions and mass movements, a Digital Elevation Model (DEM) to isolate steep topographic slopes, and a land cover or settlement map to intersect unstable terrain with built-up areas.\nVerification: The provided excerpt verifies that the Mont de la Saxe area in the Aosta Valley hosts a \"single large landslide affecting built-up areas with a high level of risk.\" The paper also validates the methodology, confirming that the spatial and temporal distribution of this specific, highly hazardous landslide can be successfully mapped by integrating object-based analysis of optical satellite images with InSAR/PSI ground displacement measurements.\nCitation: Daniel Hölbling, Petra Füreder, Francesco Antolini, Francesca Cigna, Nicola Casagli, Stefan Lang (2012). A Semi-Automated Object-Based Approach for Landslide Detection Validated by Persistent Scatterer Interferometry Measures and Landslide Inventories. https://doi.org/10.3390/rs4051310",
+    "source_paper": {
+        "title": "A Semi-Automated Object-Based Approach for Landslide Detection Validated by Persistent Scatterer Interferometry Measures and Landslide Inventories",
+        "authors": "Daniel Hölbling, Petra Füreder, Francesco Antolini, Francesca Cigna, Nicola Casagli, Stefan Lang",
+        "year": 2012,
+        "url": "https://doi.org/10.3390/rs4051310"
+    }
+}

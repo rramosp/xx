@@ -1,0 +1,10 @@
+{
+    "question": "By computing the historical Rainy Day Normal (RDN) precipitation baseline and comparing it to daily precipitation intensity during the Autumn 2005 extreme weather events (\"Kristin\" and \"Loke\") in Norway, what is the total length of road infrastructure located in areas highly susceptible to debris flows (characterized by steep slopes > 25 degrees and significant positive precipitation anomalies)?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall\nRegion: Norway, Autumn 2005\nDatasets hint: This requires historical and daily gridded precipitation data to calculate the long-term Rainy Day Normal (RDN) and the Autumn 2005 daily intensity anomalies. Additionally, a Digital Elevation Model (DEM) is needed to derive terrain slope, and spatial vector data representing the national road infrastructure network is required to intersect with the overlapping high-slope and high-rainfall anomaly areas.\nVerification: The paper notes that debris flows pose a severe threat to Norwegian transport infrastructure (accounting for 25% of mass movement-related pavement damages). It explicitly highlights the extreme precipitation events \"Kristin\" and \"Loke\" in Autumn 2005 as major triggers for these events. An EO analysis mapping the overlap of extreme rainfall anomalies (using RDN as a threshold metric, as suggested by the authors) with steep terrain and road networks will verify the widespread exposure of Norwegian roads to debris flows during these specific 2005 events.\nCitation: N. K. Meyer, A. V. Dyrrdal, R. Frauenfelder, B. Etzelmüller, F. Nadim (2012). Hydrometeorological threshold conditions for debris flow initiation in Norway. https://doi.org/10.5194/nhess-12-3059-2012",
+    "source_paper": {
+        "title": "Hydrometeorological threshold conditions for debris flow initiation in Norway",
+        "authors": "N. K. Meyer, A. V. Dyrrdal, R. Frauenfelder, B. Etzelmüller, F. Nadim",
+        "year": 2012,
+        "url": "https://doi.org/10.5194/nhess-12-3059-2012"
+    }
+}

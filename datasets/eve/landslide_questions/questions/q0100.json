@@ -1,0 +1,10 @@
+{
+    "question": "By integrating C-band synthetic aperture radar time-series imagery and a digital elevation model to compute surface deformation maps for the Cortina d'Ampezzo valley (Eastern Italian Alps) between 2014 and 2019, what is the maximum quantifiable annual displacement rate of active earth flows, and by what factor does this rate exceed the traditional Advanced Differential Interferometry threshold of a few centimeters per year?",
+    "remarks": "Topic: landslide management\nRegion: Cortina d'Ampezzo valley, Eastern Italian Alps, Italy (2014 - 2019)\nDatasets hint: Time-series C-band Synthetic Aperture Radar (SAR) imagery (Single Look Complex format) to calculate interferometric phase differences, and a Digital Elevation Model (DEM) for topographic phase removal and geocoding the final displacement measurements.\nVerification: The excerpt explicitly states that using C-band radar data collected since 2014 over the Cortina d'Ampezzo test site overcomes previous limitations (which restricted measurements to very slow landslides of a \"few centimetres per year\"), allowing scientists to successfully measure earth flow displacement rates that are ten times higher than previously possible.\nCitation: Matteo Mantovani, Giulia Bossi, Gianluca Marcato, Luca Schenato, Giacomo Tedesco, Giacomo Titti, Alessandro Pasuto (2019). New Perspectives in Landslide Displacement Detection Using Sentinel-1 Datasets. https://doi.org/10.3390/rs11182135",
+    "source_paper": {
+        "title": "New Perspectives in Landslide Displacement Detection Using Sentinel-1 Datasets",
+        "authors": "Matteo Mantovani, Giulia Bossi, Gianluca Marcato, Luca Schenato, Giacomo Tedesco, Giacomo Titti, Alessandro Pasuto",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/rs11182135"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "Within the 130,000 ha extent of the Daunia Mountains (Foggia district, Italy) up to the year 2010, what percentage of historically mapped landslide areas occurred on sloped terrain where the underlying lithology consists of marine turbiditic sedimentary deposits rich in clay-like marls and silty-clays?",
+    "remarks": "Topic: landslide management\nRegion: Daunia Mountains (administrative district of Foggia), Italy; historical period up to 2010\nDatasets hint: A historical landslide inventory dataset (derived from optical imagery or field surveys), a Digital Elevation Model (DEM) to derive and extract sloped topography, and geospatial lithological/geological vector datasets to isolate marine turbiditic sedimentary deposits containing clays and clay-like marls.\nVerification: The spatial analysis will reveal a strong correlation and high percentage of landslides intersecting with these specific clay-rich lithologies. This is verified by the paper's finding that the geological setting of the area features these interbedded clay layers, and specifically that \"fissured clays play a fundamental role in the development of the slope failure processes in the Daunia region.\"\nCitation: F. Mancini, C. Ceppi, G. Ritrovato (2010). GIS and statistical analysis for landslide susceptibility mapping in the Daunia area, Italy. https://doi.org/10.5194/nhess-10-1851-2010",
+    "source_paper": {
+        "title": "GIS and statistical analysis for landslide susceptibility mapping in the Daunia area, Italy",
+        "authors": "F. Mancini, C. Ceppi, G. Ritrovato",
+        "year": 2010,
+        "url": "https://doi.org/10.5194/nhess-10-1851-2010"
+    }
+}

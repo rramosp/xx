@@ -1,0 +1,10 @@
+{
+    "question": "Using pre- and post-event one-month maximum vegetation index composites derived from multispectral optical imagery, how many total landslides can be mapped following the summer rainstorm in Jølster, Norway, and what percentage of these mapped events are located within 500 meters of a road?",
+    "remarks": "Topic: landslide impact\nRegion: Jølster, Norway, spanning the one-month periods immediately before and after the summer rainstorm.\nDatasets hint: High-resolution multispectral optical imagery (specifically requiring red and near-infrared bands to compute vegetation indices) and geospatial vector data representing the regional road network.\nVerification: The paper verifies that using multi-temporal vegetation index (NDVI) change detection on 1-month image composites successfully mapped a total of 120 landslide events. Additionally, it confirms that this method corrected existing spatial biases, resulting in 30% of the mapped events being located within 500 meters of a road.\nCitation: Erin Lindsay, Regula Frauenfelder, Denise Rüther, Lorenzo Nava, Lena Rubensdotter, James Strout, Steinar Nordal (2022). Multi-Temporal Satellite Image Composites in Google Earth Engine for Improved Landslide Visibility: A Case Study of a Glacial Landscape. https://doi.org/10.3390/rs14102301",
+    "source_paper": {
+        "title": "Multi-Temporal Satellite Image Composites in Google Earth Engine for Improved Landslide Visibility: A Case Study of a Glacial Landscape",
+        "authors": "Erin Lindsay, Regula Frauenfelder, Denise Rüther, Lorenzo Nava, Lena Rubensdotter, James Strout, Steinar Nordal",
+        "year": 2022,
+        "url": "https://doi.org/10.3390/rs14102301"
+    }
+}

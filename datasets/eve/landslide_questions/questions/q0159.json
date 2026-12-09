@@ -1,0 +1,10 @@
+{
+    "question": "By integrating high-resolution digital elevation models, precipitation records, and gridded soil moisture assimilation datasets with regional landslide inventories for Switzerland over the period 1981 to 2019, how does the spatial correlation between pre-event soil wetness anomalies and landslide occurrence change as the extraction distance from the failure sites increases?",
+    "remarks": "Topic: landslide management\nRegion: Switzerland, 1981 to 2019\nDatasets hint: A regional landslide inventory containing event dates and coordinates, a Digital Elevation Model (DEM) to identify slope characteristics, daily gridded precipitation datasets to establish rainfall triggers, and long-term satellite-derived or assimilation-based soil moisture products covering the 1981-2019 period.\nVerification: The paper evaluates empirical landslide forecast models in Switzerland using soil moisture data from 1981 to 2019. The authors specifically investigated the sensitivity of landslide forecasts to various distances between the measurement/simulation sites and the actual landslides, finding that the \"information content is strongly distance dependent.\" An Earth observation analysis measuring spatial correlation at increasing distance buffers would successfully verify this spatial degradation of predictive skill.\nCitation: Adrian Wicki, Per-Erik Jansson, Peter Lehmann, Christian Hauck, Manfred Stähli (2021). Simulated or measured soil moisture: which one is adding more value to regional landslide early warning?. https://doi.org/10.5194/hess-25-4585-2021",
+    "source_paper": {
+        "title": "Simulated or measured soil moisture: which one is adding more value to regional landslide early warning?",
+        "authors": "Adrian Wicki, Per-Erik Jansson, Peter Lehmann, Christian Hauck, Manfred Stähli",
+        "year": 2021,
+        "url": "https://doi.org/10.5194/hess-25-4585-2021"
+    }
+}

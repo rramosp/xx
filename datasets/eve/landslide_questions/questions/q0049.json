@@ -1,0 +1,10 @@
+{
+    "question": "Evaluate the impact of land cover transitions in Sardinia, Italy, between 2012 and 2018 by quantifying the spatial extent of land take. Specifically, what is the total area of newly artificialized land (derived from natural or agricultural transitions) during this period, and what proportion of these land cover transitions occurred within zones of high landslide susceptibility, as determined by combining topographic slope derivations with existing landslide hazard mapping?",
+    "remarks": "Topic: landslide impact\nRegion: Sardinia, Italy (2012 - 2018)\nDatasets hint: Multi-temporal land cover or land use classification datasets to extract transitions to artificialized surfaces (land take/soil sealing), a Digital Elevation Model (DEM) to compute slope gradients, and a spatial landslide inventory or hazard zonation dataset for the region.\nVerification: The study demonstrates through a spatial regression model in Sardinia that land-taking processes—specifically the increase in artificialized land and soil sealing—significantly increase the magnitude of landslide hazard. Quantifying the spatial intersection of recent urbanization/land take with topographic susceptibility zones will verify the paper's finding that land cover transitions in the region are intrinsically linked to, and exacerbate, landslide hazard exposure.\nCitation: Federica Isola, Sabrina Lai, Federica Leone, Corrado Zoppi (2023). Land Take and Landslide Hazard: Spatial Assessment and Policy Implications from a Study Concerning Sardinia. https://doi.org/10.3390/land12020359",
+    "source_paper": {
+        "title": "Land Take and Landslide Hazard: Spatial Assessment and Policy Implications from a Study Concerning Sardinia",
+        "authors": "Federica Isola, Sabrina Lai, Federica Leone, Corrado Zoppi",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/land12020359"
+    }
+}

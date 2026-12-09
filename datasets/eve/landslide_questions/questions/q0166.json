@@ -1,0 +1,10 @@
+{
+    "question": "To what extent did vegetation cover induce interferometric decorrelation across the Vallcebre landslide (Eastern Pyrenees, Spain) between 1992 and 2013, and how does the spatial relationship between low-coherence zones and high vegetation indices demonstrate the necessity of deploying artificial corner reflectors for reliable deformation monitoring?",
+    "remarks": "Topic: landslide management\nRegion: Vallcebre landslide, Eastern Pyrenees, Spain; 1992 to 2013\nDatasets hint: Historical Synthetic Aperture Radar (SAR) imagery to generate interferometric pairs and map spatial coherence; optical satellite imagery to compute vegetation indices (such as NDVI) for mapping vegetation density; and a Digital Elevation Model (DEM) to delineate the landslide boundaries and assist in topographic phase removal.\nVerification: The provided text establishes that standard DInSAR monitoring over the Vallcebre landslide suffers from a severe limitation due to the \"lack of coherence between SAR images acquired over landslides covered by vegetation.\" This finding verifies that vegetation is the primary driver of signal decorrelation in the area, which necessitates the use of artificial corner reflectors (CRs) to guarantee a strong radar response and enable precise measurement of the landslide's displacement.\nCitation: M. Crosetto, J. A. Gili, O. Monserrat, M. Cuevas-González, J. Corominas, D. Serral (2013). Interferometric SAR monitoring of the Vallcebre landslide (Spain) using corner reflectors. https://doi.org/10.5194/nhess-13-923-2013",
+    "source_paper": {
+        "title": "Interferometric SAR monitoring of the Vallcebre landslide (Spain) using corner reflectors",
+        "authors": "M. Crosetto, J. A. Gili, O. Monserrat, M. Cuevas-González, J. Corominas, D. Serral",
+        "year": 2013,
+        "url": "https://doi.org/10.5194/nhess-13-923-2013"
+    }
+}

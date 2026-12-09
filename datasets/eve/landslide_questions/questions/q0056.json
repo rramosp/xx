@@ -1,0 +1,10 @@
+{
+    "question": "How does the cumulative precipitation anomaly in the 30 days prior to December 3, 2013, over Montescaglioso, Italy, compare to historical averages, and by delineating the resulting landslide footprint using pre- and post-event satellite imagery alongside a digital elevation model, how many pre-existing built structures and road segments are identified within the failure zone?",
+    "remarks": "Topic: landslide impact\nRegion: Montescaglioso (Basilicata, Southern Italy), November to December 2013\nDatasets hint: Historical and daily satellite precipitation estimates (to calculate cumulative rainfall and anomalies), a high-resolution Digital Elevation Model (to assess the slope topography), pre- and post-event high-resolution optical or SAR imagery (to perform change detection and map the landslide footprint), and building/road infrastructure footprint datasets.\nVerification: The paper verifies that an extreme rainfall event acted as the primary trigger for the rapid landslide on December 3, 2013. Furthermore, the paper explicitly documents the impact of the landslide on the anthropized slope, confirming that the failure zone encompassed an ill-drained quick-road and led to the collapse of exactly 20 buildings. An Earth observation analysis intersecting the mapped landslide footprint with pre-existing infrastructure datasets would yield results consistent with these documented figures.\nCitation: Maurizio Lazzari, Marco Piccarreta (2018). Landslide Disasters Triggered by Extreme Rainfall Events: The Case of Montescaglioso (Basilicata, Southern Italy). https://doi.org/10.3390/geosciences8100377",
+    "source_paper": {
+        "title": "Landslide Disasters Triggered by Extreme Rainfall Events: The Case of Montescaglioso (Basilicata, Southern Italy)",
+        "authors": "Maurizio Lazzari, Marco Piccarreta",
+        "year": 2018,
+        "url": "https://doi.org/10.3390/geosciences8100377"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "By integrating time-series synthetic aperture radar (SAR) data to derive ground deformation maps between April 2011 and January 2012, optical imagery to delineate the urban footprint of the La Verbenna neighborhood in Arcos de la Frontera (Spain), and meteorological datasets to calculate historical precipitation anomalies over the preceding decade, what is the calculated spatial extent of the active retrogressive landslide impacting this residential area, and what specific seasonal climate anomaly catalyzed its accelerated movement prior to the SAR observation period?",
+    "remarks": "Topic: landslide impact\nRegion: Arcos de la Frontera, SW Spain (Focusing on winter 2009-2010 for precipitation and April 2011 to January 2012 for ground deformation)\nDatasets hint: Time-series Synthetic Aperture Radar (SAR) imagery for interferometric displacement monitoring (InSAR), high-resolution optical imagery or land cover datasets for mapping the urban footprint, and historical gridded precipitation datasets to identify rainfall anomalies.\nVerification: The paper verifies that the active retrogressive landslide affecting the La Verbenna neighborhood covers a spatial extent of approximately 0.17 x 10^6 m^2. It also confirms that a period of heavy rainfall during the winter of 2009-2010 was the specific climate event that accelerated the landslide's movement and worsened the building deterioration.\nCitation: Guadalupe Bru, Pablo J. González, Rosa M. Mateos, Francisco J. Roldán, Gerardo Herrera, Marta Béjar-Pizarro, José Fernández (2017). A-DInSAR Monitoring of Landslide and Subsidence Activity: A Case of Urban Damage in Arcos de la Frontera, Spain. https://doi.org/10.3390/rs9080787",
+    "source_paper": {
+        "title": "A-DInSAR Monitoring of Landslide and Subsidence Activity: A Case of Urban Damage in Arcos de la Frontera, Spain",
+        "authors": "Guadalupe Bru, Pablo J. González, Rosa M. Mateos, Francisco J. Roldán, Gerardo Herrera, Marta Béjar-Pizarro, José Fernández",
+        "year": 2017,
+        "url": "https://doi.org/10.3390/rs9080787"
+    }
+}

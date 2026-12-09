@@ -1,0 +1,10 @@
+{
+    "question": "Assess the surface kinematics and stability of the Laze landslide in northwestern Slovenia during a six-month period spanning from the second half of 2022 to early 2023. First, utilize a digital elevation model to derive terrain slope and delineate the landslide-prone topographic area. Next, calculate the cumulative precipitation over this six-month period to evaluate potential meteorological triggering factors. Finally, apply interferometric processing (InSAR) to a time-series of ascending and descending synthetic aperture radar (SAR) imagery to compute the cumulative vertical ground displacement within the defined area. What is the magnitude of the vertical displacement observed, and does the combined analysis indicate active landslide movement or relative stability during this time frame?",
+    "remarks": "Topic: landslide management\nRegion: Laze landslide, northwestern Slovenia, from mid-2022 to early 2023\nDatasets hint: A Digital Elevation Model (DEM) for slope calculation and topographic delineation, gridded precipitation datasets to assess meteorological conditions, and time-series Synthetic Aperture Radar (SAR) imagery for interferometric surface deformation mapping.\nVerification: The answer can be verified by the paper's findings, which confirm that during the six-month monitoring period, the Laze landslide was stable. The in-situ near-real-time GNSS monitoring recorded only minor changes in the vertical component, with a trend of decreasing ellipsoid height in the range of just a few millimeters.\nCitation: Veton Hamza, Bojan Stopar, Oskar Sterle, Polona Pavlovčič-Prešeren (2023). A Cost-Effective GNSS Solution for Continuous Monitoring of Landslides. https://doi.org/10.3390/rs15092287",
+    "source_paper": {
+        "title": "A Cost-Effective GNSS Solution for Continuous Monitoring of Landslides",
+        "authors": "Veton Hamza, Bojan Stopar, Oskar Sterle, Polona Pavlovčič-Prešeren",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs15092287"
+    }
+}

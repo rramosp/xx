@@ -1,0 +1,10 @@
+{
+    "question": "By analyzing a historical time series of Synthetic Aperture Radar (SAR) imagery (e.g., from the decade prior to 2013) over the Tramuntana range in Spain to derive multi-temporal ground displacement rates, and subsequently intersecting the resulting active surface deformation clusters with infrastructure vector datasets, how many detected active deformation clusters with unknown triggering mechanisms directly intersect the Ma-10 road?",
+    "remarks": "Topic: landslide impact\nRegion: Tramuntana range, Mallorca, Spain; time period prior to 2013.\nDatasets hint: This analysis requires a time series of Synthetic Aperture Radar (SAR) imagery to calculate Line of Sight (LOS) surface displacements using Persistent Scatterer Interferometry (PSI), a Digital Elevation Model (DEM) for topographic phase removal and slope context, and geospatial vector data of regional road networks (specifically the Ma-10 highway) to perform the spatial intersection and risk assessment.\nVerification: The provided excerpt states that out of 615 detected active clusters with a potential to cause moderate damage (where the mechanism of the triggering cause is unknown), exactly 18 of them intersect the Ma-10 road, representing potentially hazardous areas for this critical infrastructure.\nCitation: Silvia Bianchini, Gerardo Herrera, Rosa Mateos, Davide Notti, Inmaculada Garcia, Oscar Mora, Sandro Moretti (2013). Landslide Activity Maps Generation by Means of Persistent Scatterer Interferometry. https://doi.org/10.3390/rs5126198",
+    "source_paper": {
+        "title": "Landslide Activity Maps Generation by Means of Persistent Scatterer Interferometry",
+        "authors": "Silvia Bianchini, Gerardo Herrera, Rosa Mateos, Davide Notti, Inmaculada Garcia, Oscar Mora, Sandro Moretti",
+        "year": 2013,
+        "url": "https://doi.org/10.3390/rs5126198"
+    }
+}

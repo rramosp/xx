@@ -1,0 +1,10 @@
+{
+    "question": "Using synthetic aperture radar (SAR) imagery to generate line-of-sight displacement maps via differential interferometry, and integrating these results with a digital elevation model to segment the terrain by altitude, what are the two distinct kinematic behaviors dominating the Randa rock slope instability in Switzerland above and below the 2200 m elevation threshold between 2005 and 2007?",
+    "remarks": "Topic: landslide management\nRegion: Randa rock slope, Matter Valley, Switzerland (2005 - 2007)\nDatasets hint: Archival Synthetic Aperture Radar (SAR) imagery suitable for differential interferometry (DInSAR) to detect and map mm-scale surface displacements, combined with a high-resolution Digital Elevation Model (DEM) to extract topographic profiles and stratify the displacement domains by elevation.\nVerification: The paper states that displacement patterns from 2005 to 2007 reveal two different kinematic behaviors dominating the instability: toppling above 2200 m and translational failure below.\nCitation: V. Gischig, S. Loew, A. Kos, J. R. Moore, H. Raetzo, F. Lemy (2009). Identification of active release planes using ground-based differential InSAR at the Randa rock slope instability, Switzerland. https://doi.org/10.5194/nhess-9-2027-2009",
+    "source_paper": {
+        "title": "Identification of active release planes using ground-based differential InSAR at the Randa rock slope instability, Switzerland",
+        "authors": "V. Gischig, S. Loew, A. Kos, J. R. Moore, H. Raetzo, F. Lemy",
+        "year": 2009,
+        "url": "https://doi.org/10.5194/nhess-9-2027-2009"
+    }
+}

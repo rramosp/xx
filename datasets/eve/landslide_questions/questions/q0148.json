@@ -1,0 +1,10 @@
+{
+    "question": "To evaluate baseline topographic factors for landslide susceptibility management along the Jasmund cliff (Rügen Island, Germany) prior to the year 2009, how do morphometric parameters vary across the cliff's distinctly oriented structural sections? Using digital elevation data and optical imagery from the 2000–2009 period, first delineate the cliff into an E-W oriented north section, a NW-SE striking northeast section, and an N-S oriented east section. Next, calculate the slope gradients and extract the elevation distributions for each delineated segment. Based on these spatial calculations, which section reaches the highest absolute elevations, and which section exhibits the lowest overall topographic gradient?",
+    "remarks": "Topic: landslide management\nRegion: Jasmund cliff area, Rügen Island, Germany; 2000–2009\nDatasets hint: High-resolution digital elevation models (DEM) to compute intermediate topographic derivatives (slope, aspect, elevation profiles) and multi-spectral optical imagery to geographically delineate the coastline, cliff extents, and spatial orientation of the cliff sections.\nVerification: The study explicitly subdivides the Jasmund cliff into three sections and states that the NW-SE striking northeast section reaches the highest elevations, whereas the E-W oriented north section is characterized by a low topographic gradient and well-developed beach deposits at the cliff toe.\nCitation: A. Günther, C. Thiel (2009). Combined rock slope stability and shallow landslide susceptibility assessment of the Jasmund cliff area (Rügen Island, Germany). https://doi.org/10.5194/nhess-9-687-2009",
+    "source_paper": {
+        "title": "Combined rock slope stability and shallow landslide susceptibility assessment of the Jasmund cliff area (Rügen Island, Germany)",
+        "authors": "A. Günther, C. Thiel",
+        "year": 2009,
+        "url": "https://doi.org/10.5194/nhess-9-687-2009"
+    }
+}

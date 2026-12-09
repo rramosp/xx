@@ -1,0 +1,10 @@
+{
+    "question": "By extracting interferometric line-of-sight surface deformation velocities, re-projecting them along the steepest terrain slope, and intersecting these kinematic results with structural footprints, what is the spatial distribution of high-probability landslide-induced damage zones for buildings in the hamlets of Patigno and Coloretta (Zeri municipality, Tuscany, Italy) during the 2014-2018 period?",
+    "remarks": "Topic: landslide impact\nRegion: Zeri municipality (Patigno and Coloretta hamlets), Tuscany, Italy, 2014-2018\nDatasets hint: This analysis requires Synthetic Aperture Radar (SAR) imagery to compute line-of-sight displacement velocities via advanced differential interferometry, a high-resolution Digital Elevation Model (DEM) to derive slope and aspect parameters for re-projecting the radar line-of-sight velocities along the steepest slope vector, and geospatial building footprint datasets to assess structural exposure.\nVerification: The study explicitly investigates these two hamlets using Sentinel-1 SAR data (spanning the recent temporal window up to the study's submission in 2018/2019) to calculate deformation velocities. By re-projecting these velocities along the steepest slope and combining them with field-classified damage of structures, the authors developed fragility curves and constructed verifiable damage probability maps highlighting the most critically affected structural zones in Patigno and Coloretta.\nCitation: Matteo Del Soldato, Lorenzo Solari, Francesco Poggi, Federico Raspini, Roberto Tomás, Riccardo Fanti, Nicola Casagli (2019). Landslide-Induced Damage Probability Estimation Coupling InSAR and Field Survey Data by Fragility Curves. https://doi.org/10.3390/rs11121486",
+    "source_paper": {
+        "title": "Landslide-Induced Damage Probability Estimation Coupling InSAR and Field Survey Data by Fragility Curves",
+        "authors": "Matteo Del Soldato, Lorenzo Solari, Francesco Poggi, Federico Raspini, Roberto Tomás, Riccardo Fanti, Nicola Casagli",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/rs11121486"
+    }
+}

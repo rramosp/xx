@@ -1,0 +1,10 @@
+{
+    "question": "By combining multi-temporal satellite imagery, digital elevation models, and meteorological data, what is the difference in the total spatial extent of newly developed or reactivated landslides (identified through surface change detection and topographic analysis) along the A-44 highway near Jaén, Southern Spain, between the periods 2001-2009 and 2009-2013, and how do these differences correlate with the cumulative precipitation anomalies during those respective timeframes?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Area along highway A-44 near Jaén, Southern Spain (2001-2013)\nDatasets hint: This analysis would require historical multi-spectral optical imagery (to derive spectral indices and detect land cover disturbances/scarring), a Digital Elevation Model (to compute slope and isolate terrain prone to mass movement), and historical gridded precipitation datasets (to calculate cumulative rainfall and identify wet/dry anomalies).\nVerification: The study verifies that the 2009-2013 timeframe was a highly active period for landslides (broken down into 2009-2010, 2010-2011, and 2011-2013) compared to the less active 2001-2009 timeframe (broken down into 2001-2005 and 2005-2009). The authors explicitly conclude that these phases of high and low mass movement activity are directly related to regional rainy events and dry years, respectively.\nCitation: Tomás Fernández, José L. Pérez-García, José M. Gómez-López, Javier Cardenal, Francisco Moya, Jorge Delgado (2021). Multitemporal Landslide Inventory and Activity Analysis by Means of Aerial Photogrammetry and LiDAR Techniques in an Area of Southern Spain. https://doi.org/10.3390/rs13112110",
+    "source_paper": {
+        "title": "Multitemporal Landslide Inventory and Activity Analysis by Means of Aerial Photogrammetry and LiDAR Techniques in an Area of Southern Spain",
+        "authors": "Tomás Fernández, José L. Pérez-García, José M. Gómez-López, Javier Cardenal, Francisco Moya, Jorge Delgado",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/rs13112110"
+    }
+}

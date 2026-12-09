@@ -1,0 +1,10 @@
+{
+    "question": "By processing high-resolution digital elevation models to delineate steep rock walls (slope > 60°) and using optical imagery to extract bare rock areas in the Reintal valley (German Alps), what is the total area of potential secondary rockfall source zones exposed to extreme daily precipitation events during a four-year observation period (2004-2008), and does the temporal distribution of these peak rainfall intensities exhibit a linear or nonlinear relationship with rockfall trigger conditions?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Reintal valley, German Alps (Europe), 2004-2008\nDatasets hint: A high-resolution Digital Elevation Model (DEM) to calculate terrain slope and identify steep gradients; multispectral optical imagery or land cover datasets to mask out vegetation and isolate bare rock faces; and high-frequency (daily or sub-daily) precipitation datasets to identify intense rainfall events and anomalies over the temporal window.\nVerification: The provided paper verifies that the relationship between rainfall intensity and rockfall trigger conditions in the Reintal rock walls is strictly nonlinear. The title explicitly identifies the successful development of a \"nonlinear model coupling rockfall and rainfall intensity based on a four year measurement,\" while the introduction explains that intense rainstorms provide the ultimate trigger mechanism for removing material as \"secondary rockfall\" from these high-Alpine faces.\nCitation: M. Krautblatter, M. Moser (2009). A nonlinear model coupling rockfall and rainfall intensity based on a four year measurement in a high Alpine rock wall (Reintal, German Alps). https://doi.org/10.5194/nhess-9-1425-2009",
+    "source_paper": {
+        "title": "A nonlinear model coupling rockfall and rainfall intensity based on a four year measurement in a high Alpine rock wall (Reintal, German Alps)",
+        "authors": "M. Krautblatter, M. Moser",
+        "year": 2009,
+        "url": "https://doi.org/10.5194/nhess-9-1425-2009"
+    }
+}

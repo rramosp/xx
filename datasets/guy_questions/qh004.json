@@ -1,0 +1,46 @@
+{
+  "id": "qh004",
+  "difficulty": 2,
+  "original_question": "Can satellite imagery of flood improve event forecast?",
+  "original_answer": "The answer is Yes but there needs to be an abundance of satellite observations available, especially leading up to the event peak, and those images need to provide fairly well estimated flood parameters such as water levels with a good estimation of their uncertainties to allow real-time assimilation in flood forecasting models. But actually, in this field of data assimilation in forecasting models, science and technological development are making really good progress.",
+  "source_paper": {
+    "title": "Scheduling satellite-based SAR acquisition for sequential assimilation of water level observations into flood modelling",
+    "authors": "J. Garcia-Pintado, J.C. Neal, D.C. Mason, S.L. Dance, P.D. Bates",
+    "year": 2013,
+    "url": "https://doi.org/10.1016/j.jhydrol.2013.03.050"
+  },
+  "steps": [
+    {
+      "sub_question": "What is the standard deviation of SAR-derived water level observations (WLOs) used for assimilation into the flood forecasting model?",
+      "expected_answer": "0.25",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "We assumed a standard deviation for the thinned set of WLOs of 0.25 m, with zero mean bias. This is the mean error in the estimate of water surface height at the final sampling points."
+    },
+    {
+      "sub_question": "At what spatial resolution was the LISFLOOD-FP 2D hydrodynamic model applied over the 1524 km^2 lower Severn and Avon domain?",
+      "expected_answer": "75",
+      "uncertainty": null,
+      "units": "m",
+      "paper_evidence": "LISFLOOD-FP is here applied to the domain with 75 m pixel resolution. Thus, the domain is 408 x 664 = 270912 pixels."
+    },
+    {
+      "sub_question": "What was the minimum Brier Skill Score (BSS) achieved by the SAR data assimilation forecast compared to the open-loop simulation, even during the least favorable period?",
+      "expected_answer": "0.85",
+      "uncertainty": "0.85-0.90",
+      "units": "dimensionless",
+      "paper_evidence": "The minimum values, given for the 25th and 26th July, are still very high (~0.85-0.90)."
+    },
+    {
+      "sub_question": "What multiplicative bias on inflow boundary conditions was the data assimilation system able to correct through SAR-derived water level observations?",
+      "expected_answer": "20",
+      "uncertainty": null,
+      "units": "%",
+      "paper_evidence": "We first imposed a positive 20% bias on measured inflows. Estimation and correction for this bias leads to a clear improvement in keeping the forecast on track."
+    }
+  ],
+  "final_qa": {
+    "question": "For a 1-in-150-year flood event over a 1524 km^2 domain, what Brier Skill Score does sequential SAR water level data assimilation achieve compared to an open-loop forecast, and how does satellite revisit interval affect forecast improvement?",
+    "answer": "Yes, satellite imagery can substantially improve flood event forecasts. Using SAR-derived water level observations with 0.25 m standard deviation uncertainty, assimilated into a 75 m resolution LISFLOOD-FP model via an Ensemble Transform Kalman Filter (210 members), the forecast achieves a minimum Brier Skill Score of 0.85-0.90 compared to the open-loop simulation, even during the least favorable period. The system successfully corrects a 20% inflow bias. However, the improvement requires an abundance of satellite observations, particularly during the rising limb leading to the flood peak -- imagery obtained early in the flood has the largest influence on forecast quality. Satellite revisit interval (tested at 12 h, 24 h, and 48 h) is most critical for early observations; after the flood peak, sensitivity to revisit time decreases. Even budget-limited scenarios with only 5 satellite overpasses show meaningful forecast improvement."
+  }
+}

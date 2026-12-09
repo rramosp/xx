@@ -1,0 +1,10 @@
+{
+    "question": "To evaluate early warning indicators for the February 15, 2019 landslide in Cyprus, integrate Synthetic Aperture Radar (SAR) imagery, a Digital Elevation Model (DEM), and land cover data for the period of January 1, 2019, to February 15, 2019. After using the DEM to isolate steep topography and the land cover data to mask out densely vegetated areas (minimizing natural temporal decorrelation), what significant temporal anomaly is observed in the SAR interferometric coherence time-series immediately preceding the landslide failure?",
+    "remarks": "Topic: landslide management\nRegion: Cyprus, January 1 to February 15, 2019\nDatasets hint: This analysis requires Single Look Complex (SLC) Synthetic Aperture Radar (SAR) imagery to calculate interferometric coherence over time. It also requires a Digital Elevation Model (DEM) to derive topographic slope (to isolate landslide-susceptible steep terrain) and land cover data to mask out heavily vegetated regions that naturally experience rapid coherence loss due to wind and canopy movement.\nVerification: The paper verifies that the pre-failure anomaly observed in this specific Cyprus event is a \"sudden coherence loss prior to the landslide occurrence.\" The author demonstrates that analyzing the statistical time-series of interferometric coherence reveals this sudden drop, which can be successfully used as an early warning indicator for impending landslides.\nCitation: Marios Tzouvaras (2021). Statistical Time-Series Analysis of Interferometric Coherence from Sentinel-1 Sensors for Landslide Detection and Early Warning. https://doi.org/10.3390/s21206799",
+    "source_paper": {
+        "title": "Statistical Time-Series Analysis of Interferometric Coherence from Sentinel-1 Sensors for Landslide Detection and Early Warning",
+        "authors": "Marios Tzouvaras",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/s21206799"
+    }
+}

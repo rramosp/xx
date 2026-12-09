@@ -1,0 +1,10 @@
+{
+    "question": "What was the total volume of displaced mass and the total area of farmlands and infrastructure affected by the February 2010 landslide in the Maierato municipality (Calabria, Italy), and how did the cumulative precipitation in the weeks preceding the event deviate from the historical average for that season?",
+    "remarks": "Topic: landslide impact\nRegion: Maierato municipality, Calabria, Italy; early 2010 (specifically focusing on February 2010 and the preceding weeks).\nDatasets hint: Answering this question requires historical precipitation datasets to calculate the rainfall anomaly leading up to the event, pre- and post-event high-resolution Digital Elevation Models (DEMs) to perform topographic differencing for displaced volume calculation, and pre-/post-event high-resolution optical imagery combined with land cover classifications to quantify the extent of damage to agricultural and infrastructural zones.\nVerification: The findings in the paper support the answer by confirming that the February 2010 Maierato landslide was triggered by a period of prolonged and intense rainfall, produced a total mass displacement of approximately 5 million cubic meters, and resulted in severe damage specifically to farmlands, houses, and infrastructure.\nCitation: Danilo Godone, Paolo Allasia, Luigi Borrelli, Giovanni Gullà (2020). UAV and Structure from Motion Approach to Monitor the Maierato Landslide Evolution. https://doi.org/10.3390/rs12061039",
+    "source_paper": {
+        "title": "UAV and Structure from Motion Approach to Monitor the Maierato Landslide Evolution",
+        "authors": "Danilo Godone, Paolo Allasia, Luigi Borrelli, Giovanni Gullà",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/rs12061039"
+    }
+}

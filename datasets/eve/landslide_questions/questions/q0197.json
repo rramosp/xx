@@ -1,0 +1,10 @@
+{
+    "question": "By calculating terrain slope and historical precipitation baselines, what was the total spatial extent of high-gradient topography (e.g., slopes > 15 degrees) in the Lisbon region that was exposed to extreme rainfall anomalies (exceeding the historical 90th percentile) during the year 2006?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Lisbon region, Portugal, Europe; 2006\nDatasets hint: A Digital Elevation Model (DEM) is required to derive terrain slope and identify vulnerable high-gradient areas. Additionally, a long-term gridded precipitation dataset is needed to compute historical rainfall statistics (to establish the 90th percentile baseline) and to measure the specific high-intensity and accumulated rainfall events over the study area during the year 2006.\nVerification: The paper validates this Earth observation analysis by documenting that 2006 was a critical year for slope instability in the Lisbon region, specifically confirming that high-intensity and long-lasting rainfall episodes acted as the primary trigger for the registered landslides. The vast majority of these mass movements are historically linked to the intersection of heavy rainfall and vulnerable terrain in this area.\nCitation: J. L. Zêzere, R. M. Trigo, M. Fragoso, S. C. Oliveira, R. A. C. Garcia (2008). Rainfall-triggered landslides in the Lisbon region over 2006 and relationships with the North Atlantic Oscillation. https://doi.org/10.5194/nhess-8-483-2008",
+    "source_paper": {
+        "title": "Rainfall-triggered landslides in the Lisbon region over 2006 and relationships with the North Atlantic Oscillation",
+        "authors": "J. L. Zêzere, R. M. Trigo, M. Fragoso, S. C. Oliveira, R. A. C. Garcia",
+        "year": 2008,
+        "url": "https://doi.org/10.5194/nhess-8-483-2008"
+    }
+}

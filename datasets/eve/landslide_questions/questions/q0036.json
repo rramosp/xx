@@ -1,0 +1,10 @@
+{
+    "question": "By evaluating multi-temporal changes in vegetation and surface reflectance indices, and restricting the analysis to vulnerable topographic gradients derived from elevation models, what was the spatial extent of the land cover disruption resulting from the January 2019 landslide in Pomarico, southern Italy, and how persistently were these surface anomalies detectable in the three to six months following the initial event?",
+    "remarks": "Topic: landslide impact\nRegion: Pomarico city, southern Italy, January 2019 to mid-2019\nDatasets hint: High-resolution multi-spectral optical imagery (to compute pre- and post-event vegetation/land cover indices over time) and a Digital Elevation Model (to calculate topographic slope and isolate plausible slope instability areas).\nVerification: The paper verifies the feasibility of this analysis by investigating the January 2019 Pomarico landslide using an advanced multi-temporal optical technique. The authors' findings confirm that analyzing multitemporal satellite-derived land cover changes can accurately map the landslide's spatial extent, and they explicitly note that the resulting surface anomalies and disrupted areas were identifiable not only immediately after the event but also persistently over the following few months.\nCitation: Valeria Satriano, Emanuele Ciancia, Carolina Filizzola, Nicola Genzano, Teodosio Lacava, Valerio Tramutoli (2023). Landslides Detection and Mapping with an Advanced Multi-Temporal Satellite Optical Technique. https://doi.org/10.3390/rs15030683",
+    "source_paper": {
+        "title": "Landslides Detection and Mapping with an Advanced Multi-Temporal Satellite Optical Technique",
+        "authors": "Valeria Satriano, Emanuele Ciancia, Carolina Filizzola, Nicola Genzano, Teodosio Lacava, Valerio Tramutoli",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs15030683"
+    }
+}

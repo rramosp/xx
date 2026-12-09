@@ -1,0 +1,10 @@
+{
+    "question": "By integrating multi-temporal high-resolution Synthetic Aperture Radar (SAR) imagery to extract surface displacement rates via Persistent Scatterer Interferometry, alongside Digital Elevation Models (DEM) to evaluate local topography and optical imagery to assess the dense vegetation cover, how many distinct kinematic slide units can be spatially delineated within the Canillo landslide complex in Andorra during the 2014–2018 observation period?",
+    "remarks": "Topic: landslide management\nRegion: Canillo, Andorra (Europe), 2014–2018\nDatasets hint: High-spatial resolution multi-temporal SAR imagery (to map millimeter-level surface displacement and persistent scatterers), a Digital Elevation Model (to extract slope and topographic context), and multispectral optical imagery (to map vegetation density and land cover, as decorrelation from vegetation heavily impacts the region).\nVerification: The excerpt explicitly verifies this by stating that the high density of valid persistent scatterers obtained through advanced methods revealed the complexity of the Canillo landslide structure, leading to the successful identification of \"three different slide units.\"\nCitation: Feng Zhao, Jordi J. Mallorqui, Rubén Iglesias, Josep A. Gili, Jordi Corominas (2018). Landslide Monitoring Using Multi-Temporal SAR Interferometry with Advanced Persistent Scatterers Identification Methods and Super High-Spatial Resolution TerraSAR-X Images. https://doi.org/10.3390/rs10060921",
+    "source_paper": {
+        "title": "Landslide Monitoring Using Multi-Temporal SAR Interferometry with Advanced Persistent Scatterers Identification Methods and Super High-Spatial Resolution TerraSAR-X Images",
+        "authors": "Feng Zhao, Jordi J. Mallorqui, Rubén Iglesias, Josep A. Gili, Jordi Corominas",
+        "year": 2018,
+        "url": "https://doi.org/10.3390/rs10060921"
+    }
+}

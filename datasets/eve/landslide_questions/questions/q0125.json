@@ -1,0 +1,10 @@
+{
+    "question": "By extracting the spatial distribution of rainfall-induced shallow landslides in Central Italy over the 2010–2022 period using multi-temporal optical satellite imagery, and intersecting these failure locations with topographic derivatives and agricultural land cover maps, what is the observable impact of soil tillage on slope instability compared to undisturbed soils, and what percentage reduction in effective soil cohesion does this agricultural impact represent?",
+    "remarks": "Topic: landslide impact\nRegion: Central Italy, 2010-2022\nDatasets hint: Time-series of high-resolution optical imagery (for mapping shallow landslides via vegetation removal or spectral change detection), a Digital Elevation Model (to extract slope and terrain parameters), land cover or agricultural use datasets (to distinguish cultivated/tilled areas from natural land), and precipitation data (to identify the heavy rainfall triggers).\nVerification: The paper verifies that soil tillage negatively impacts slope stability in Central Italy. Through heuristic modeling and back-analysis of observed landslides and failure probabilities, the authors found that unsustainable soil tillage in cultivated areas modifies the mechanical properties of the earth, specifically causing a 20 to 30% reduction in effective soil cohesion.\nCitation: Evelina Volpe, Stefano Luigi Gariano, Francesca Ardizzone, Federica Fiorucci, Diana Salciarini (2022). A Heuristic Method to Evaluate the Effect of Soil Tillage on Slope Stability: A Pilot Case in Central Italy. https://doi.org/10.3390/land11060912",
+    "source_paper": {
+        "title": "A Heuristic Method to Evaluate the Effect of Soil Tillage on Slope Stability: A Pilot Case in Central Italy",
+        "authors": "Evelina Volpe, Stefano Luigi Gariano, Francesca Ardizzone, Federica Fiorucci, Diana Salciarini",
+        "year": 2022,
+        "url": "https://doi.org/10.3390/land11060912"
+    }
+}

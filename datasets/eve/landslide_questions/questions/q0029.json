@@ -1,0 +1,10 @@
+{
+    "question": "By combining multi-temporal Synthetic Aperture Radar (SAR) phase data to compute ground deformation time series and a Digital Elevation Model (DEM) to isolate the topographic slopes of the northwestern side of Mt. Epomeo, what was the daily rate of subsidence acceleration triggered by the August 21, 2017 earthquake on Ischia Island, and how many months did it take for this slope instability to stabilize back to pre-event velocity levels?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Ischia Island (specifically Mt. Epomeo), Italy, spanning the period before and after the August 21, 2017 earthquake (up to mid-2018).\nDatasets hint: Answering this question requires multi-temporal Synthetic Aperture Radar (SAR) imagery to perform differential interferometry (InSAR) and extract vertical displacement time series, along with a Digital Elevation Model (DEM) to identify the specific slope orientation and terrain characteristics of the target mountain.\nVerification: The paper verifies this by stating that the northwestern side of Mt. Epomeo experiences the highest subsidence, and that the ground displacement time series shows an acceleration of subsidence following the Mw 3.9 earthquake on August 21, 2017. Specifically, the displacement rate accelerated to 0.12 mm/day and took 6 months to return to the pre-earthquake baseline level of 0.03 mm/day.\nCitation: Lisa Beccaro, Cristiano Tolomei, Roberto Gianardi, Vincenzo Sepe, Marina Bisson, Laura Colini, Riccardo De Ritis, Claudia Spinetti (2021). Multitemporal and Multisensor InSAR Analysis for Ground Displacement Field Assessment at Ischia Volcanic Island (Italy). https://doi.org/10.3390/rs13214253",
+    "source_paper": {
+        "title": "Multitemporal and Multisensor InSAR Analysis for Ground Displacement Field Assessment at Ischia Volcanic Island (Italy)",
+        "authors": "Lisa Beccaro, Cristiano Tolomei, Roberto Gianardi, Vincenzo Sepe, Marina Bisson, Laura Colini, Riccardo De Ritis, Claudia Spinetti",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/rs13214253"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "What were the precise temporal breakpoints indicating the 2016 reactivation phases of the Vögelsberg landslide in Tyrol, Austria, as derived from surface displacement time series, and how do these kinematic shifts correlate temporally with local precipitation anomalies and snowmelt events during that period?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Vögelsberg landslide, Wattens, Tyrol, Austria, focusing on the period around its reactivation in 2016\nDatasets hint: Answering this question requires a time series of Synthetic Aperture Radar (SAR) imagery to compute surface deformation via multi-temporal interferometry (MT-InSAR), a Digital Elevation Model (DEM) for topographic phase removal and terrain analysis, and gridded meteorological datasets (precipitation, temperature, or snow water equivalent) to calculate local rainfall and snowmelt accumulation.\nVerification: The paper verifies that applying time-series analysis techniques (specifically BFAST) to multi-temporal InSAR data successfully identifies seasonality, trends, and discrete breakpoints corresponding to the 2016 reactivation phases of the Vögelsberg rockslide. Furthermore, the authors' findings confirm that these detected kinematic shifts directly correlate with the primary climatic triggering factors: heavy rain and snow melting.\nCitation: Filippo Vecchiotti, Anna Sara Amabile, Salvatore Clemente, Marc Ostermann, Gianfranco Nicodemo, Dario Peduto (2022). Kinematic and Geometric Characterization of the Vögelsberg Rockslide (Tyrol, Austria) by Means of MT-InSAR Data. https://doi.org/10.3390/geosciences12070256",
+    "source_paper": {
+        "title": "Kinematic and Geometric Characterization of the Vögelsberg Rockslide (Tyrol, Austria) by Means of MT-InSAR Data",
+        "authors": "Filippo Vecchiotti, Anna Sara Amabile, Salvatore Clemente, Marc Ostermann, Gianfranco Nicodemo, Dario Peduto",
+        "year": 2022,
+        "url": "https://doi.org/10.3390/geosciences12070256"
+    }
+}

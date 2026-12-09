@@ -1,0 +1,10 @@
+{
+    "question": "What were the spatial extents of the upstream channeled erosive processes and the downstream urban flooding in Abbadia San Salvatore (Mt. Amiata, Italy) resulting from the debris flow of July 27–28, 2019, and how can the triggering conditions of this event be characterized by integrating precipitation accumulation data with catchment topography?",
+    "remarks": "Topic: landslide impact\nRegion: Abbadia San Salvatore (Mt. Amiata), Italy; July 27–28, 2019\nDatasets hint: Meteorological/precipitation datasets to quantify the intensity and accumulation of the extreme rainfall; a Digital Elevation Model (DEM) to delineate the catchment area and compute slope variations; and pre- and post-event high-resolution optical or SAR satellite imagery to detect topographic/land cover changes associated with upstream erosion and map the flood inundation footprint within the village.\nVerification: The paper's findings verify that an extreme rainfall event on July 27–28, 2019, triggered a debris flow in the Mt. Amiata catchment. This event resulted in a specific sequence of impacts: a channeled erosive process just upstream of Abbadia San Salvatore, the obstruction of a culvert at the entrance to the urban area, and the subsequent flooding of the village.\nCitation: Michele Amaddii, Giorgio Rosatti, Daniel Zugliani, Lorenzo Marzini, Leonardo Disperati (2022). Back-Analysis of the Abbadia San Salvatore (Mt. Amiata, Italy) Debris Flow of 27–28 July 2019: An Integrated Multidisciplinary Approach to a Challenging Case Study. https://doi.org/10.3390/geosciences12100385",
+    "source_paper": {
+        "title": "Back-Analysis of the Abbadia San Salvatore (Mt. Amiata, Italy) Debris Flow of 27–28 July 2019: An Integrated Multidisciplinary Approach to a Challenging Case Study",
+        "authors": "Michele Amaddii, Giorgio Rosatti, Daniel Zugliani, Lorenzo Marzini, Leonardo Disperati",
+        "year": 2022,
+        "url": "https://doi.org/10.3390/geosciences12100385"
+    }
+}

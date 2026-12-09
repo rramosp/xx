@@ -1,0 +1,10 @@
+{
+    "question": "By integrating multi-temporal digital terrain data with derived topographic slope and historical land cover maps, what was the maximum surface displacement recorded at the active Doren landslide in Austria between 2003 and 2012, and how does the spatial distribution of this movement vary across the affected terrain?",
+    "remarks": "Topic: landslide management\nRegion: Doren, Vorarlberg, Austria (2003 - 2012)\nDatasets hint: Multi-temporal high-resolution Digital Terrain Models (DTMs) or airborne LiDAR-derived elevation data for the years 2003 and 2012 to compute 3D motion vectors or volumetric changes. Historical optical satellite imagery or land cover datasets are also required to map the local vegetation context and terrain features intersecting the active displacement zones.\nVerification: The paper verifies both the maximum magnitude and the heterogeneous spatial distribution of the movement. It explicitly states that the differential motion pattern of the Doren landslide revealed parts of the landslide experiencing displacements of up to 10 meters between 2003 and 2012, whereas other adjacent sections remained completely stable and unchanged over the same multi-year period.\nCitation: Sajid Ghuffar, Balázs Székely, Andreas Roncat, Norbert Pfeifer (2013). Landslide Displacement Monitoring Using 3D Range Flow on Airborne and Terrestrial LiDAR Data. https://doi.org/10.3390/rs5062720",
+    "source_paper": {
+        "title": "Landslide Displacement Monitoring Using 3D Range Flow on Airborne and Terrestrial LiDAR Data",
+        "authors": "Sajid Ghuffar, Balázs Székely, Andreas Roncat, Norbert Pfeifer",
+        "year": 2013,
+        "url": "https://doi.org/10.3390/rs5062720"
+    }
+}

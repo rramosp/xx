@@ -1,0 +1,10 @@
+{
+    "question": "Assess the spatial impact of the March 2018 landslide in Hrvatska Kostajnica, Croatia, by computing ground displacement and coherence loss from pre- and post-event Synthetic Aperture Radar (SAR) imagery to delineate the failure extent, and intersecting this deformation mask with built-up footprints extracted from pre-event high-resolution optical imagery. Based on this spatial intersection, did the primary landslide displacement zone directly impact residential infrastructure?",
+    "remarks": "Topic: landslide impact\nRegion: Hrvatska Kostajnica, Croatia; March 2018\nDatasets hint: Pre- and post-event Synthetic Aperture Radar (SAR) imagery (for DInSAR displacement and coherence loss mapping), high-resolution optical imagery (for pre-event residential building extraction), and a Digital Elevation Model (DEM) to assist with topographic phase correction during SAR processing.\nVerification: The Earth observation analysis will confirm a direct intersection between the landslide displacement zone and built infrastructure, which is verified by the paper's explicit finding that the March 2018 landslide in Hrvatska Kostajnica \"completely destroyed multiple households.\"\nCitation: Laszlo Podolszki, Ivan Kosović, Tomislav Novosel, Tomislav Kurečić (2021). Multi-Level Sensing Technologies in Landslide Research—Hrvatska Kostajnica Case Study, Croatia. https://doi.org/10.3390/s22010177",
+    "source_paper": {
+        "title": "Multi-Level Sensing Technologies in Landslide Research—Hrvatska Kostajnica Case Study, Croatia",
+        "authors": "Laszlo Podolszki, Ivan Kosović, Tomislav Novosel, Tomislav Kurečić",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/s22010177"
+    }
+}

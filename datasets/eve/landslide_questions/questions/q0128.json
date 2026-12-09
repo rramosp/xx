@@ -1,0 +1,10 @@
+{
+    "question": "By performing geomorphometric analysis and topographic differencing on multitemporal digital elevation datasets and historical optical imagery spanning 1999 to 2014, what is the total spatial extent and distribution of cliff mass movement events (rockfalls) along the coastal segment of Ribeira d'Ilha beach in Mafra, Portugal?",
+    "remarks": "Topic: landslide impact\nRegion: Ribeira d'Ilha beach, Mafra, Portugal, 1999-2014\nDatasets hint: High-resolution multitemporal Digital Elevation Models (DEMs) or airborne LiDAR to calculate topographic differences (elevation loss), historical high-resolution optical imagery to visually validate bare-earth cliff changes, and coastal boundary vector layers to constrain the analysis specifically to the cliff face.\nVerification: The paper confirms that rockfalls and mass movements can be accurately mapped at this location, as the authors successfully compiled a detailed mass movement inventory for the 1999-2014 period using multitemporal geospatial comparisons of the cliff wall.\nCitation: P. Redweik, R. Matildes, F. Marques (2019). GEOSPATIAL MODEL FOR LARGE SCALE SEA CLIFF ROCKFALL SUSCEPTIBILITY MAPPING. https://doi.org/10.5194/isprs-archives-xlii-3-w8-341-2019",
+    "source_paper": {
+        "title": "GEOSPATIAL MODEL FOR LARGE SCALE SEA CLIFF ROCKFALL SUSCEPTIBILITY MAPPING",
+        "authors": "P. Redweik, R. Matildes, F. Marques",
+        "year": 2019,
+        "url": "https://doi.org/10.5194/isprs-archives-xlii-3-w8-341-2019"
+    }
+}

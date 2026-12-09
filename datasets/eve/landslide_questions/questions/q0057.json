@@ -1,0 +1,10 @@
+{
+    "question": "By deriving a landslide inventory from pre- and post-event satellite imagery, how do landslides triggered by the November 17, 2015 earthquake on Lefkada Island, Greece, spatially distribute across varying classes of elevation, slope angle, slope aspect, land cover, geology, and proximity to fault lines and main roads?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Lefkada Island, Greece (November 2015)\nDatasets hint: Pre- and post-earthquake optical satellite imagery (for manual or automated landslide extraction), a Digital Elevation Model (for deriving elevation, slope angle, and slope aspect), categorical land cover datasets, geological/fault line vector maps, and road network vector data.\nVerification: The paper confirms that an active spatial relationship exists between the landslides triggered by the November 17, 2015 earthquake and these specific eight geo-environmental factors. The authors verified that combining a satellite-derived landslide inventory with these environmental layers in a GIS framework successfully identifies underlying correlations, which they utilized to generate reliable landslide susceptibility maps.\nCitation: Christos Polykretis, Kleomenis Kalogeropoulos, Panagiotis Andreopoulos, Antigoni Faka, Andreas Tsatsaris, Christos Chalkias (2019). Comparison of Statistical Analysis Models for Susceptibility Assessment of Earthquake-Triggered Landslides: A Case Study from 2015 Earthquake in Lefkada Island. https://doi.org/10.3390/geosciences9080350",
+    "source_paper": {
+        "title": "Comparison of Statistical Analysis Models for Susceptibility Assessment of Earthquake-Triggered Landslides: A Case Study from 2015 Earthquake in Lefkada Island",
+        "authors": "Christos Polykretis, Kleomenis Kalogeropoulos, Panagiotis Andreopoulos, Antigoni Faka, Andreas Tsatsaris, Christos Chalkias",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/geosciences9080350"
+    }
+}

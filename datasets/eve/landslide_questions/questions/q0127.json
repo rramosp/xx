@@ -1,0 +1,10 @@
+{
+    "question": "Using a bivariate statistical method to correlate terrain attributes derived from digital elevation data (such as slope and aspect) with historical mass movement records to create a susceptibility model, and subsequently integrating this model with spatiotemporal triggering factors like historical seismic activity and rainfall patterns up to 2024, what is the total area (in square kilometers) and the percentage of the study area classified as having a high to very high mass movement hazard in the shoreline of the Intertidal Complex of El Grove (Pontevedra, Galicia) and the municipalities of Sanxenxo and A Illa de Arousa?",
+    "remarks": "Topic: landslide-related disaster management\nRegion: Shoreline of the Intertidal Complex of El Grove, Sanxenxo, and A Illa de Arousa (Pontevedra, Galicia, Spain), analyzing historical records up to 2024\nDatasets hint: This analysis would require a high-resolution Digital Elevation Model (DEM) to extract inherent topographical variables (slope, elevation, aspect), meteorological datasets to capture heavy rainfall triggers, seismic hazard catalogs for earthquake triggers, and a geolocated inventory of historical mass movements to calculate intermediate susceptibility weights.\nVerification: The paper states that by combining the susceptibility model with triggering factors (rainfall and earthquake), 34.1% (32.06 km^2) of the study area is found to be in the high and very high hazard category, especially in the municipalities of El Grove, Sanxenxo, and A Illa de Arousa.\nCitation: Joaquín Andrés Valencia Ortiz, Carlos Enrique Nieto, Antonio Miguel Martínez-Graña (2024). Evaluation of Mass Movement Hazard in the Shoreline of the Intertidal Complex of El Grove (Pontevedra, Galicia). https://doi.org/10.3390/rs16132478",
+    "source_paper": {
+        "title": "Evaluation of Mass Movement Hazard in the Shoreline of the Intertidal Complex of El Grove (Pontevedra, Galicia)",
+        "authors": "Joaquín Andrés Valencia Ortiz, Carlos Enrique Nieto, Antonio Miguel Martínez-Graña",
+        "year": 2024,
+        "url": "https://doi.org/10.3390/rs16132478"
+    }
+}

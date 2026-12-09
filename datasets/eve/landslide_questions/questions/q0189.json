@@ -1,0 +1,10 @@
+{
+    "question": "By integrating time-series precipitation data to identify periods of rainfall culmination, alongside historical optical imagery and digital elevation models to map geomorphological changes between 2000 and 2011, what is the spatial correlation between the initiation sites of recent deep-seated mass movements and the locations of historical slope failures in the anthropogenic slopes of the Sramnicky Brook valley (Krušné Hory Mountains, Czech Republic)?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Sramnicky Brook valley, Krušné Hory Mountains, Czech Republic (2000–2011)\nDatasets hint: Historical high-resolution optical imagery (for visual identification of scarp features and surface disruption), Digital Elevation Models (to derive slope, terrain morphology, and delineate pre-existing landslide complexes), and historical precipitation time-series data (to extract localized extreme rainfall events and culminations).\nVerification: The paper verifies that there is a complete spatial overlap, explicitly stating that \"all of the slope failures that have occurred here have originated at former slope failure sites\" and that their development is heavily influenced by rainfall culminations.\nCitation: J. Burda, L. Žižka, J. Dohnal (2011). Monitoring of recent mass movement activity in anthropogenic slopes of the Krušné Hory Mountains (Czech Republic). https://doi.org/10.5194/nhess-11-1463-2011",
+    "source_paper": {
+        "title": "Monitoring of recent mass movement activity in anthropogenic slopes of the Krušné Hory Mountains (Czech Republic)",
+        "authors": "J. Burda, L. Žižka, J. Dohnal",
+        "year": 2011,
+        "url": "https://doi.org/10.5194/nhess-11-1463-2011"
+    }
+}

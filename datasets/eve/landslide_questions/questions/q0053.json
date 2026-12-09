@@ -1,0 +1,10 @@
+{
+    "question": "By deriving line-of-sight surface deformation rates from C-band synthetic aperture radar imagery collected between late 2014 and early 2017, and spatially intersecting these displacement velocities with building footprint datasets and high-resolution topography, what is the maximum annual deformation rate affecting urban infrastructure in Arcos de la Frontera, southern Spain, and which specific neighborhood exhibits the highest concentration of these slow-moving landslide displacements?",
+    "remarks": "Topic: landslide impact\nRegion: Arcos de la Frontera, Andalusia, southern Spain (2014-2017)\nDatasets hint: Time-series of C-band Synthetic Aperture Radar (SAR) imagery for interferometric (InSAR) processing to derive displacement velocities, a Digital Elevation Model (DEM) for topographic phase removal and slope assessment, and spatial vector datasets of building footprints or high-resolution urban land cover.\nVerification: The findings in the paper verify the answer: the authors measured maximum deformation rates of 4 cm/year in the line-of-sight (LOS) of the satellite, and found that these displacements predominantly affect the newly-developed neighborhood of La Verbena, where 93% of the analyzed building blocks present high vulnerability.\nCitation: Marta Béjar-Pizarro, Davide Notti, Rosa M. Mateos, Pablo Ezquerro, Giuseppe Centolanza, Gerardo Herrera, Guadalupe Bru, Margarita Sanabria, Lorenzo Solari, Javier Duro, José Fernández (2017). Mapping Vulnerable Urban Areas Affected by Slow-Moving Landslides Using Sentinel-1 InSAR Data. https://doi.org/10.3390/rs9090876",
+    "source_paper": {
+        "title": "Mapping Vulnerable Urban Areas Affected by Slow-Moving Landslides Using Sentinel-1 InSAR Data",
+        "authors": "Marta Béjar-Pizarro, Davide Notti, Rosa M. Mateos, Pablo Ezquerro, Giuseppe Centolanza, Gerardo Herrera, Guadalupe Bru, Margarita Sanabria, Lorenzo Solari, Javier Duro, José Fernández",
+        "year": 2017,
+        "url": "https://doi.org/10.3390/rs9090876"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "Generate a spatial landslide susceptibility assessment for the Euganean Hills Regional Park in northeastern Italy for the period around 2010. To do this, calculate intermediate morphometric variables (slope, profile curvature, and plan curvature) from a digital elevation model, derive proximity rasters for distance to roads and rivers, and combine these with historical land use data. Upon analyzing the spatial correlation between these input factors and historical landslide occurrences using a probabilistic approach, which two morphometric factors emerge as the most critical predictors that implicitly compensate for the absence of lithologic and structural data?",
+    "remarks": "Topic: landslide management\nRegion: Euganean Hills Regional Park, Veneto Region, Italy (circa 2010)\nDatasets hint: A Digital Elevation Model (DEM) is required to derive continuous morphometric variables (elevation, slope, and curvatures). Additionally, historical land cover/land use maps, and geospatial vector datasets representing road and river networks are needed to compute distance-based non-morphometric factors.\nVerification: The paper verifies the outcome of this analysis by explicitly concluding that within the simple probabilistic susceptibility approach, specific morphometric factors—namely \"elevation and slope angle\"—are the most important because they implicitly incorporate the missing lithologic and structural data required for evaluating susceptibility in this specific region.\nCitation: M. Floris, M. Iafelice, C. Squarzoni, L. Zorzi, A. De Agostini, R. Genevois (2011). Using online databases for landslide susceptibility assessment: an example from the Veneto Region (northeastern Italy). https://doi.org/10.5194/nhess-11-1915-2011",
+    "source_paper": {
+        "title": "Using online databases for landslide susceptibility assessment: an example from the Veneto Region (northeastern Italy)",
+        "authors": "M. Floris, M. Iafelice, C. Squarzoni, L. Zorzi, A. De Agostini, R. Genevois",
+        "year": 2011,
+        "url": "https://doi.org/10.5194/nhess-11-1915-2011"
+    }
+}

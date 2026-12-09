@@ -1,0 +1,10 @@
+{
+    "question": "By assessing pre- and post-event surface reflectance changes to map sediment deposits, and overlaying these alterations with topographic catchment boundaries and local infrastructure networks in the Val Canale Valley (Malborghetto-Valbruna, Italy) for the period surrounding August 29, 2003, which major highway is identified as being inundated by the debris flow?",
+    "remarks": "Topic: landslide impact\nRegion: Val Canale Valley (Municipality of Malborghetto-Valbruna), Italy, surrounding August 29, 2003\nDatasets hint: Pre- and post-event multispectral optical imagery or SAR data (to calculate surface change/vegetation loss indices), a Digital Elevation Model (to delineate tributary catchments and drainage networks in the Fella watershed), and an infrastructure/transportation vector dataset (to intersect the debris deposit extent with the road network).\nVerification: An Earth observation analysis would reveal severe surface alterations intersecting the primary highway in this catchment. This is verified by the paper's findings, which explicitly state that during the flood event on August 29, 2003, the tributary river overflowed and a large amount of debris-flow deposit inundated the A23 Highway, covering both lanes.\nCitation: M. A. Boniello, C. Calligaris, R. Lapasin, L. Zini (2010). Rheological investigation and simulation of a debris-flow event in the Fella watershed. https://doi.org/10.5194/nhess-10-989-2010",
+    "source_paper": {
+        "title": "Rheological investigation and simulation of a debris-flow event in the Fella watershed",
+        "authors": "M. A. Boniello, C. Calligaris, R. Lapasin, L. Zini",
+        "year": 2010,
+        "url": "https://doi.org/10.5194/nhess-10-989-2010"
+    }
+}

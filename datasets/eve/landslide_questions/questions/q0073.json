@@ -1,0 +1,10 @@
+{
+    "question": "By applying Digital Elevation Model (DEM) differencing and satellite radar interferometry (InSAR), what was the spatial extent of surface subsidence and the volumetric loss due to registered rock collapses in the active \"Ruines\" zone of the Séchilienne landslide (Isère, France) between 2004 and 2007, and how do the resulting 3D displacement patterns highlight structurally controlled block rearrangements?",
+    "remarks": "Topic: landslide management\nRegion: Séchilienne landslide, Isère, France (Romanche valley), from 2004 to 2007\nDatasets hint: Multi-temporal high-resolution Digital Elevation Models (DEMs) or 3D point cloud data (for volumetric differencing), Synthetic Aperture Radar (SAR) imagery (for InSAR-based subsidence and displacement mapping), and high-resolution optical imagery (for delineating structural lineaments and the active landslide boundaries).\nVerification: The findings in the paper verify that between 2004 and 2007, the \"Ruines\" zone of the Séchilienne landslide experienced active and complex 3D displacements. The authors used sequential Terrestrial Laser Scanner (TLS) data to measure these displacements, successfully calculating the volume of registered collapses and identifying spatial patterns of subsidence and toppling, which confirmed that block rearrangements are strongly linked to the geological structural settings.\nCitation: Johan Kasperski, Christophe Delacourt, Pascal Allemand, Pierre Potherat, Marion Jaud, Eric Varrel (2010). Application of a Terrestrial Laser Scanner (TLS) to the Study of the Séchilienne Landslide (Isère, France). https://doi.org/10.3390/rs122785",
+    "source_paper": {
+        "title": "Application of a Terrestrial Laser Scanner (TLS) to the Study of the Séchilienne Landslide (Isère, France)",
+        "authors": "Johan Kasperski, Christophe Delacourt, Pascal Allemand, Pierre Potherat, Marion Jaud, Eric Varrel",
+        "year": 2010,
+        "url": "https://doi.org/10.3390/rs122785"
+    }
+}

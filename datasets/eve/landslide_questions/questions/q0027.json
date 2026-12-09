@@ -1,0 +1,10 @@
+{
+    "question": "By integrating post-event optical satellite imagery to map new slope failures, pre-event land cover classifications, topographic data, and meteorological precipitation grids, what is the spatial relationship between landslide density and predisposing topographic and land use factors following the May 16-17, 2023 heavy rainfall event in the Emilia-Romagna region of Italy, and which specific land cover categories hosted the highest frequency of these landslides?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Emilia-Romagna region, Italy, May 2023\nDatasets hint: High-resolution optical satellite imagery (for pre- and post-event mapping of landslide scars), a Digital Elevation Model (DEM) to derive slope steepness gradients, regional land cover classification datasets to delineate pre-event land use types, and gridded precipitation datasets to confirm the spatial extent of the heavy rainfall event.\nVerification: The paper provides a comprehensive inventory of 47,523 landslides triggered during the May 2023 rainfall events in Emilia-Romagna. It verifies the spatial relationship and land cover correlation by concluding that landslides occurred most frequently on steeper slopes and specifically within the land use categories of \"bare rocks and badlands\" and \"woodlands\".\nCitation: Maria Francesca Ferrario, Franz Livio (2023). Rapid Mapping of Landslides Induced by Heavy Rainfall in the Emilia-Romagna (Italy) Region in May 2023. https://doi.org/10.3390/rs16010122",
+    "source_paper": {
+        "title": "Rapid Mapping of Landslides Induced by Heavy Rainfall in the Emilia-Romagna (Italy) Region in May 2023",
+        "authors": "Maria Francesca Ferrario, Franz Livio",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs16010122"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "To assess the hydrometeorological triggers of shallow landslides, how did the combined water input from intense rainfall and active snowmelt distribute spatially across steep topographic terrain (e.g., >20 degree slopes) in the upper Gudbrandsdalen valley, South-Eastern Norway, during the critical landslide triggering events of June 10, 2011, and May 22, 2013?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Upper Gudbrandsdalen valley, South-Eastern Norway; June 10, 2011, and May 22, 2013\nDatasets hint: A Digital Elevation Model (DEM) is required to calculate topographic slope and delineate local drainage areas. Additionally, daily or sub-daily gridded precipitation datasets and snow water equivalent (SWE) or snow cover datasets are needed to calculate the total hydrometeorological water input (rainfall plus snowmelt) during the specified time periods.\nVerification: The paper verifies that the upper Gudbrandsdalen valley is highly susceptible to shallow landslides and explicitly confirms that the interaction of these hydrometeorological processes (precipitation and snowmelt) over the local terrain successfully triggered numerous landslides on these two specific dates (June 10, 2011, and May 22, 2013).\nCitation: Luca Schilirò, José Cepeda, Graziella Devoli, Luca Piciullo (2021). Regional Analyses of Rainfall-Induced Landslide Initiation in Upper Gudbrandsdalen (South-Eastern Norway) Using TRIGRS Model. https://doi.org/10.3390/geosciences11010035",
+    "source_paper": {
+        "title": "Regional Analyses of Rainfall-Induced Landslide Initiation in Upper Gudbrandsdalen (South-Eastern Norway) Using TRIGRS Model",
+        "authors": "Luca Schilirò, José Cepeda, Graziella Devoli, Luca Piciullo",
+        "year": 2021,
+        "url": "https://doi.org/10.3390/geosciences11010035"
+    }
+}

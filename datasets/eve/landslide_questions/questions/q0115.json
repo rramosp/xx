@@ -1,0 +1,10 @@
+{
+    "question": "Using pre- and post-event high-resolution optical satellite imagery combined with digital elevation data centered around the 8 June 2008 Movri Mountain earthquake, what is the total number of distinct landslides mapped on the western slopes of Skolis Mountain, Greece, and into what specific morphological categories can they be classified based on their length-to-width aspect ratio?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Skolis Mountain, Northwest Peloponnese, Greece; specifically surrounding the 8 June 2008 earthquake event and incorporating historical periods up to 72 years prior.\nDatasets hint: High-resolution multispectral optical imagery (to delineate landslide perimeters, track channel migrations, and measure length/width pre- and post-event) and a Digital Elevation Model (DEM) to calculate height variations, reach angles, and slope parameters.\nVerification: The paper verifies this analysis by stating that a total of 89 landslides were recognized on the west slopes of the Skolis Mountains. Furthermore, it confirms that by calculating the aspect ratio (length to width), these mapped landslides can be classified into three distinct types: I, J, and \\(\\Delta\\).\nCitation: Aspasia Litoseliti, Ioannis K. Koukouvelas, Konstantinos G. Nikolakopoulos, Vasiliki Zygouri (2020). An Event-Based Inventory Approach in Landslide Hazard Assessment: The Case of the Skolis Mountain, Northwest Peloponnese, Greece. https://doi.org/10.3390/ijgi9070457",
+    "source_paper": {
+        "title": "An Event-Based Inventory Approach in Landslide Hazard Assessment: The Case of the Skolis Mountain, Northwest Peloponnese, Greece",
+        "authors": "Aspasia Litoseliti, Ioannis K. Koukouvelas, Konstantinos G. Nikolakopoulos, Vasiliki Zygouri",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/ijgi9070457"
+    }
+}

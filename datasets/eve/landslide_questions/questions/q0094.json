@@ -1,0 +1,10 @@
+{
+    "question": "By integrating co-event differential SAR interferometry, daily precipitation datasets, and pre-event optical vegetation indices for the Limassol and Paphos districts of Cyprus during February 2019, how do extreme rainfall patterns, baseline vegetation density, and rapid ground deformation velocities impact the interferometric phase coherence and the overall accuracy of the estimated vertical ground displacements during these fast-moving landslides?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Limassol and Paphos Districts, Cyprus, February 2019\nDatasets hint: Synthetic Aperture Radar (SAR) imagery for generating co-event differential interferograms and coherence maps, gridded meteorological/precipitation data to quantify the heavy rainfall trigger, and optical imagery to calculate pre-event vegetation indices (e.g., NDVI) for assessing slope cover.\nVerification: The paper verifies that using DInSAR under these specific conditions (heavy rainfall, sparse vegetation, and fast-moving ground deformation) leads to temporal phase aliasing and significant coherence loss. Ultimately, these combined factors result in a severe underestimation of the actual ground deformation that occurred during the February 2019 landslide events in Cyprus.\nCitation: Marios Tzouvaras, Chris Danezis, Diofantos G. Hadjimitsis (2020). Differential SAR Interferometry Using Sentinel-1 Imagery-Limitations in Monitoring Fast Moving Landslides: The Case Study of Cyprus. https://doi.org/10.3390/geosciences10060236",
+    "source_paper": {
+        "title": "Differential SAR Interferometry Using Sentinel-1 Imagery-Limitations in Monitoring Fast Moving Landslides: The Case Study of Cyprus",
+        "authors": "Marios Tzouvaras, Chris Danezis, Diofantos G. Hadjimitsis",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/geosciences10060236"
+    }
+}

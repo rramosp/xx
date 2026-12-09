@@ -1,0 +1,10 @@
+{
+    "question": "Calculate the surface displacement time-series for deep-seated landslides in north-western Slovenia between January 2019 and October 2020. Extract matching satellite-derived precipitation time-series data to compute the correlation between heavy rainfall events and displacement acceleration. Based on this correlation analysis, does the kinematic response to precipitation occur uniformly across the entire body of the landslide, or does it display distinct spatial variability?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: North-western Slovenia, 2019-2020\nDatasets hint: Time-series Synthetic Aperture Radar (SAR) imagery for deriving surface deformation (via InSAR), a high-resolution Digital Elevation Model (DEM) for topographic phase removal, and satellite-based precipitation estimates to extract rainfall time-series.\nVerification: The study verifies that the displacement response to precipitation exhibits distinct spatial variability (heterogeneity). The authors' continuous monitoring explicitly correlated displacement with precipitation to \"reveal how different parts of the landslide react to rainfall,\" indicating that the kinematic response is not uniform across the landslide body.\nCitation: Ela Šegina, Tina Peternel, Tilen Urbančič, Eugenio Realini, Matija Zupan, Jernej Jež, Stefano Caldera, Andrea Gatti, Giulio Tagliaferro, Angelo Consoli, Joaquín Reyes González, Mateja Jemec Auflič (2020). Monitoring Surface Displacement of a Deep-Seated Landslide by a Low-Cost and near Real-Time GNSS System. https://doi.org/10.3390/rs12203375",
+    "source_paper": {
+        "title": "Monitoring Surface Displacement of a Deep-Seated Landslide by a Low-Cost and near Real-Time GNSS System",
+        "authors": "Ela Šegina, Tina Peternel, Tilen Urbančič, Eugenio Realini, Matija Zupan, Jernej Jež, Stefano Caldera, Andrea Gatti, Giulio Tagliaferro, Angelo Consoli, Joaquín Reyes González, Mateja Jemec Auflič",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/rs12203375"
+    }
+}

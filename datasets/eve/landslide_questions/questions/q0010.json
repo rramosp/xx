@@ -1,0 +1,10 @@
+{
+    "question": "By extracting historical cliff-line positions from multi-temporal optical imagery between 1978 and 2021, and computing a Digital Elevation Model of Difference (DoD) between 2012 and 2021, what is the maximum coastal cliff-top retreat distance in the northernmost sector (Trave) of the Conero Regional Park (Ancona, Italy), and how does the spatial distribution of this retreat correlate with the coastal areas showing the highest surface elevation loss?",
+    "remarks": "Topic: landslide impact\nRegion: Trave sector, Conero Regional Park (Ancona, Italy), spanning the periods 1978–2021 and 2012–2021.\nDatasets hint: High-resolution historical optical imagery or aerial orthophotos to delineate the cliff edge at different timesteps, alongside multi-temporal high-resolution elevation datasets (such as a baseline DTM and a subsequent DSM) to compute elevation change.\nVerification: The paper states that for the northernmost sector (Trave), a maximum cliff-top erosion/retreat of up to 40 m occurred over the 40-year period from 1978 to 2021. Additionally, the paper's comparison of a 2012 DTM and a 2021 DSM confirms a good spatial agreement between the horizontal retreat areas and the coastal sections characterized by high values of surface elevation loss in the DEM of Difference (DoD).\nCitation: Nicola Fullin, Enrico Duo, Stefano Fabbri, Mirko Francioni, Monica Ghirotti, Paolo Ciavola (2023). Quantitative Characterization of Coastal Cliff Retreat and Landslide Processes at Portonovo–Trave Cliffs (Conero, Ancona, Italy) Using Multi-Source Remote Sensing Data. https://doi.org/10.3390/rs15174120",
+    "source_paper": {
+        "title": "Quantitative Characterization of Coastal Cliff Retreat and Landslide Processes at Portonovo–Trave Cliffs (Conero, Ancona, Italy) Using Multi-Source Remote Sensing Data",
+        "authors": "Nicola Fullin, Enrico Duo, Stefano Fabbri, Mirko Francioni, Monica Ghirotti, Paolo Ciavola",
+        "year": 2023,
+        "url": "https://doi.org/10.3390/rs15174120"
+    }
+}

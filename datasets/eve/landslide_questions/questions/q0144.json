@@ -1,0 +1,10 @@
+{
+    "question": "How does the estimated population exposed to high landslide susceptibility zones in Portugal (for the 2011 period) differ when calculated using direct spatial overlap of basic census units compared to a dasymetric mapping approach that distributes population data into satellite-derived residential building footprints?",
+    "remarks": "Topic: landslide impact\nRegion: Portugal, 2011\nDatasets hint: This analysis requires a Digital Elevation Model (DEM) to derive slope and terrain parameters for defining landslide susceptibility zones, high-resolution optical satellite imagery (or publicly available derived vector datasets) to map residential building footprints, and geospatial census tract polygons containing population counts for the study period.\nVerification: The paper's findings verify that estimating exposure using basic census units overestimates the number of inhabitants living in the highest landslide susceptibility classes compared to the dasymetric approach. The dasymetric cartography method, which utilizes building footprints to increase spatial resolution, provides a more accurate and constrained assessment of the potentially exposed population.\nCitation: Ricardo A. C. Garcia, Sérgio C. Oliveira, José L. Zêzere (2016). Assessing population exposure for landslide risk analysis using dasymetric cartography. https://doi.org/10.5194/nhess-16-2769-2016",
+    "source_paper": {
+        "title": "Assessing population exposure for landslide risk analysis using dasymetric cartography",
+        "authors": "Ricardo A. C. Garcia, Sérgio C. Oliveira, José L. Zêzere",
+        "year": 2016,
+        "url": "https://doi.org/10.5194/nhess-16-2769-2016"
+    }
+}

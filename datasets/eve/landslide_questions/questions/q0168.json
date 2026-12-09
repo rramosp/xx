@@ -1,0 +1,10 @@
+{
+    "question": "By analyzing high-frequency satellite precipitation estimates, digital elevation models, and optical imagery to detect landslide scars, alongside geospatial lithology and soil maps for Calabria, southern Italy, during the period 2000 to 2013, what are the regional empirical cumulated event rainfall and rainfall duration (ED) lower-bound thresholds required to trigger shallow landslides across different soil and lithological subdivisions?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Calabria, southern Italy (2000-2013)\nDatasets hint: High-frequency satellite precipitation datasets (to calculate rainfall duration and cumulated event rainfall), high-resolution optical satellite imagery (to map or verify shallow landslide occurrences), Digital Elevation Models (DEM) (to identify susceptible slopes), and geospatial maps of lithology and soil types (to stratify the threshold calculations).\nVerification: The extracted Cumulated Event Rainfall-Rainfall Duration (ED) lower-bound thresholds for the overall region and its specific lithological/soil subdivisions can be directly verified against the empirical ED thresholds calculated and presented in Section 5 of Vennari et al. (2014).\nCitation: C. Vennari, S. L. Gariano, L. Antronico, M. T. Brunetti, G. Iovine, S. Peruccacci, O. Terranova, F. Guzzetti (2014). Rainfall thresholds for shallow landslide occurrence in Calabria, southern Italy. https://doi.org/10.5194/nhess-14-317-2014",
+    "source_paper": {
+        "title": "Rainfall thresholds for shallow landslide occurrence in Calabria, southern Italy",
+        "authors": "C. Vennari, S. L. Gariano, L. Antronico, M. T. Brunetti, G. Iovine, S. Peruccacci, O. Terranova, F. Guzzetti",
+        "year": 2014,
+        "url": "https://doi.org/10.5194/nhess-14-317-2014"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "By integrating digital elevation models, soil type maps, and historical landslide inventories available prior to 2015 for the Göta River valley in Sweden, how does the predictive performance of identifying landslide-prone areas in sensitive clays change when the cross-sectional angle threshold is reduced from 1:10 to 1:13?",
+    "remarks": "Topic: landslide management\nRegion: Göta River valley, Sweden; prior to 2015\nDatasets hint: A Digital Elevation Model (DEM) for deriving slope and cross-sectional angles, soil or geological maps to delineate the spatial distribution of sensitive clays, and historical landslide inventory data (scarp maps) to validate and compare the predictive performance of the two thresholds.\nVerification: The study tested the landslide susceptibility algorithm in the Göta River valley and demonstrated that lowering the cross-sectional angle threshold from 1:10 (the standard general value used in Sweden) to 1:13 results in a slight improvement in model performance.\nCitation: C. Melchiorre, A. Tryggvason (2015). Application of a fast and efficient algorithm to assess landslide-prone areas in sensitive clays in Sweden. https://doi.org/10.5194/nhess-15-2703-2015",
+    "source_paper": {
+        "title": "Application of a fast and efficient algorithm to assess landslide-prone areas in sensitive clays in Sweden",
+        "authors": "C. Melchiorre, A. Tryggvason",
+        "year": 2015,
+        "url": "https://doi.org/10.5194/nhess-15-2703-2015"
+    }
+}

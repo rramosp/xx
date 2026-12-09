@@ -1,0 +1,10 @@
+{
+    "question": "Using pre- and post-event optical satellite imagery in combination with topographic and settlement data, what was the spatial extent of the December 2002 subaerial landslide scar on the Sciara del Fuoco flank of Stromboli (Italy) initiating near 500 m elevation, and what was the total built-up area along the island's coastline exposed to the resulting tsunami inundation zone, defined by a maximum run-up elevation of 10.9 meters?",
+    "remarks": "Topic: landslide impact\nRegion: Stromboli, Italy (Aeolian Islands) - December 2002\nDatasets hint: This analysis requires pre- and post-event optical satellite imagery to delineate the landslide scar, a high-resolution Digital Elevation Model (DEM) to identify the 500 m initiation elevation and map the coastal zone below the 10.9 m run-up threshold, and land cover or building footprint datasets to calculate the exposed built-up area within that inundation zone.\nVerification: The paper notes that during the December 2002 event at Stromboli, a subaerial landslide broke off at approximately 500 m a.s.l., generating a tsunami with a maximum run-up of 10.9 m that caused significant damage to coastal infrastructure up to an elevation of about 10 m a.s.l.\nCitation: Emmie Malika Bonilauri, Catherine Aaron, Matteo Cerminara, Raphaël Paris, Tomaso Esposti Ongaro, Benedetta Calusi, Domenico Mangione, Andrew John Lang Harris (2024). Inundation and evacuation of shoreline populations  during landslide-triggered tsunamis: an integrated  numerical and statistical hazard assessment. https://doi.org/10.5194/nhess-24-3789-2024",
+    "source_paper": {
+        "title": "Inundation and evacuation of shoreline populations  during landslide-triggered tsunamis: an integrated  numerical and statistical hazard assessment",
+        "authors": "Emmie Malika Bonilauri, Catherine Aaron, Matteo Cerminara, Raphaël Paris, Tomaso Esposti Ongaro, Benedetta Calusi, Domenico Mangione, Andrew John Lang Harris",
+        "year": 2024,
+        "url": "https://doi.org/10.5194/nhess-24-3789-2024"
+    }
+}

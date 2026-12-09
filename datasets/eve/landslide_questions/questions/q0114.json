@@ -1,0 +1,10 @@
+{
+    "question": "How do the combined terrain hazard factors—specifically slope, altitude, and the protective capacity of forest cover—intersect with major infrastructure networks to define localized landslide vulnerability zones across Austria, and what proportion of these vulnerable infrastructure segments were exposed to extreme daily precipitation events (>95th percentile) between 2010 and 2020?",
+    "remarks": "Topic: landslide impact\nRegion: Austria, 2010-2020\nDatasets hint: A Digital Elevation Model (DEM) to derive slope and altitude; optical or SAR-derived land cover maps to calculate forest cover density; daily gridded precipitation datasets to identify extreme rainfall percentiles; and vector maps of road/rail infrastructure to assess intersecting vulnerability.\nVerification: The question's premise is directly supported by the paper's findings, which identify that slope, altitude, and forest cover were the \"most influential terrain parameters\" for landslide hazard modelling in Austria. Furthermore, the paper explicitly validates that performing an \"overlay of terrain-related hazard with infrastructure yielded local vulnerability maps, which were verified with actual slide occurrence.\"\nCitation: Ivo Offenthaler, Astrid Felderer, Herbert Formayer, Natalie Glas, David Leidinger, Philip Leopold, Anna Schmidt, Manfred J. Lexer (2020). Threshold or Limit? Precipitation Dependency of Austrian Landslides, an Ongoing Challenge for Hazard Mapping under Climate Change. https://doi.org/10.3390/su12156182",
+    "source_paper": {
+        "title": "Threshold or Limit? Precipitation Dependency of Austrian Landslides, an Ongoing Challenge for Hazard Mapping under Climate Change",
+        "authors": "Ivo Offenthaler, Astrid Felderer, Herbert Formayer, Natalie Glas, David Leidinger, Philip Leopold, Anna Schmidt, Manfred J. Lexer",
+        "year": 2020,
+        "url": "https://doi.org/10.3390/su12156182"
+    }
+}

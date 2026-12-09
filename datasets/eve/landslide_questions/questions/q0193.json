@@ -1,0 +1,10 @@
+{
+    "question": "Over the period from 2011 to 2017, how does the magnitude of rockfall volume (derived from headwall surface elevation changes) differ between freshly deglaciated rock faces adjacent to retreating glacier margins and continuously ice-free rock faces in the Kitzsteinhorn cirque of the Austrian Alps?",
+    "remarks": "Topic: landslide impact\nRegion: Kitzsteinhorn cirque, Austrian Alps, Europe (2011 - 2017)\nDatasets hint: Multi-temporal high-resolution Digital Elevation Models (DEMs) to compute elevation changes (DEM differencing) and extract steep slope gradients; multi-spectral optical imagery to delineate retreating glacier margins and map continuously ice-free versus recently deglaciated rockwall areas.\nVerification: The findings of the paper verify that rockwall retreat rates and rockfall magnitudes/frequencies are significantly enhanced in freshly deglaciated areas (immediately adjacent to the glacier surface/randkluft) compared to higher, continuously ice-free rockwall sections, acting as a direct response to climate-driven glacier retreat.\nCitation: Ingo Hartmeyer, Markus Keuschnig, Robert Delleske, Michael Krautblatter, Andreas Lang, Lothar Schrott, Günther Prasicek, Jan-Christoph Otto (2020). A 6-year lidar survey reveals enhanced rockwall retreat and modified rockfall magnitudes/frequencies in deglaciating cirques. https://doi.org/10.5194/esurf-8-753-2020",
+    "source_paper": {
+        "title": "A 6-year lidar survey reveals enhanced rockwall retreat and modified rockfall magnitudes/frequencies in deglaciating cirques",
+        "authors": "Ingo Hartmeyer, Markus Keuschnig, Robert Delleske, Michael Krautblatter, Andreas Lang, Lothar Schrott, Günther Prasicek, Jan-Christoph Otto",
+        "year": 2020,
+        "url": "https://doi.org/10.5194/esurf-8-753-2020"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "question": "Using historical optical satellite imagery alongside a digital elevation model and meteorological/seismic records, what are the quantitative differences in morphometric characteristics (such as slope, aspect, and elevation) between shallow landslides triggered by the 2005 earthquake and those triggered by heavy rainfall between 2005 and 2016 in the Ribeira Grande hydrographic basin (S. Miguel Island, Azores), particularly in the upper sector of the watershed?",
+    "remarks": "Topic: landslide-related climate events such as heavy rainfall and earthquakes\nRegion: Ribeira Grande hydrographic basin, S. Miguel Island, Azores, Portugal (2005 to 2016)\nDatasets hint: High-resolution optical imagery (to map landslide scars across the time period), a Digital Elevation Model (DEM) (to calculate morphometric variables like slope, elevation, and aspect), daily precipitation datasets (to correlate specific sliding events with heavy rainfall), and seismic activity records (to isolate the 2005 earthquake-triggered slides).\nVerification: The paper verifies this by demonstrating that shallow slides triggered by rainfall and those triggered by earthquakes in the Ribeira Grande study area possess distinctly different morphometric characteristics. Furthermore, it confirms that the spatial distribution of these events is highly concentrated in the upper sector of the hydrographic basin.\nCitation: Cristina Gordo, José Luís Zêzere, Rui Marques (2019). Landslide Susceptibility Assessment at the Basin Scale for Rainfall- and Earthquake-Triggered Shallow Slides. https://doi.org/10.3390/geosciences9060268",
+    "source_paper": {
+        "title": "Landslide Susceptibility Assessment at the Basin Scale for Rainfall- and Earthquake-Triggered Shallow Slides",
+        "authors": "Cristina Gordo, José Luís Zêzere, Rui Marques",
+        "year": 2019,
+        "url": "https://doi.org/10.3390/geosciences9060268"
+    }
+}
